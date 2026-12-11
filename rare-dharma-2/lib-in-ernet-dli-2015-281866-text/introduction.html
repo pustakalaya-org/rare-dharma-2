@@ -1,0 +1,770 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-in-ernet-dli-2015-281866-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-commentators-introduction.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Psalms Of The Early Buddhists (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="psalms-of-the-early-buddhists.html" class="md-nav__link">
+<span class="md-ellipsis">
+PSALMS OF THE EARLY BUDDHISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-commentators-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE COMMENTATOR’S INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CANTO I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CANTO II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CANTO III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CANTO IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CANTO V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CANTO VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CANTO VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CANTO VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CANTO IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CANTO X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CANTO XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CANTO XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CANTO XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CANTO XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CANTO XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CANTO XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Boox titles are necessarily brief. In their brevity they seem to claim too much and to specify not enough. Here and now let the title of this little volume be modified by the ampler designation: Verses attributed, in the tradition of the Pali Canon, to certain eminent Sisters (Theri-Bhikkhunis) of the Buddhist Order, and forming the second and smaller portion of the work entitled Thera-thert-gatha—i.e., verses of the Elders, Brethren and Sisters. _ No one, not even, I imagine, a pious Buddhist, believes that these verses contain. the ipsissima verba of those members of the Order to whom they are ascribed, or that these notable adherents conversed in Pali slokas. We shall never get at the quantum of historic fact that there may be in the tradition, nor even know how many of the Elders here named ever really existed. Nor does it very much matter. The historical fact that we here have and hold is the record, that just the sentiments and the aspirations, which are expressed in this work, have been for so many centuries, and by a very considerable communion of believers, attributed to saintly men and women co-operating in the building up of certain ideals; and also that the logia should, as such, have been incorporated in a literature so long preserved, cherished, and revered as ‘holy writ.’ The registration of such views; the reverence accorded to such Views: these are for the history of human ideas the really precious truths, however legendary or lost the pebums sources may have become. _ The. poems ¢ ‘or verses 80 preserved to us are included in xiii the Fifth Group of the second of the Three Pitakas (the Sutta-Pitaka) in the Pali Canon—the Group entitled Short: Khud’daki-Nikdéya—and vanged after the Four Nikdyas often quoted in the following pages: Digha, Majjhima, Sanyutt’a, Anguttara. The poems were edited with scholarly excellence in 1883 for the Pali Text Society, then in the third year of its existence. Professor H. Oldenberg, now of Géttingen, was responsible for the verses of the Theras, or Elder Brethren. The late Professor R. Pischel, of Berlin, edited those of the Theris, or Elder Women. The Brethren’s Gathis number 264, those of the Sisters, 78. Those of the Brethren come first. Bhikkhus formed the great majority in the Order, and, in standing and position, ranked senior to. the Bhikkhunis. The prior appearance of a translation of the latter part of the book is due, not to a wish to improve upon the ancient order, but to an accidental circumstance in the supply of materials. I refer to the Commentary on the Thera-ther?-qathé, and will turn aside to deal with it. The gathas, or stanzas, edited as above described, stand, as for nearly twenty centuries they have stood in the palmleaf MSS. of the Sutta-~Pitaka—that is to say, without any accompanying Commentary. In an Appendix, however, to his edition of the Thert-gath@, Professor Pischel gave numerous extracts from Dhammapala’s Commentary on those verses. Ten years later this Commentary on the Theri-gatha, together with its copious extracts from the Apadaéna—the Vite Sanctorum of the Buddhist Canonwas published by the Pali Text Society in Professor Edward Miller’s edition.2 But, for some reason or other, the MSS. of the preceding portion of Dhammapala’s Commentary®—<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">1</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">2</a></sup><sup id="fnref:p12-3"><a class="footnote-ref" href="#fn:p12-3">3</a></sup> that on the Thera-gatha—are not so numerous, or at ast not so easily obtained as is the Commentary on the Sisters’ verses, or the other parts of the work. At present I have heard of but one copy in Hurope, now lent to the India Office on my behalf by the Royal Library of Copenhagen, and that is neither a good nor a complete copy. My wants have now been better supplied by a copy purchased in Burma through the kind exertions of Professor Charles Duroiselle, of Rangoon College—a copy that he was able to procure without arranging for a special copy to be made at a Wihara library. Hadit not been for the lamentable deadlock of the long-promised Siamese printed edition of the Commentaries, a translation of the Brethren’s verses might have preceded this volume. «</p>
+<p>This indeed has been the case in Dr. K. EK. Neumann’s © vivid and vigorous, if at times somewhat free, translation of the Thera-then-gatha, into German verse.! He translated without the aid of any commentary on the Brothers’ verses (a task bristling with difficulties), and with a ‘thorough scepticism’ as to the value of the commentarial chronicle about the Sisters. And in view of the shortness of life and the length of literatures, there is no doubt much to justify immediate translation of what we have, instead of waiting, to enrich-and improve our work, for materials that we have not yet. To what extent such materials as I wait for do enrich and improve, the educated reader of past, present, and future translations must judge. If he is not acquainted with the tradition of the Buddhist Commeniary, here it is in outline. Whatever be the story of the Canon’s evolution, while it nao had oral being only, it stands recorded that the Pali Canon was committed to writing in-80 s.c. Down to and after this date, the Attha-kathd, or ‘talk about the contents, Le meaning, or purpose’ of the work in question, was a matter of traditional convention, which individual expounding Bhikkhus or Bhikkhunis might tell in more or less their own<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">4</a></sup> words. And when the Attha-katha was about a Gatha, the two</p>
+<p>OSES: le bey Rs Se together formed an Akkhana (Sanskrit = Akhydna), a record or story in mixed prose and verse. The great work of the Jaitaka or Birth-stories' is a notable instance of this.</p>
+<p>About 80 x.c., then, the Psalms? were committed to writing. But in the fifth or sixth century a.p., either before or just after Buddhaghosa had flourished, and written his great commentaries on the prose works of the Vinaya and Sutta Pitakas, Dhammapala of Kaficipura (now Conjevaram, Madras Presidency), wrote down in Pali? the unwritten expository material constituting the then extant three Attha-katha’s* on the Psalms, and incorporated it into his commentary on three other books of the Canon, naming the whole ‘Paramattha-dipani,’ or Elucidation of the Ultimate Meaning. He not only gives the akkydna in each - Psalm, but adds a paraphrase, in the Pali of his day, of the more archaic idiom in which the gathds were compiled, as well as the Apadana citations alluded to above.®</p>
+<p>All this, if read in a properly critical spirit, and with- \~ mindfulness of the effect of transmission and the long-time intervals on exegetists not versed in the canons of evidence and historical criticism, is of considerable help, both to the text editor, and to the translator, and to the reader. Professor Pischel has recorded, magnanimously modest, the help he derived from Dhammapala, help of which his distinguished colleague and co-editor was, for nearly one-half of his editorial work, deprived for the reason already stated. To myself the Commentary has been indispensable. With-<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">5</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">6</a></sup><sup id="fnref:p14-3"><a class="footnote-ref" href="#fn:p14-3">7</a></sup><sup id="fnref:p14-4"><a class="footnote-ref" href="#fn:p14-4">8</a></sup> out accepting in blind faith the accuracy of the synonyms or equipollent phrases supplied in its exegesis, I have, in many ambiguous terms, been determined by the ruling of the Commentator, as representing the most ancient orthodox tradition. Again, it will be seen that the githas often,. record different episodes in one and the same career, or the ~ utterances of different persons whose identity has at times to be guessed at. Now, the Commentator’s explanations of episode and speaker are, it is true, legends woven out of legends. In the first place, of the seventy-one Sisters! to whom poems are attributed, we only meet with twenty in other works of the Pali Canon. The poems of half as many again are repeated in the Apadana, but the names of the putative compilers do not always agree. A similar want of agreement between name and poem appears in the Sanyutta. version of certain of the Psalms given here in an Appendix. Hence it is only for a very limited section of the Psalms that we can, with any fraction of confidence, associate a given githa with a putative poetess for whom something » approaching historical personality may be claimed. This does not, of: course, warrant the conclusion that the majority of Sisters named as authors of gathas, but of whom nothing is elsewhere recorded, never existed. But the fact that, in the Theri-qathad and Sanyutta Nikdya versions of certain githas, there is a-discrepancy in five out of ten poems between poem and assigned author,” shows us that, if the verses were carefully preserved, the identity of the authors had, for the preservers, something of a Shakespearian or Homeric indefiniteness. And the fact, again, that in seventeen of the poems the Therigatha assigns one author’s name, the Apadana another, increases our want of confidence.<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">9</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">10</a></sup> To this legendary status of the Theris, as historical realities, we have to add the accumulated growth round their names of legend and myth revealed in the commen- _tarial chronicle. For this growth Dhammapala must not be held responsible. Its rate of progress had been much quicker. The canonical Apadana, in its metrical tales of thirty-three of the Theris, reveals their pre-natal legend already full grown. Besides, Dhammapala drew his materials from three older Commentaries, as he himself admits. Now, even if we so stretch our less copious imagination as to concede to a few highly-gifted persons, just ‘then’ and ‘there,’ the supernormal power of visualizing that which they judged to be their own antecedent personalities in previous lives, there is no record whatever of Theris, who claimed so to remember, recounting these reminiscences to their contemporaries. To this rule of reticence in divulging there are two marked exceptions. These are the last two poems, those of Isidisi and Sumedha, poems which, more than all the rest, suggest later literary evaft, and, like the last few, bear the impress, not of traditional sayings handed down, but of deliberate literary creation. Even apart from the, to us, mythological traditions attaching to each Sister, the record of her final rebirth does not always show signs that the scenes where she moved were, for the chronicler or for his authorities, choses cues. In one story we find the classic Gijjha-kiti, or Vulture’s Peak, above Rajagaha, moved, apparently, to Savatthi. At Savatthi, too, is the Buddha found, while he is said to be preaching on the banks of the Nerafijara in Magadha. And there are more such little ‘faults, geologically speaking. But when all of that ilk is said and considered, the Western reader may still judge it well that the Psalms have been here presented along with, not in isolation from, their ancient if less venerable chronicle. All who are capable of a historical sympathy—of an appreciation, that is, of ideas as evolving in time—will be glad to see somewhat of the age-long traditions in which these rare and remarkable utterances have been set and fostered in so venerable a literature as that of the Pali manuscripts. Strangers to Christianity would have no conception of how profoundly the traditions grouped about the persons of the Virgin Mother and the Magdalene have permeated its history, who only knew the pale etchings of these women in the Gospels. Enshrined in the casket of legends constructed by the loving piety of centuries, these little poems of the Theris take life and breath and colour. Whether the verses in search of an owner have perchance missed their way, whether, indeed, in some of the first few stanzas a name may not have been created to fit the words, still may we see, in this dream-pageant of Sisters of the antique world conjured up for us by the chronicler, the reiterated testimony to high quest, to devoted heart, to indomitable resolve. The last-named feature, that of the Resolve and its persistent efficacy throughout rebirths, is of special interest. It is not characteristic of the earlier doctrine, but in Mahayanist Buddhism, we find it taken up and elaborated, from the Hinayanism of the Niddnakathd,' and of our Commentator into the Pranidhana’s, or aspirations of persistent effect, formed when, in any human being, the bodhicitta (or heart of intelligence) awakes and transforms him into a nascent Bodhisattva. But leaving the Commentary and reverting to the gathas, it is very possible—nay, probable—that in all but the poems of a single Sloka, and in some of two or three Slokas, later work of compilation may have been wrought on brief runes handed down from the beginning as the utterances of contemporaries of the founders of Buddhism. Another important and ancient canonical work—the Sutta Nipatawould appear. to have been thus threaded together.? Ii is<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">11</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">12</a></sup> not, of course, claimed that the Sisters, or any other notable Buddhists, spoke, however briefly, in blank verse; but it is held that, in early literatures, spoken utterances are ever the earliest records to be put in metrical form. And the Pali of practically all the Theri-gd@thd is of ancient type. Moreover, under social conditions such as prevailed where and when Buddhism took its rise, that is to say, where there was considerable intellectual activity, but where writing was not used to register its products, there would be a tendency to convert with little delay all utterances deemed worth memorializing into metrical form.</p>
+<p>Some of these metrical memorial utterances appear as the common property of several Sisters.1 Once composed, it is quite conceivable that certain Sisters may have made frequent use of them in teaching and preaching. They may thus have become more associated with the memoirs of those Sisters than with the tradition attaching to others, whether the Sisters in question actually composed them or not. And where two or more detached stanzas were handed down, thus linked to the memory and tradition of one name, some merober or members of the Sangha—man or woman, or both—of literary gifts may have welded them together, more or less, when the Canon was being arranged and becoming a closed work. An excellent instance of such a collection of detached gathas, where no organic welding has been attempted, is that of Uppalavanna (Ps. Ixiv.). Here are four episodes grouped about a name that occurs more frequently in Pali romance than any other woman’s name. The Theri is held up by the Buddha, according to Sayyuite Nikdya, ii. 236, linked with another Theri, Khema (Ps. lii.), as the standard and limit of what a woman in holy orders ought to be. Butin the Vinaya, a Bhikkhuni, Uppalavanna, is thrice quoted in a connection that reveals her twice as an<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">13</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">14</a></sup> a student of weak memory. Another name, too, that of Ummadanti (enchantress), is mixed up with her legend. Hence the great Theri of supernormal power is as difficult to identify as our own St. George, and it is not strange that her gatha should be composite. The gatha of Kisagotarai (Ps. lxiii.) is another interesting ease of possibly later work of welding. Here the tragedy of Sister Patacara’s life, no mention of which is made in the brief poem bearing her name (Ps. xlvii.), is woven into the Psalm called afier Kisa-gotami. And the fine summary of woman’s ‘woeful lot’ is preceded by another brief episode on kalydnamittatd, or friendship with the good and lovable {xadoxayaGoi). It is very probable from inspection of the poem (and chronicle), that of two poems attributed to Patacaira, one recounting her sufferings, given in the Apadana and quoted in the Commentary, has been lost, or merged with that of Kiséi-gotami. It is also probable that the latter, if it introduces a gatha already existing alluding to Patacara, is of later date than this gatha. * When we come to the last seven poems we find, not larger congeries of fragmentary sayings, but only homogeneous structure. The type approaches that of the ballad+ or the incipient drama, or is a consecutive symmetrical monologue (Ambapali, Ixvi.). None of the putative authors, save Ambapali, is an historical personage. And her poem is a typelyric, not a personal document. It may have been composed by anyone of poetic gifts, and concerning ageing beauty in the abstract. Here, then, there is no question of sparse verses welded together and collectively ascribed to an age-dimmed, but very possibly genuine, personage. Rither the Sisters in question composed these longer effusions, or they did not. According to Pischel,? ‘we have reason to suppose that’ the ballads of Capa and Sundari<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">15</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">16</a></sup> bear the stamp of the oldest Indian akhyana as described by Professor Oldenberg.” But in the case of the last two Psalms, there are features pointing to different and possibly later conditions attending their compilation. Isidasi’s poem, for one who comes to it steeped in the phraseology of the preceding Psalms, strikes a strangely varied, almost a discordant note. The scene is Patna, a city rising on the decline of the Kosalan and Magadhese capitals, let alone that of Kasi (Benares). The wretched girl’s plea to join the Order of Bhikkhunis might be that of a Jain, so Jainistic is her aspiration.?. The name of her sponsor Bhikkhuni—Jinadatta—which does not occur elsewhere in the Canon, is possibly significant. In the opening stanzas the work of editorial hands, as if dealing with less familiar material, is frankly admitted by Dhammapala. Sumedha’s aspirations, on the other hand, have the older orthodox ring, even though often clad in different phraseology. But her harangues, differing in their copious flow from the severe and reticent terseness of the majority of poems, are sermons preached from a Bible: ‘Remember,’ she cries, ‘this parable and remember that!’* as. if the Nikayas had already crystallized into shape. And where, in either Psalm, is the all-pervading influence of ‘the Master’ as a living presence ? How far editors of the earlier and authors of the later poems were identical, we shall never know. The canonical books are all, with one exception,* of too early a date to be claimed by any one author. ‘They were the result rather of communistic than of individual effort.’ There is sufficient variety of style in all the longer poems, even though some of these are more mutually alike than others, for more than one author. As to the authors’ sex, the genuine artist in words can give expression, with sympathy<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">17</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">18</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">19</a></sup><sup id="fnref:p20-4"><a class="footnote-ref" href="#fn:p20-4">20</a></sup> and verisimilitude, to the heart of man or woman. There seems, for all that, no sufficient warrant for Dr. Neumann’s assumption that the poems of the Sisters, let alone those of the Brothers, ‘must have been shaped by . . . a man.” Not often since the patriarchal age set in has woman succeeded in so breaking through her barriers as to set on lasting record the expression of herself and of things as they appeared to her. But to assume that, because this happened seldom, therefore, this collection of documents, though ascribed to her,? are necessarily not by her, is to carry over far the truth: ‘He that hath, to him shall be given, and she that hath not, from her shall be taken even that which she hath!’ I make no counter-assumption that gifted Theris had a hand in the compilation of the Brothers’ Psalms. I would only ask English readers to await the appearance of those, and note the interesting differences in idiom, sentiment and tone between them and the Sisters’ Psalms. Even the ‘common stock’ of refrains is different, the only exceptions being that of katay Buddhassa sdsanay, tisso vijja anuppatta, and wattht dani punadbhavo.?</p>
+<p>However, it lies with future historians of the Pali Canon as a whole to deal with these baffling questions. By whomsoever compiled, the contents of the “Psalms are profoundly and perennially interesting as expressions of the religious mind, universal and unconquerable; a mind which is so intensely alive, because, to quote R. L. Stevenson, ‘it knows what it prefers, instead of humbly saying Amen! to what the world tells it it ought to BRR</p>
+<p>Poereismcsn atten ence ne oe<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">21</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">22</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">23</a></sup> Even in the shorter gathis we may eliminate the common stock of refrains, and yet discern, in each residuum, a distinetly and pathetically individual note, telling its own story of a supreme ‘conjuncture’ seized, of Nibbana (in its later Sanskrit form, Nirrdna) or Arahantship won. *More interesting, to the social historian, than the peace they hymned is the account of the various motives that drove women, when Buddhism had arisen, from the world to embrace the an-aga@riya or homeless life. These motives are as diverse as those revealed in the records of Christian monasticism. Across time and space a common humanity is manifest. In some cases it is the drawing power of the Dhamma, preached by the Buddha, or by a senior disciple of either sex, which brings about the crisis. The mental upheaval or commotion (sayreya) produced in the hearer is occasioned, not so much by a ‘sense of sin,’ as by the . flash of insight into universal impermanence in all things human and divine, and by the prospect of being reborn, world without end, in the infinite chain of life, ever renewing itself in the resultants of its own acts. In other cases it is the vis a tergo of goading circumstance that impels the woman to break out of the groove. Escape, deliverance, freedom from suffering mental, moral, domestic, social—from some situation that has become intolerable—is hymned in the verses and explained in the Commentary. The bereaved mother, the childless widow, are emancipated from grief and contumely; the Magdalen from remorse, the wife of raja or rich man from the satiety and emptiness of an idle life of luxury, the poor man’s wife from care and drudgery, the young girl from the humiliation of being handed over to the suitor who bids highest, the thoughtful woman from the ban imposed upon her intellectual development by convention and tradition. It is a suggestive point that the percentage of Sisters’ Psalms, in which the goal achieved is envisaged as Emancipation, Liberty won—about 23 per cent.—is considerably greater than the corresponding proportion in the Psalms by the Brethren (13 per cent.). In most cases, the male singer had had the disposal of his life in his own hands to a greater extent than was the case with each woman. I do not so misread the poems as to conclude that the liberty they hymned was merely a shaking off the trammels of the ‘House-life” As a novelist of to-day sagaciously puts it: ‘Only the selfish and the useless are ever free.? ¢ Crrray rimucei me ?—it was the freed mind, the release from sense, superstition, craving, and the round of rebirth that made them break forth into singing. All other escape was but the anagartipanissaya, the indispensable conditions of the final release. Nevertheless, these little women of old were every whit as human as we, and Iam convinced that the glory of saintship was for them, and at first—when they . hymned it—no white light, but prismatic through the circumstances and temperament of each. Thus, those who had had most ado in breaking away from the world were most likely to sing:</p>
+<p>‘Q free indeed! O gloriously free am I!’ and to climb alone and sit on rocky peak, where the keener - air smote on their brow and the world grew wide beneath, — while they mused on this good thing that had come to them:</p>
+<p>‘So sit I here</p>
+<p>Upon the rock. And o’er my spirit sweeps</p>
+<p>The breath of Liperry !’#; ‘To gain this free mobility, pace the deeper liberty, they, like their later Christian sisters, had laid down all social position, all domestic success; they had lost their world. But in exchange they had won the status of an individual in place of being adjuncts, however much admired, fostered, and sheltered they might, as such, have been. ‘ With shaven head, wrapt in their robe’—a dress indistinguishable, it would seem, from the swathing toga and swathed under-garments of the male religieuz—the Sister was free to</p>
+<p>1 The Inner Shrine. 2 Pg, Ixx., verse 3495 ¢f. Ps, xi, xl 8 Ps. xi, xxl. : 4 Pg. xxiv. come and go, to dive alone into the depths of the wood, or climb aloft. Moreover, to free mobility she could. wed the other austere joy of being recognized, at least by her brother ‘ Avahants,’ as a rational being, without reference to sex. As such she breathed the spiritual atmosphere, she shared the intellectual communion of that religious aristocracy ‘called in the Pitakas, Ariyas, with whom she claimed that power of ‘seeing all things as they really are’ (i.¢., have come to be, sabbay yathabhiitay disra), which the Buddhist called being Awake (buddho).</p>
+<p>‘How should the woman's nature hinder Usus Ariyas? says Soma:</p>
+<p>‘What can that signify to one in whom.</p>
+<p>. Insight doth truly comprehend the Norm?</p>
+<p>To one for whom the question doth arise</p>
+<p>Am I awoman in such matters, or</p>
+<p>Am I aman? or what not am I, then ?—</p>
+<p>To such an one is Mara jit to talk! It is true that the Bhikkhunis were, technically, appointed juniors in perpetuity to the Bhikkhus. It is equally clear that, by intellectual and moral eminence, a Theri might — claim equality with the highest of the fraternity. In the Psalms an instance occurs, in xxxvii., where Bhadda associates herself in spiritual attainment with the great Kassapa, successor, as head of thé Order, to the Founder himself. Not less touching than the sacrifices made for their dual liberty by rebels of the hearth are the few brief utterances of women who saw the land of freedom, but who repressed their longing to ‘go forth,’ even for many years, so long as duties to those depending on them kept them at home. To these the late-won liberty comes more as a haven of rest, and the poem a welcome spoken to her by the Master himar : * Happily rest, thow venerable dame,</p>
+<p>. Rest thee... knowing Nibbana’s peace."!;</p>
+<p>* Ps. xvi. It is worthy of passing note that these hindrances are chronicled as having been duties owed to husband, parent, or master, but never to children. If the mother’s need is so great that she wrenches herself away from her children, either it is recorded that the child is handed over to grandparents, or the fact of the sacrifice is merely stated</p>
+<p>‘Home have I left, for I have left my world !</p>
+<p>Child have I left, and all my cherished herds.” Whatever the mother’s feelings may have been in such cases—and there are but one or two of them occurring in the book—the custom of the sons continuing to live with their parents after marriage seems to have been so prevalent that the children would not have been left unmothered. In nearly every case of a matron leaving the world, either no children are mentioned, or they are provided for, or grown up, or Death is mothering them. For if Freedom drew, not less did Sorrow drive.</p>
+<p>‘Woeful is woman’s loi! hath He declared—</p>
+<p>Tamer and Drwwer of the hearts of men; and there are many erstwhile broken-hearted women who, in these verses, tell of how they had found consolation. One noteworthy point is that, not only is there not the faintest suggestion of suttec, there is no case even of the widow so greatly mourning the loss of her husband ag one beloved © that she seeks comfort at the Master’s feet. Where her ‘lord? leaves her to enter the religious life, she follows in emulation, and enters it with the Bhikkhunis; but if she be widowed, she mourns either her impoverished lot, or she is, as it happens, mourning for a child, or for kinsfolk, at the same times It is ‘Rachel weeping for her children because they are not’ that constitutes, far more than does the bereaved daughter, sister, wife, or widow, as such, the type __ of Mulier Dolorosa—</p>
+<p>- 3 Ps. xvii. as oe reg ay<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">24</a></sup></p>
+<p>‘ Cuius animam gementem</p>
+<p>Contristantem et dolentem</p>
+<p>Pertransivit gladius’— to whom life in the Order came chiefly as comfort and support in mortal anguish. The ‘ Light of Asia’ has familiarized the West with the episode, narrated in our Commentary, of Kisigotami—the Frail Gotamid'—who, cheating her distracted mind, sought medicine for the little child she bore about, dead, on her hip. The poem ascribed to her is one of the most striking of the series. Released from all her sorrows by insight gained through communion in the Order ‘ with noble souls,’ and chiefly through the object-lesson given her by the noblest of them all, she strikes in her verses a broader note. Into the echoes of her own grief she weaves the chords of the sufferings of her sex, and more especially the terrible experiences of her great colleague the Sister Patacara,2 as if to illustrate the teaching of him who had comforted her, namely, that ‘there hath no trouble overtaken you save such as is common to men.’ The Gotamid’s swift acceptance of this stoic consolation may call up in contrast how a Western poet, with insight into human nature, spurns such comfort for the wounded heart while its anguish is yet raw:</p>
+<p>‘ And common was the commonplace,</p>
+<p>And vacant chaff well meant for grain.</p>
+<p>That loss ts common would not make</p>
+<p>My own less bitier, rather more:</p>
+<p>Too common! Never morning wore</p>
+<p>To evening, but some heart did break.’3 But it should not be forgotten that Kisigotami, distraught though she was, is represented as being, in her spiritual evolution, at the very threshold of the Dawn, far nearer to saintship than the young Tennyson, mourning his friend, claimed to be. It is because he ‘saw the promise ‘Ps, Ixiii. Tie., physically frail or lean. a \~ 3 Pronounce ¢ like ch in ‘church.’ 2 In Memoriam, vi. in her,’ that the Master judged her ready for the test he administered. This method of consolation receives two developments in the poems. The former is essentially the agnostic position, and is the theme of Patacara’s own poem of consolation ‘So great a mystery was the little life now gone, both as to its coming and its going, that it never was yours—your property—to have or to mourn over. The great laws of the universe are not worked by you. Be quiet—unid fiige dich. Thus are many mothers said to have been effectually comforted. Again we may feel sceptical, even scornful; but are we sure we have gauged the workings of all human hearts and every touch to which they will respond? Moreover, again, these were mothers ripe for salvation. The other development alluded to is peculiarly Indian: ‘No trouble hath overtaken you, save such as hath already overtaken you many and many a time in the infinite number of your past spans of life. Why, then, fall ever back on these helpless tears that never have availed aught? Cut at the source whence all these myriad bereavements — have come.’! Now, apart from their interest. as a contribution to the history of women under Monasticism, the most salient object-lesson. given by Hast to West in these Psalms is just this characteristic perspective taken of what we call ‘life.’ We have heard it said here that life is a moment between two eternities. But, as a normal attitude of thought, we wipe out the first eternity, and retain the moment and the forward view. In the religious language of the Buddhists—to speak only of this phase of thoughtthe word life, jivita, hardly oceurs. That which we call life is for them but one anga, one segment or stage, in bhava, or being (becoming). Their religious psychology, in the post-Asokan period, adopted the term bhavanga to mean just that moment (one out of an infinite number of moments) between the eternities, considered more especially ae<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">25</a></sup> as conscious, or potentially conscious, life, much as our psychology has adopted the less indigenous word continuam. And accordingly, when these weeping mothers are reminded that times without number have they stood wringing their hands for the lost burden of sweetness unspeakable—ay, even there, at Savatthi itself, even here, in that charnel-field, even for a girlie called Jiva (‘living,’ ‘ Viva’) too,— even for many Jivis—why then, for them at least, whose spiritual growth was just about to show the ripened fruit, all the intolerable uniqueness of this last bereavement fell away. No more could they say, ‘Behold and see if there be any sorrow like unto my sorrow.’ . . . The little moment of their bhava and of the child’s bhara became merged into the past eternity. And the one thing needful rose up: How to merge the future eternity into the moment:</p>
+<p>‘, .. had better live no longer than one Day,</p>
+<p>So she behold, within That Day, That Path ’ Not without reason may the Western mind of to-morrow object that this attitude too much resembles the hopeless outlook of the slum-cottage mother of to-day. She will remark of her dozen Jivas: ‘Ah, well, you must have your lot!’ and also, ‘As I ought to know, having buried nine!’ To-morrow, it may be, living under physical conditions less horrible than at present, and with some training of the understanding, she will rise up and regulate both her ‘lot’ and let the lot live to bury her. Yet will one child here and there be torn by death from her. And the uniqueness will be the more intolerable then—or will she have heard of Ubbiri?.</p>
+<p>Thus, anyway, did the Buddha and his elect Sisters seek to comfort Rachel, administering no celestial balm, but educing from the tottering, anguished soul its inner re-sources, its latent self-reliance, its cramped faculty of<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">26</a></sup> spiritual vision. The Christian Bhikkhuni exhorted her sisters to</p>
+<p>‘ Patere nunc aspera.</p>
+<p>Nune sis Crucis socta,’ because they could expect to be</p>
+<p>* Regn consors postea.’! The Indian sister was bidden: ‘Come to thyself!’ and confessed herself victor over pain and sorrow:</p>
+<p>‘In that I now can grasp and understand</p>
+<p>The base on which my miseries were built.’? But she is never led to look forward to bliss in terms of time, positive or negative. If Death be conquered, it is not through the winning, in Arahantship, of eternal living, but because, when Death comes, his eternally recurring visitation ceases. It may be that in harping in highest exultation how they had won to, and touched, the Path Ambrosial. —the Amatay Paday*®—Nibbana, they implied some state inconceivable to thought, inexpressible by language, while the one and the other are limited to concepts and terms of life; and yet a state which, while not in time or space,. positively constitutes the sequel of the glorious and blissful days of this life’s residuum. Nevertheless, their verses do not seem to betray anything that can be construed as a consciousness that hidden glories, more wonderful than the brief span of ‘cool’ and calm they now know as Arahants, are awaiting them. There is nothing pointing to an Arydkata —an unrevealed mystery—concerning which ‘we would, and if we could,’ sing something. It may be with them as with one who, after long toil and much peril, reaches home, and is content with that for the day, whatever life may yet give or ask for on the morrow. They have won up out of 4 soa Eckenstein, Women under Monasticism, pe 486. ae<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">27</a></sup> the Maelstrom of Saysara, they have ‘crossed over,’ they have won to something ineffable, that now is, but is not to be described in terms of space or after-time; and resting, they sing. We will leave it at that. In practically every case the breaking out of the groove of habit and convention was proximately caused by a personal influence—magnetic, inspiring, persuasive—that of a ransomed sister or brother, or of the greatest Brother of them all. But herein we note a sharp contrast between these Indian Marys and their Christian sisters. Where He, the Central Figure, intervenes, and gratitude is blent with adoration, the little poem reveals no word of quasi-amorous self-surrender to the person or image of the Belovéd, such as characterizes not a little of that Christian literature for which the Song of Solomon—‘Z am my belored’s and my beloved is mine’—was a sacred archetype. The ‘rex virgineus, sponsus daleissimus,’ who, in Abbess Herrad’s psalm, ‘prepares the bridal’ and ‘receives in his embrace,’ belongs to a tradition naturally evolving around a youthful Saviour.! The utmost length a Theri presumes to go in relating herself to her Teacher, is to claim spiritual fatherhood in Him, whom she perhaps first saw late in his long life (some of the Theras, the Brethren, use the same language). Thus Sundari:</p>
+<p>*Phou art Buddha! thou art Master ! ana thine,</p>
+<p>Thy daughter am I, issue of thy mouth.”? and, again, Uttama</p>
+<p>‘Buddha's daughter I,</p>
+<p>Born of his mouth, his blessed word, I stand !’ And Uppalavanna</p>
+<p>‘Thou who presumest to lie in wait for a child of the Buddha.</p>
+<p>While for Kisaigotami, her great physician enters her<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">28</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">29</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">30</a></sup> Psalm regarded, though not directly so addressed, more as a kind and noble friend (kalydna-mitta). In this connection, it should be noted, that, in Buddhist hagiology, there is no premium placed on the state of virginity as such. The Founder himself was a husband and father, and the most eminent Sisters were, three-fourths of them, matrons, not virgins.' It is also worthy of passing remark, that of the four notorious Magdalens who found peace and purity in the Order of Bhikkhunis—Addhakasi, Vimala, Abhaya’s Mother, and Ambapali—not one expresses any deep feeling of personal attachment to the Teacher. Had they been of such a temperament, it is probable their past life might have proved impossible for them.? Not a less interesting circumstance is it, when the rescued soul’s devotion fastens itself upon a woman saviour, as is shown notably in the loyalty professed for Patacara, the Great Pajapati, Dhammadinna and Uppalavanna.* The last two have individual acknowledgments paid them, but the first-named—a veritable Mater Consolatrix—is hailed by a school of Bhikkhunis as their sovereign Lady<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">31</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">32</a></sup><sup id="fnref:p31-3"><a class="footnote-ref" href="#fn:p31-3">33</a></sup><sup id="fnref:p31-4"><a class="footnote-ref" href="#fn:p31-4">34</a></sup></p>
+<p>, ‘exceeding store</p>
+<p>Of joy and an impassioned quietude’! Even in the verses of those women who have sought refuge in the Order from overwhelming misery or disgust, there is little or no expression of the obtained relief in terms of that quiescence and apathy and mortified vitality so readily imputed to the religious ideals of the East. Life under the Vinaya was one of both active and contemplative discipline. The emancipation won implied ‘space ’—oldsa— opportunity, that is, for developing, regulating, and concentrating both thought and deed:</p>
+<p>‘La douce liberté cherchant la douce loi.”? Under its régime the Bhikkhuni became the pupil of some Theri. She led the simple life, and discharged the ministering duties of a novice. And by prescribed exercises and daily lessons she worked out for herself, if the promise was. in her, her own salvation, qualifying to become a teacher and leader in her turn. There was to be no forgetting by her of what she had left and escaped from. Not only was she to turn and mark those past struggles, but, as her insight grew, there was to come to her, if she was of the calibre of these Theris, memories of former lives, revealing the inevitable working of the law of Kamma (karma), or the conservation of the effect of action. The vision might have its terrors, but it was all part of her Peace—for had she not made an end*—an end which all her days meant:<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">35</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">36</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">37</a></sup><sup id="fnref:p32-4"><a class="footnote-ref" href="#fn:p32-4">38</a></sup></p>
+<p>‘0. peace on earth,</p>
+<p>Not peace that grows by Lethe, scentless flower,</p>
+<p>There in white langwors to decline and cease;</p>
+<p>But peace whose names are also Rapture, Power,</p>
+<p>Clear sight and Love: for these are parts of Peace.” Such are a few of the salient features in these little eameos of thought, carved by, or for, these notable women of long ago. It would take too long here to analyze, not only the motives that brought them into the Order, but the various aspects, peace and the rest, under which they viewed that adept state called ‘Arahatta,” which they all are affirmed to have won, and the assurance of which is termed ANA (lit., ad-sciens). I will only touch on one avenue opened up for the adept woman, that has ever been sought by her in whatever communion she graduated. For all her inspired musings under the hilly skies or the cool shade, the Theri’s life was not wholly one of introspective reverie, free or regulated. The Order, refuge though it proved, was primarily an organization for the propaganda of the Dhamma or ‘Norm,” and its members were all, more or — less, wholly or at times, saviours and good shepherds of stray sheep. Instances of this one and that ‘teaching the<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">39</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">40</a></sup> Dhamma’ will be met with in the Psalms and their story, notably those of Patacara, of Punnika the serf, of Vasitthi, and of Sukka, pupil of the greater preacher, Dhammadinna. Indeed, we find it not hard to picture Sukka* pacing to and fro on the rostrum of her terrace, her audience sitting cross-legged or otherwise, enchanted, spellbound in the dappled shade around her, while from out of the venerable, once sacred tree, near which the group of cells clustered, the elfin face of the Dryad—her ancient votive shrine neglected, yet herself stirred to enthusiasm by this New Woman’s eloquence —leans out from the trunk,</p>
+<p>‘fain to quaff</p>
+<p>That life's elixir, once gained never lost,</p>
+<p>That welleth ever up in her sweet words,</p>
+<p>Even as the wayfarer weleomes the rain. Another Psalmist, Bhadda Kapilani, is also spoken of in the Vinaya (Vin., iv. 290, 292) as a learned and honoured preacher of the Dhamma. And in the Anguttara Nikdya we meet with another Sister, called ‘The Kajangalan ’— namely, of that town—who, though no Psalmist, expounds to an inquiring congregation the very theme, the first question concerning which baffled her notable colleague, Bhadda Curlyhair (dng. Nik., v. 54f.; Ps. xlvi). The two instances—possibly versions of one and the same lecend—of itinerant women debaters,? betray the breaking out of active intellects into less cramped, if unprofitable channels. Organized educational work in the Order must have proved greatly welcome to such temperaments. It may assist readers to gain a purview of how the Theris envisaged their sununum bonum, if I give a summary of my own analysis, together with the number of Psalms in which each aspect is emphasized. The table is not exhaustive, and might be supplemented, and in most cases more than one aspect appears in one and the same poem. The End of Living or of Rebirths, ¢.g., forms almost a ground-wave to be discerned in the majority of the Psalms, if not alyaye the surface-billow.</p>
+<p>1 Ps. Ixv., li. xxxiv., xii. 2 2 Ps. xlvi., xli. SALVATION, NIBBANA, OR ARAHANTSHIP VIEWED</p>
+<p>UNDER—</p>
+<p>A. A Nrgative Aspect.</p>
+<p>(As @ release, a getting rid of.)! (a) Nibbana (the ‘going-out’ of greed, ill-will, anddulness) 5 (vi., xlvii., lxiii., Ixx., lxxiii.). {b) Freedom... ss .. 17 (iL, iv., xb, xi, xvii, xxi, xxiv., xl, xliii., xlv.-xlvii., lil, Ixiii., lxix., Ixx., lxxiii.). (c) Comfort, End to I «» Ii (xxiii, xlix., 1, li, Iv.) dix, Ix.,</p>
+<p>Ixiii., xviii, Isii.). (d) End of Becoming or ‘Life’ 9 (xx., xxii, xxv., xxxi., xlii, xlv., ly., Ixix., Ixx.). (e) End of Craving... «. 10 (xxv.-xxviii., xxix., xxxiv., lii., liv.,</p>
+<p>Ixii., Ixxi.). (f) Rest ... tes tee «. 8 (i, xii, xvi).</p>
+<p>B. A Posirrve ASPEct.</p>
+<p>1. Subjectively considered. {a) Mental illumination conceived as—</p>
+<p>(i) Light ... aes .. 12 (ii., xxiii, xxx, xxxv., xxxvi., xlviii., lvii.-lxi., Ixiv.).</p>
+<p>(ii.) Insight... woe we 8 (xxxvi, xxxviii., xl, xliv., li, 1x.</p>
+<p>lxiv., -Ixxi.), (0) State of Feeling</p>
+<p>(i.) Happiness ... ww. 68 (vi, xxi, xxxix., lvii., bxsiii.).</p>
+<p>(ii.) Cool, calm, content</p>
+<p>(‘sitibhava,’ ‘nibbuta,’</p>
+<p>‘wpasamo.’) ... .. 12 (xiv.-xvi., xviii., xix. xxvi, xxxvii., xxxix., xli., xliv., lvi., Ixx.).</p>
+<p>(iii.) Peace, safety ... ww. Ll (vi, viii, ix. xxix, xxx., xxxviii., xlii., xliv., Ivii., Lxii., Ixsiii.).. (c) State of Will:</p>
+<p>Self-mastery vee w. 14 (xv., xxviii-xxx., xxxii., xxxvi., xb, xlv., xlvii., Ivi., Ivii, lix., lst, - lxiv.).<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">41</a></sup></p>
+<p>2. Objectively considered. (a) As Truth . 8 (liii., lsiii., xvi.). (6) As the Highest Good 1 (slix.). (c) As a supreme opportunity... 1 (v.). (a) As a regulated life ...</p>
+<p>(iii, slviii.). (e) As communion with the</p>
+<p>Best for)</p>
+<p>(xxsviil., xlix., Istii., Ixvil, Isis.,</p>
+<p>Ixx.). (f) As bringing congenial work 5 (xxxiv., lxii,, Isv., Ixvii., Issiiiyt For those who are acquainted with the way in which, in Christianity, the cult of the Madonna and of women saints grafted itself upon, and in part sprang out of, the widely spread cult of tribal goddesses in Kurope,? the question will arise: ‘Can anything of the sort be traced regarding the veneration of these women’s names in the Buddhist scriptures?’ But we are not here dealing with a cult of -@ Woman or women, hence we may scarcely expect anything of positive value to comparative research in this field. Very faint traits of affinity here and there may suggest themselves to the keen flair of the anthropologist. There is, for instance, the association between Theri and tree. Beneath some tree they are wont to sit, to stand, to preach. In the Appendix they are always said to be found beneath, not a tree, but a certain tree :—afinatarasmin rukkhamile. Again, while there is nothing in their names associating them with hill-shrines, as is the case with ‘berg and "burg names of German women-saints, that the Theris are found, for no very apparent reason, seated on hill-tops, I have shown. Once more, is there perhaps in the three sisters of Nalaka in Magadha—Cala, Upacala, Sisupacalasome echo of those local triads of goddesses, or saints that are common in German lore, and which loom, dim with antiquity, in the Semnai or Venerable Goddesses of Greek _ worship,? and in the Trinity of the Norns or Fates?<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">42</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">43</a></sup><sup id="fnref:p36-3"><a class="footnote-ref" href="#fn:p36-3">44</a></sup> Almost, finally, am I tempted to see sienificaries in the form of the refrain adopted by or for the ageing ex-courtezan’s Psalm—that’ of Ambapali— ‘So and not otherwise runneth the rune, the word of the Soothsayer,’ i.e., literally, the Truth-speaker.1 There is no mystic association attaching to the word saccaradi7, where it oceurs elsewhere, hence I lay no weight on this choice of a name for the Master. Nevertheless it is interesting to find these two ancient institutions, the hetaira of the community and the Wise Woman, with her monopoly of seeing things as they have been, are, or will be, combined in one and the same poem.</p>
+<p>ITE In conclusion, let it be said that, while the text of the Commentary containing the life-history of each Sister has been here and there abridged and condensed, the verses have been translated as faithfully as lay in my power consistently with the attempt to convey something of the poetic and religious feeling of the metrical original. To do this for a foreign idiom and an alien and ancient tradition, it was often necessary to expand each bead in some rosary of terms into a phrase. E.y., the end of verse 837:</p>
+<p>vitariga.</p>
+<p>‘Who also have themselves from passion freed, visanyutti</p>
+<p>Unyoked from bondage, loosened from the world, katoktccd</p>
+<p>Who hav e accomplished their appointed task, anisavil</p>
+<p>And all that drugged their hearts have purged away.’ No attempt has been made to force English into the Pali — rhythms. Of these the one that is used in nearly all the — creas is the Hoke. ti is as prevalent in Buddtast metrical coed i eis ahelgads ohne diction as is the iambie five-footed line in ours. The line just quoted may be recited to illustrate it:</p>
+<p>we Bw wyy wv w</p>
+<p>Vitara. aga visay yutta || katakicca aniisavil. Where the metre varies, I have indicated the variety so far as I was able. One of the more interesting varieties is the poem of Ambapali, in which this once famous Thais contemplates her wasted charms. The metre is approximately that which came, in later literature, to be known as the Rathoddhata (or Chariot-borne) variant of the Trishtubh</p>
+<p>Kilaka bhamaravannasadisS</p>
+<p>Jetty black like-the-colour-of-the bee</p>
+<p>Vellitagga mama maddhaja ahup.</p>
+<p>The curling tips of the headgrowth of me were.</p>
+<p>Te jaraiya Sinavakasadiss</p>
+<p>They thro’ age are-like-hemp-and-bark</p>
+<p>Saccavadivacanay anaiifiatha,</p>
+<p>Soothsayer’s word not otherwise. But in two or three cases I have not been able to identify the metre! Studies in Indian prosody so far have been made chiefly in much later literature, when verses were largely made for metres. In these early rhythms, the poet may have been less hampered by precedent and convention. Where the English limps lamely (I pass over the lack in the translator of poetic gift or training), this is in part due to a desire to put in no religious tropes and figures from _ Western traditions. Where they have intruded, notice of<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">45</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">46</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">47</a></sup> the exotic element is given. Some day the Pali gathas will find their William Morris, their Gilbert Murray. ‘In this makeshift venture, I have striven to make the translation such that the English reader, mindful as he goes of wayside warnings in footnotes, might feel confident that the lines before him do not omit subject-matter that is in the original, nor add subject-matter that is not.1 At the same time, let it be readily admitted that the renderings are so far free as to disqualify the book from serving asa ‘crib’ to the student. If my gifted German predecessor in this _ effort could not adhere literally to the text, the English language, with its abhorrence of compound words, its poverty in prefixes and verbal nouns, starts him who wields it at a yet greater distance from the Pali. To . regulate the more careful reader’s confidence, or want of it, in the renderings selected, many words in the Index will be found with the Pali originals appended. ee One more word in this connection. If I have used B ‘ Sister’ in preference to ‘nun,’ it was not, in sooth, that oe the latter term, in its or uginal connotation of nonna, or a mother, was not an adequate, and more than adequat = ‘rendering for Bhikkhuni. It was rather to keep my. Indian — recluses free from such implication of confinement within walls and te lifelong vows as may now attach to the © word ‘nun.’</p>
+<p>It needs no confession of mine to place on record the — help I found, at the initial stage of translation, in Dr. Neumann’s translation of the gathas, as well as in Professor Windisch’s prose rendering of the verses in the Appendix. That with regard to the former, the differences in German and English metrical idiom, combined with, here and there, difference in judgment, should have often _ led me to reach the end bya different way, does not by any _ means obviate the fact of the aid received. Pioneers had.</p>
+<p>‘ Ukkadharo manussinan</p>
+<p>Niccan apacito mayd.'}</p>
+<p>And as my husband, seventeen years ago, introduced me to these dear and revered ladies—.</p>
+<p>- § So me dhamman adesesi therths suppakdsitay’ —so now has he furthered and guarded my efforts with advice and criticism.</p>
+<p>Gladly and gratefully would I record the kindness of those who have helped me in procuring the illustrations —to wit, Mr. J. H. Marshall, Director-General of the — _ Archeology Survey of India, who sent me many photographs of Rajgir, Sahéth-Mahéth, and other places; Dr. T. Bloch, of the Indian Museum, Calcutta ; Mr. C. H. _ Hooper, of Messrs. Thacker, Spink and Co., Caleutia, who — sent me several forest scenes; my brother, C. W. Foley, of Calcutta, who procured for me a selection of views about cers Gaya ; Mrs, Arthur Sehuster, who laid her large collection of photographs, taken on her Indian travels, at my dis- \~ posal; Mr. and Mrs. Ernest B. Havell; and lastly, Mr. F. J. Payne, hon. secretary of the Buddhist Society, G.B. and L, - who has given me valuable assistance in carrying out the work of illustration. “Through their prompt and generous - aid the book might have been interleaved throughout with interesting views of the ancient haunts of the Sisters, had it been practicable.</p>
+<p>C. A. F. RHYS DAVIDE:</p>
+<p>Fuly, 1909. °<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">48</a></sup></p>
+<p>WITH THE</p>
+<p>CHRONICLE FROM THE COMMENTARY BY DHAMMAPALA ENTITLED ‘THE ELUCIDATION</p>
+<p>OF THE HIGHEST MEANING’</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="590" height="814">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 11–42 of the <a href="https://archive.org/details/in.ernet.dli.2015.281866">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p12-1">
+<p>The Thera- and Theri-Gatha : Stanzas ascribed to Elders of the Buddhist Order of Recluses, London, 1883.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>Paramatiha-Dipani, Part V. London, 1893. Discussed by me at the Ninth Congress of Orientalists, London, 1892 (Transactions, iL, p. 393. London, 1893)...&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-3">
+<p>This work consists of commentaries on the canonical works: entitled Udana, Vimiaina- vatthu, Peia-vatthu, beside the two under Alanvaoian&#160;<a class="footnote-backref" href="#fnref:p12-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Die Lieder der Ménche und Nonnen Gotamo Buddho’s, Berlin, 1200 H&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>The Jitaka, or Stories of the Buddha’s Former Births. 6 vols. Cambridge, 1895-1907.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>Johnson defines ‘psalm’ as ‘a holy song.’ There is no indication of ‘psaltery’ having accompanied the recitation of canonical githas.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-3">
+<p>He rewrote in Pali what had been handed down i in Sinhalese, or perhaps i in Tamil. —* See below, p. 178: porauatthakathi- tayay.&#160;<a class="footnote-backref" href="#fnref:p14-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-4">
+<p>T have judged it best not to overload this volume by translating. the Apadina verses. They are adduced to confirm the attha-katha with the words, ‘As it is said in the Apadina,’? This work is now&#160;<a class="footnote-backref" href="#fnref:p14-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Omitting the two poems ascribed to the followers of Pataeara collectively, and assuming that certain poems attributed to Bisset with the same name are by different persons.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>Professor Windisch concludes that these ten Psalms were taken’ ie&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Translated in Rhys Davids’s Buddhist Birth Stories, - See especially pp. 12-14,&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>Windisch, Mira wnd Buddha, p. 222 ff; Rhys Davids, Buddhist India, pp. 177-186. _ instance of a woman attractive to the other sex, and once as”&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Cf, verses 16, 18; 14, 20; 88, 41; 59, 62, 188, 195, 203, 239: latter part of 112, 117, 175; 120, 173,179, 180, ate.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>See. Professor HE. Miiller’s Introduction, Paramatthadipans, \: xiv., “XV. (Ps, Ixviii., Ixix.) ‘are very old compositions,’ because ‘they&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>In one of the shorter Psalms (xlviii.) the narrative form emerges:;&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>The Thirty Sisters heard, and swift sbeved etc. of 2 Therigatha, Preface:&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Zeitschrift der D. M. G., 87, 54 #., especially pp. 77-82.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>See verse 431 7.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>One brief poem makes a bare allusion of this nature, verse 40 n.&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-4">
+<p>The Katha Vatthu, in the Abhidhamma-Pitaka, compiled by Moggaliputta Tissa in the reign of the Emperor Asoka. &amp; Rhys Davids, Buddhist India, p. 179.&#160;<a class="footnote-backref" href="#fnref:p20-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Op. cit,, Introduction.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>We may ignore for present purposes the pious humility which ascribed several shorter gathas to the Buddha himself.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>‘The bidding of the Buddha i done’; ‘the Threefold Lore is won’; 5 ‘vebirth comes now no more.’&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Sami, simiko, pati mean equally owner, lord, husband.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Of. Ps. xxxili,, Ubbiri. ae&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>The fact that bhavanga in this sense occurs frequently in the Commentaries, and, earlier still, in Milinda, and in Netti-Pakarana - (where a bodily and a mental continuwm are distinguished, 91), but -&lt; not in the Pitakas. is not wholly without chronological significance.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Ps, i, v. 188. eS</p>
+<p>3-On the term Amata, of. ‘Questions of Milinda (S.B.E.), vol. Ly 286. The word ‘ state’ in connection with it does, not occur in, the Psalms. — vos S&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Eckenstein, op. cit., pp. 253, 307 #., 486.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>* Tuvan Buddho tuvan Sattha, tuyhay dhit amhi brahmana</p>
+<p>Orasi mukhato jata, ../ (Ps. lwix., verse 836).&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Ps, xxxi.; Ps. Ixxi., verse 384,&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Like unto Sakka o’er the Thrice Ten Gods” Hers is the system or sdsana that they obey; the Master himself is not for them in the foreground of their cult. From whatever motive and through whatever agency the [Skt.] Sisters had found their way into the Order, it is clear that with the change a new and varied life opened up for them. — We see in the verses the expression of energies and emotions newly awakened or diverted into new channels. Hven where the poems breathe rest and peace, their tone is exalted and hedonistic, telling of&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>Anguttara Nikaya, i. 25.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-3">
+<p>‘The loose woman and the nun... have this in common, that they are both the outcome of the refusal among womankind to accept married relations on the basis of the eubjecvion imposed by the fatherage’ (L. Eckenstein, op. ctt:, 5).&#160;<a class="footnote-backref" href="#fnref:p31-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-4">
+<p>Pg, xlvili.-l., lviii., xxx. xxxiv., xxviii, Isx.&#160;<a class="footnote-backref" href="#fnref:p31-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>William Watson. As I have said elsewhere, Matthew Arnold’s lines in Rugby Chapel might have been written of the Theri’s:</p>
+<p>‘Ye like angels appear,</p>
+<p>Radiant with ardour divine’;</p>
+<p>Beacons of hope ye appear;</p>
+<p>Languor is not in your heart,</p>
+<p>Weakness is not in your word,</p>
+<p>Weariness not on your brow.’&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>-V. Hugo, L’Ane.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>Ps, lexi: 2. . tassa pi anto kato mayé !’ Isidasi,&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-4">
+<p>Even of that now have I made an end&#160;<a class="footnote-backref" href="#fnref:p32-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>W.. Watson, Wordsworth’s Grave. The English poet and the Buddhist spirit here. embrace.. Santi or Samatha (peace, calm) is closely allied by the latter with Vipassana (clear sight, insight); and with all good thought is involved also Samédhi or Jhana. (contemplative rapture), and often Pitt (emotional rapture), the Indriya’s (or Bala’s, powers) and Adosa (or Metti, love).&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>This word is in some respects a more adequate translation of Dhamma (Sanskrit, Dharma) than Law, Truth, or Gospel.* By Dhamma is meant one of the five cosmic orders or sequences of happenings in the universe. Beside the order of action (kamma), of the physical forces (wtu), of biological forces (bija, or germs), and of mind, there was, if one may so call it, the moral or regenerative cosmosdhamma-niyama—by which the living universe evolved its Buddhas. and toiled upward out of the eternal round of saysdra towards salvation and the ideal. These five are severally declared in the Canon, put were classified later. See Buddhaghosa’s Commentary on Digha Nikaya, Sutta xiv. ae: a</p>
+<p>_ * Rhys Davids, American Lectures, 38.&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>This twofold classification must, of course, not be taken absolutely. _ It is merely a question of relative emphasis—e.g., B 1 1 is equally a. getting rid of the ‘ Darkness’ of Ignorance.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Sumedha was evidently a born preacher!&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>I refer readers to the deeply interesting opening chapter in Miss ane Eckenstein’ s book, Women under Monasticism.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-3">
+<p>Tw Jana Harrigan. Prolenomena, to Greek Reliaion. vv. 239 Fy&#160;<a class="footnote-backref" href="#fnref:p36-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Hig., in Ps. Isiii. (see p. 110, m. 2); Ps, xxi:&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Sumuttike sumuttini sidhu muttihdmht musalassa;” and the last poem, beginning:.&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>Mantiwatiya nagare raino Koficasea aggamahesty ya.” of. in verse 512 the curious rhythm</p>
+<p>oe vow vow owe vow ow ys vue ca ‘dam ajaray idam amaray idam ajarémarapadam [Skt.] been step-cutting before me, and all honour to pioneers.” is One instance of unnecessarily ‘free,’ not. to say incorrect, wean oo ing, discovered too late for revision, = Daye, amended on p. 19 slightly revising the. Pali text. : mae on&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Sutia Nupitia, verse 836.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-commentators-introduction.html" class="md-footer__link md-footer__link--next" aria-label="Next: THE COMMENTATOR’S INTRODUCTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+THE COMMENTATOR’S INTRODUCTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
