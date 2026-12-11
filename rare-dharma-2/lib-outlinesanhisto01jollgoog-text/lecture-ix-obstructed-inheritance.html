@@ -1,0 +1,721 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-outlinesanhisto01jollgoog-text/lecture-ix-obstructed-inheritance.html">
+<link rel="prev" href="lecture-viii-unobstructed-inheritance.html">
+<link rel="next" href="lecture-x-the-history-of-female-property.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. LECTURE IX. OBSTRUCTED INHERITANCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-lecture-ix-obstructed-inheritance" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. LECTURE IX. OBSTRUCTED INHERITANCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of an History of the Hindu Law of Partition, Inheritance, and ... (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="outlines-of-an-history-of-the-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+OUTLINES OF AN HISTORY OF THE HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i-new-materials-for-a-historical-study-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I. NEW MATERIALS FOR A HISTORICAL STUDY OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-new-materials-for-a-historical-study-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II. NEW MATERIALS FOR A HISTORICAL STUDY OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-new-materials-for-a-historical-study-of-hindu.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. NEW MATERIALS FOR A HISTORICAL STUDY OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-the-hindu-family-system-according-to-the-smritis.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV. THE HINDU FAMILY SYSTEM ACCORDING TO-THE SMRITIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-the-early-law-of-partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V. THE EARLY LAW OF PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi-the-modern-law-of-partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI. THE MODERN LAW OF PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii-the-law-of-adoption-historically-considered.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII. THE LAW OF ADOPTION, HISTORICALLY CONSIDERED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii-unobstructed-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII. UNOBSTRUCTED INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. LECTURE IX. OBSTRUCTED INHERITANCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-ix-obstructed-inheritance.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. LECTURE IX. OBSTRUCTED INHERITANCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-lecture-ix-obstructed-inheritance" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 LECTURE IX. OBSTRUCTED INHERITANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x-the-history-of-female-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE X. THE HISTORY OF FEMALE PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi-succession-to-female-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XI. SUCCESSION TO FEMALE PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii-exclusion-from-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XII. EXCLUSION FROM INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-pp-44-46-burmese-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE @ pp. 44, 46. - Burmese Law
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-note-to-lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL NOTE TO LECTURE VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-lecture-ix-obstructed-inheritance" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 LECTURE IX. OBSTRUCTED INHERITANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-lecture-ix-obstructed-inheritance">Chapter 9: LECTURE IX. OBSTRUCTED INHERITANCE<a class="headerlink" href="#chapter-9-lecture-ix-obstructed-inheritance" title="Permanent link">&para;</a></h1>
+<h2 id="91-lecture-ix-obstructed-inheritance">9.1 LECTURE IX. OBSTRUCTED INHERITANCE<a class="headerlink" href="#91-lecture-ix-obstructed-inheritance" title="Permanent link">&para;</a></h2>
+<p>The Smritis — Females excluded — Females as heirs — Half-blood — Cognates —</p>
+<p>Reunion — Modern Law— Widow: 1. She must be a Dharmapatni.</p>
+<p>2. Chastity. 8. Restrictions on her power of disposal. 4. Other limitations,</p>
+<p>6. Divided estates — Other heirs — Several widows — Daughter-in-law—</p>
+<p>Daughter — Special rules—Growth of these rules — Daughter's son — The son of the daughter’s son — Daughter’s daughter — Parents — Priority of the mother — Stepmother — Brothers — Grandmother. — Half-blood —</p>
+<p>Nephews — Sisters and nieces — Sons of the same mother — Grand-nephews</p>
+<p>— Remote kindred — Mitaksharé system — Bandhus — More than nine</p>
+<p>Bandhus — Smritichandrika — Order of precedence among the Bandhus —</p>
+<p>Bengal system — Exclusion of females in the Bengal School, and in the</p>
+<p>Smritichandriké and Viramitrodaya — Females admitted to succession —</p>
+<p>Maytkha — Mitdéksharé — An objection refuted — Strangers — Succession to an hermit, etc. — Reunion — Exteut and importance of reunion. OBSTRUCTED inheritance has been a subject for contention The Smritia, long before the times of the Mitakshara and Dayabhaga. Each of the standard Smritis has a list of its own of the heirs to one leaving no male issue down to the grandson or great-grandson, and the variety of doctrines embodied in these numerous lists is almost endless. The principal points of difference, however, appear to be the following:— 1. Nothing can be more characteristic than the Intro- Females excluded, duction of Females into the order of heirs in some Smritis, and their total or partial omission in others. The degraded osition of women in ancient India precludes entirely the idea of their having been regarded as heirs of the familyproperty in early times, and several early writers have actually quoted a text from the Veda, in which the general unfitness of women for heritage seems to be pronounced.’ This<sup id="fnref:p211-1"><a class="footnote-ref" href="#fn:p211-1">1</a></sup> principle is still adhered to by the authors of the Dharma- LEcruns sitras, ee ie Vishnu, and the exceptions to it, which are admitted in some of these works, are few and unimportant, Thus the right of the daughter as an heir is referred to by Apastamba (II. 6, 14.4), but he gives her an optional right merely, and places her behind all the other heirs, excepting the King. Gautama (XXVIII. 24) names as heirs to one deceased without male issue: Sapindas, Sagotras and the wife.’ However, it is the apposite remark of the Commentator, Gautama does not mean to constitute the wife an heir by this text. All he means to say is this, that the distant kinsmen shall either take the whole property and provide for the widow, or, if that is not feasible, shall set apart for her maintenance and clothing as much of ’ the landed or other property as will suffice for ‘the purpose, and take the remainder for themselves? Manu mentions the mother and grandmother vaguely as heirs (IX. 217), but in his list of those persons who are heirs in succession to one leaving no male issue, females have no place. Narada assigns (XIE 50) a high rank in the order of heirs to the daughter, but-he does not admit any other female to succession. In nearly all the other metrical works, and in the Vishnu-smriti, the mother, daughter and widow figure among the heirs, though their precise position is not settled. The same difference of opinion as to the right of females Females as has been noticed in the Law of Partition, and there can be be" no doubt that, from the time of the Dharmasiitras to the period of the metrical Smritis, a considerable change of popular feeling must have taken place in regard to the proprietary right of females. The right of the mother and of the daughter appears to have been recognized more early than the claim of the widow to succeed to the estate<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">2</a></sup><sup id="fnref:p212-2"><a class="footnote-ref" href="#fn:p212-2">3</a></sup> 194 of her late husband ; the position of the mother as shown LECTURE in &amp; former Lecture was superior in dignity to the position of any other female family member, and the daughter had acquired a claim to the inheritance even in the time of the Dharmasitras in those parts of India where the custom of making her a Putrika was in vogue. As regards the widow, one way to provide for her in early times was by marrying her to one of the brothers or other relatives of her husband, who took the inheritance, or toa stranger ; but this practice was opposed to the Puritan spirit of the Brahmanical writers. The Niyoga has been explained as another mode of providing for the widow. When the remarriage of widows and the Niyoga were abolished, the widow's right to inherit seems to have developed by the successive stages indicated in the commentary on Gautama. At first the heirs were at liberty either to maintain her or to seta certain portion of the property apart for her maintenance. Then they had to leave a part of the estate at her disposal in every case. The last step would be to give her the entire property. This important right, however, according to most Smriti-writers, does not accrue except under certain restrictions, such as that the late husband must have been divided in estate from his coparceners, that the widow must remain chaste and obedient to her guardians, that she must offer the customary Craddhas, and must not waste the property, etc. 2. A second point of difference concerns the relative Brothers osition of the brothers and parents in the order of heirs. and parents, onsidering the equal nearness of these two kinds of relationship, it is natural enough that the Smriti-writers should have been at variance as to the way in which the riority between parents and brothers should be settled. his question, however, does not seem to have arisen till the time of the metrical Smritis ; or it was too special by its nature to enter into the general plan of a Dharmasitra, as those subjects only are treated in these early works which have some immediate connection with Dharma, or religion. 3. The claims of half-blood to the succession are recog- Haltblood. nized in some of those Smritis only which bear evident marks of recent composition, such as the Sangraha and the Vriddha Manu Smriti.’<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">4</a></sup> 4. Those distant kinsmen, who are referred to as heirs LecrurE in the early Smritis, are designed by general terms only, such as Sapindas, Sakulyas, Sagotras and the like. One cognates thing seems clear, viz., that one and all of these names, however vague they may be, relate to agnates alone. To prevent the property from being diverted from the family is one of the principal objects of all early systems of inheritance. It is only in some of the metrical Smritis and in the Vishnu-smriti, that a class of relatives called Bandhus or Bandhavas is introduced, and this term, according to its common acceptation, includes both agnates and cognates, but chiefly the latter. In the text Of Vishnu, indeed, Bandhu, in the opinion of the Commentators, is used synonymously with Sapinda. But in another Smriti-text, which is variously attributed to Vriddha-Catatapa and to Baudhayana, but not found in the Dharmasatra of the latter, the term Bandhava is explained to apply to nine cognates specially named. 5. Finally, the Smriti-writers have enounced different Reunion, opinions in regard to the influence of the divided or undivided status of a deceased proprietor on the devolution of his estate. The Dharmasitras do not seem to recognize any such influence, except so far that Gautama and Vishnu refer to the status of a Samsrishtin, usually translated by one reunited (with his brothers or other) coparceners. The property of such persons, according to them, shall descend exclusively to his coparceners, in case he has left no issue. The same rule recurs in many of the metrical Smritis. The term Samsrishtin is derived from the past participle Samsrishta, “what is united or joint,” and.may therefore denote any one who possesses united or joint property. It was originally applicable, no doubt, to all persons however distantly related, who had agreed to live united in interests, and their union was naturally the more close because it rested on a special agreement to the purpose. Brihaspati, however, restricts the denomination of Sam- 196 LECTURE srishtin to certain near relatives, who, after previous separation, have again become united in interests. Apart from the case of the Samsrishtin, which, in modern times at least, is rare, the Smritis do not refer to the status of the deceased proprietor except so far that Brihaspati and Katyayana do not make the sonless widow’s right to the succession to attach, except where her late husband had been divided in interests from his coparceners. These two writers, however, are by no means consistent in their statements about this subject. Thus the widow of a Samsrishtin, whose position and rights were closely analogous to those of an undivided coparcener, is expressly called to the succession by Brihaspati. Passing over some minor items of difference between the Modern Law. divers lists of heirs as given in the Smritis, I turn to the Modern Law of Succession to Obstructed Property, which has been built up in the main on two almost identical texts of Yajnavalkya (IL. 135-136) and Vishnu (XVII. 4—13). The widow is the first heir under these two texts. Nevertheless, her right of inheritance continued to be contested in the time of the Commentators even. Thus we hear of one author who denied the widow's right altogether where it was more than sufficient to defray the expense of maintaining her; of another, who would recognize as heir none but the widow of a separate male, in case she had been appointed to raise up issue to him; of a third, who argued that a widow must not follow her pleasure, but practise austerities, and that, therefore, the inheritance can never devolve on her where the parents and other relatives of the husband are living, etc.’ Medhatithi, the earliest Commentator of Manu, is also quoted as an adversary of the widow’s right.? In the authoritative Digests and Commentaries her right is universally acknowledged, but the authors of these works would hardly have found it necessary to enter into such an elaborate refutation of opposite views on the subject, if the point had been quite settled in their time. Besides, they all ieee in placing the following restrictions on the widow's ri 1. She cust have been a Dharmapatni,—+.e., wife married She must for the fulfilment of the sacred law. This rule tends to bea Dbarmaexclude low caste women, because they cannot be admitted patni,<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">5</a></sup><sup id="fnref:p215-2"><a class="footnote-ref" href="#fn:p215-2">6</a></sup> to the performance of religious ceremonies, together with Lecrurr their husbands ; those who have not been married as virgins; and all those women generally with whom no legitimate union has been contracted. The remarriage of widows has been legalized by the British Legislation. 2. Proved adultery operates as a bar to the widow’s Chastity. rights, as will be seen in the Lecture on Exclusion from Inheritance. 8. The widow takes a restricted estate only. The Restricnature of the restrictions on a widow's dominion over her her power estate will be discussed in connection with the subject of disposal. of Stridhana. 4. Some other restrictions on the power of a widow Dither over property inherited from her husband, such as that she has to perform the customary obsequies for him,—that she has to pay his debts,—that she must obey her guardians,— that she must maintain those persons who are a burthen on the estate, and so forth, are either common to the widow with other heirs, or fall under the head of moral rather than legal obligations. 5. All these restrictions may be explained as a remnant Undivided of that feeling which had prompted the entire exclusion of the widow from inheritance in the early period of the Hindu Law, and to the same cause may be traced that restriction of the widow’s right to separated estates which is so characteristic of the Mitakshara Law. But why was this restrictive rule proposed by Vijuanegvara, and not by the Bengal writers as well? Textual authority for his opinion Vijnanecvara gives none, and the texts of Katyayana and Brihaspati, which are quoted in support of Vijnanegvara’s doctrine in later works, do not seem to have been known to him. The only reason assigned by Vijnanegvara himself? for his opinion is this, that division has been discussed previously, and reunion will be treated afterwards. The unsatisfactory character of this reason is obvious. Nor do the other Commentators of Yajnavalkya, Cilapani, and Apararka, assent to Vijnanecvara’s doctrine, though Apa- ‘rarka follows him in his polemics against the opinions of Dharecvara and others, and seems to restrict the widow's right to the self-acquired property of her husband. But neither do Apararka and the Bengal writers agree with.<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">7</a></sup> 198 the Mitaéksharé theory of reunion. Vijnanecvara looks LECTURE upon the rules regarding the property of a Samsrishtin as forming a thorough-going exception to the general rules for the succession to one leaving no male issue. It was but natural, therefore, that he considered the latter as relating to divided estates only, the case of an undivided coparcener being analogous to the case of a Samerishtin. Another and equally important motive for restricting the widow’s succession to the case of a divided person must have been furnished by Vijnanegvara’s peculiar views regarding the heirs to a woman’s property. He makes all her property go after her death in that peculiar line of descent which was originally devised for the separate property of a woman only.' Under these circumstances it would clearly have been a dangerous proceeding to extend the widow’s right of succession alike to divided, undivided and reunited property. The restriction of the widow's succession to the case of Other heirs, a divided coparcener represents an innovation on the ancient law as stated in all the Smritis excepting two isolated texts attributed to Brihaspati and Katyaéyana. On the other hand, after having once established a radical difference as to succession between divided and undivided estates in the case of a widow, Vijnanecvara could not but extend this distinction to the other heirs mentioned after her by Yajnavalkya. Thus it has happened that, in the present day, those provinces which are governed by Mitakshara Law, recognize neither the widow, nor the heirs coming after her, as heirs to an undivided estate. Which other relatives the authorities prevalent in those provinces do recognize as heirs to such an estate, may be gathered from their rules on succession to a reunited coparcener, and on the right of representation. As reunited, so may undivided persons succeed to one another; for reunion, according to the Mayakha and Viramitrcdaya, may take place between all those persons who had been originally united; and between all reunited coparceners there exists a mutual right of succession which, under Mitakshara Law, attaches directly on failure of male issue down to the grandson or great-grandson. From the Law of Representation follows the rule that the coparceners inherit per<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">8</a></sup></p>
+<p>199 stirpes. Divided property is taken by the widow and the Lnorcan rest, both under Mitaksharé and Bengal Law, and Succession in Bengal is influenced so far by the deceased proprietor’s status, that divided brothers, etc., are postponed to undivided brothers, etc. I will now proceed to notice each of these heirs singly. Subject to their radical difference of opinion as to the applicability of their rules to undivided and reunited estates, there exists a general concurrence between the writers of all schools on most minor questions. In addition to what has been said before about the Several widow's right it may be observed that, where there are Vows several widows, they take in equal shares. This is the doctrine of the Mitakshar&amp;, which has been repeated in the Maytkha, Viramitrodaya, Smritichandrika, Sarasvativilasa Vivddatandava, Vaijayanti and other Digests. The Viramitrodaya adds, that where there are wives belonging to several castes, those of equal caste take first, and those of a different caste afterwards. The Madanaparijata states, that wives belonging to the four castes shall take four, three, two shares and one share respectively.? These rules’ have now become obsolete, as intermarriage between different castes has been prohibited. The Sarasvativilasa lays down that, in cases of competition between a wife who has a daughter and a wife who has no daughter, the immovable property belongs to the former alone, whereas the movable property 1s to be shared equally by both. But where there is no other wife, the wife who has no daughter shall take the-entire property. This rule professes to be based on the Smritichandrikaé, but in reality the case in hand is not distinctly referred to in that work ;‘ and if Rudradeva’s opinion is to be adopted, it must be adopted on his own authority. On failure of the widow, says Nandapandita, the property Daughterof a sonless man is taken by his daughter-in-law, and not *-4™ by his daughter.’ He takes great pains to substantiate<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">9</a></sup><sup id="fnref:p218-2"><a class="footnote-ref" href="#fn:p218-2">10</a></sup><sup id="fnref:p218-3"><a class="footnote-ref" href="#fn:p218-3">11</a></sup><sup id="fnref:p218-4"><a class="footnote-ref" href="#fn:p218-4">12</a></sup><sup id="fnref:p218-5"><a class="footnote-ref" href="#fn:p218-5">13</a></sup> 200 a this theory by a reference to the saying of Brihaspati, that the wife is half of her husband’s body, and by other arguments. Balambhatta also mentions the daughter-in-law as an heir, placing her after the paternal grandmother. Nevertheless, the claim of the daughter-in-law has not been admitted by any of the standard authors. Accordingly, the next heir after the widow is the Daughter. daughter. Her interest in the estate is in general subject to the same restrictions as the widow's. Iu a division between several daughters, it is necessary to distinguish between married and maiden daughters, poor and wealthy daughters, and daughters who have or who do not have male issue. There is no part of India where all these distinctions obtain together, and there is little foundation for any of them in the Smritis.. 1. All schools agree in preferring maiden daughters to married ones, ‘This is the only distinction with regard to the daughter's right which is noticed in the Vivadachintamani. 2. The Mitakshara Law is very clearly stated in the following passage of the Viramitrodaya (p. 181): “Amongst the daughters also, first let the unmarried daughters take the paternal property; in their default, the married daughters; amongst these also, first the unprovided (poor) ones, and on failure of them the provided (wealthy) ones; all in the same predicameut, however, take the property, dividing it equally.” The same law is laid down with more or less precision in all the other Digests based on the Mitakshara, both the translated and the untranslated ones. 3. The Dayabhaga, after the unmarried daughter, calls all those married aughters to the succession who actually have, or are likely to have, male issue. Barren daughters and those who have only brought forth female children do not inherit at all. Widows destitute of male issue are also disqualified from inheriting under Bengal Law, but this disability has now been removed. It is worthy of remark that Nandapandita, though writing in Benares, réjects expressly the doctrines of the Mitakshara on this subject, and endorses the theories of the Bengal School, adding to them, however, the sensible rule that the maiden daughter shall not receive her deceased father’s property at once, but that it shall be employed in order to defray her maintenance and the wedding expenses out of<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">14</a></sup> 4. The Smritichandrika agrees with the Bengal School so Lecturg far that it pronounces the entire exclusion of those daugh- 1%. ters who, “owing to barrenness or some other cause,” are destitute of male issue! This rule has been actually enforced in several South Indian cases. It should be observed, however, that it is not countenanced by any of the other authorities of Southern India. 5. Where there are several daughters of the same class, they take equal shares. Those authors who prefer daughters having or likely to Growth ot have male issue to those deficient in this quality, assign as these rules. the reason of this preference the spiritual benefits conferred on the grandfather by the birth of a grandson. The ultimate reason for the universally prevailing theory that unmarried sisters have a prior claim to married ones must be sought in the great care displayed by the Indian Legislation in providing for the marriage expenses of young damsels, the performance of the marriage ceremony before she had attained the age of puberty being viewed in the light of an imperative duty. The further doctrine of the Mitakshara, that poor married daughters shall take before rich married ones, may be attributed to practical motives of asimilar kind. At the same time, it is evidently connected with the peculiar theory of the Mitakshara regarding the meaning of the term Stridhana, which will be discussed further on. There is no reason, the Mitakshara argues, why Gautama’s text on the devolution of Stridhana (XXVIII. 24) should not be applicable to the paternal, as well as to the maternal, estate. This reasoning does not hold good, unless the term Stridhana is interpreted according to its etymological meaning as denoting “the property of a woman” in general. It is certainly not accidental, that the Bengal writers, who refer the term Stridhana to the separate property of a woman only, do not quote the text of Gautama in connection with succession to a male. The daughter's son is not mentioned as an heir by Yajna- Daughter's valkya and Vishnu, nor by Apararka and Qilapani in *™ their Commentaries on Yajnavalkya. Baloka, as cited in the Dayabhaga (XI. 2, 274) would tuck him on at the end of the whole series of heirs given by Yajnavalkya, and the Vivadachintémani makes his right inferior to that of the parents. On the other hand, we learn from the<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">15</a></sup> Lecture Dayabhiga (ibid. 23, 29) that Govindaraja, the old 1X. Commentator of Manu, was for inserting the daughter's “~~ son even before married daughters in the order of heirs, and that his right to succeed on failure of daughters was also expressly acknowledged by Vi¢varapa, the predecessor of Vijuanegvara, by Bhojadeva (XI. century), the predecessor of Govindaraja, and by Jitendriya. His position as next heir after the daughter is now recognized all over India, the Mithila School not excepted.’ The custom of addressing</p>
+<p>Craddhas to the maternal grandfather is very old, and considering the particular importance which is attributed to Craddhas by the Bengal writers on inheritance, the right of the daughter’s son might be deduced from his duty to offer Craddhas. But this explanation would not hold good outside of Bengal, and it is far more likely, therefore, that the right of the daughter's son has to be traced to the custom of appointing a brotherless daughter to become a</p>
+<p>Putrikaé. Vijna@negvara has taken great pains to establish the right of the daughter’s son, as he does not refrain from proposing such an artificial interpretation as this that he is referred to by the particle cha, “and,” which, in the text of</p>
+<p>Yajnavalkya, follows immediately after the word duhitarag,</p>
+<p>“the daughters.” In the Madanaparijata, the same force is attributed to the particle eva in the text of Yajnavalkya?” The son The same expletive particle has been held out as justifyofthe ing the introduction of the daughter's grandson after her son. daughter's Lakshmidhara, as quoted in the Sarasvativilasa (§§ 632, 633,</p>
+<p>653—656), teaches that property devolving on a daughter who has a son assumes the nature of unobstructed property, and is passed on by the daughter's son to his own son, in case he was alive at the time of the devolution of the Daughter's estate® But as it is not quite clear whether the author of deughter. the Sarasvativilisa meant to make this theory his own,‘ it does not possess more than a historical interest, and the same may be said of the attempt of Balambhatta to introduce the daughter’s daughter after the daughter's son.&gt;<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">16</a></sup><sup id="fnref:p221-2"><a class="footnote-ref" href="#fn:p221-2">17</a></sup><sup id="fnref:p221-3"><a class="footnote-ref" href="#fn:p221-3">18</a></sup><sup id="fnref:p221-4"><a class="footnote-ref" href="#fn:p221-4">19</a></sup><sup id="fnref:p221-5"><a class="footnote-ref" href="#fn:p221-5">20</a></sup> The rule that, on failure of the daughter’s son, the inherit- Lecrurs ance passes to the parents has been adopted, though not 1% without a contest,! by all the leading authorities; but there parents, is a direct conflict of authority as to whether the mother or the father is to take first. This diversity of opinion has been called forth by the ambiguity of the term ‘the parents’ in the text of Yajnavalkya. Considering that the closely analogous text of Vishnu mentions the father first, and the mother afterwards, and that the older Smritis take a very unfavourable attitude towards women’s right of inheritance, it is not doubtful, from a philological point of view, that those Commentators are right who make Yajnavalkya say the same as Vishnu. The opinion of Vishnu is followed by Jimatavahana, Crikrishna, Calapani and other writers of the Bengal School, “by Balambhatta (Lakshmidevi), Apararka, Nilakantha, ‘Nandapandita, Devannabhatta, and by several other eminent authorities, whose opinions are cited in the Viramitrodaya and other works.? Vijnanecvara, however, places the mother before the father, chiefly because the Sanskrit compound Mdtdpitarau, the parents, means literally mother and father; and this doctrine has been adopted by Vicvecvara in his Commentary on the Mitakshara-« and in the Madanaparijata ; by Narayana, in his Commentary on Manu; by Rudradeva, in the Sarasvativilasa ; by Vachaspati, in the Vivadachintamani; by Chandegvara, in the Ratnakara; and by Micarumigra (Lakshmidevi), in the Vivadachandra? ‘The three last named authors, who belong to the Mithila School, found their opinion on a different reading in the text of Vishnu, by which the mother is placed before the father in the order of heirs. Kamalakara also follows the Mitakshara, and says that the rule of Vishnu relates to a father who is unequal in caste to his son. In the Viramitrodaya the pri-<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">21</a></sup><sup id="fnref:p222-2"><a class="footnote-ref" href="#fn:p222-2">22</a></sup><sup id="fnref:p222-3"><a class="footnote-ref" href="#fn:p222-3">23</a></sup><sup id="fnref:p222-4"><a class="footnote-ref" href="#fn:p222-4">24</a></sup> Lecture ority of the father’s or mother’s claim is made to depend on IX. their superiority in virtue. Madhava and Varadaraja do not decide the point. The opinion that both parents shall take together, dividing the property equally, is universally reprobated.! Priority of 1t would be useless to argue this question on general themother. orounds, This is done by the Indian Lawyers, who, besides referring to the philological argument quoted above, allude to the superior dignity of the father and to the superior efficacy of his Craddha to those offered by the mother on the one hand, and to the pre-eminence of the mother to the father and to her nearer propinquity to the son on the other hand, and quote divers texts in support of both propositions. That the Smriti-texts, with the exception of one text of Brihaspati, make in favour of the nearer claim</p>
+<p>’ of the father, is undeniable. It may also be said that the great pains taken by Vijnanecvara and the elaborate and artificial character of the arguments adduced by him in order to prove the correctness of his doctrine, tend to show that it was an innovation in his own time. This innovation, however, may have been founded on actual usage, and there is no sufficient reason for swerving from the letter of the law in all those provinces where the Mitakshara is the paramount authority; and besides, in Mithila, where all authorities agree in preferring the mother to the father.</p>
+<p>Moreover, by following the Viramitrodaya, rather than the</p>
+<p>Mitakshara, in Benares, the Courts would impose on themselves the arduous task of examining and weighing against one another the religious merits of the father and mother;</p>
+<p>by following the Smritichandrika in South India, they would offend against the doctrine of both the Mitakshara and the Sarasvativilasa ; and by following the Mayakha in</p>
+<p>Western India, they would have against themselves: not only the Mitakshara, but the Viramitrodaya, Vivadatandava and Subodhini, which works, though inferior to the</p>
+<p>Mayikha, are still considered as subsidiary authorities in<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">25</a></sup><sup id="fnref:p223-2"><a class="footnote-ref" href="#fn:p223-2">26</a></sup> The stepmother is incapable of inheriting under Bengal Lecture Law, and the way in which Vijnanegvara speaks of the 1. mother’s right of inheritance and to a share on partition, step shows distinctly that he did not mean to grant any such mother. right to the stepmother, though many Digests of the Mitakshara School take a different view of the stepmother’s right on partition. Balambhatta is ‘the only writer who mentions her as an heir. Under Bombay Law she may be brought in among the heirs as a female Sapinda.’ On failure of the parents, the inheritance descends to the Brothers. brothers under the leading texts of Yajnavalkya and Vishnu. It has been seen, however, that the relative position of the parents and brothers as heirs was not settled in the epoch of the Smritis, and the same uncertainty has continued to prevail in the time of the Commentators, Some authors propose to reconcile the conflicting Smriti-texts on this subject by the rule that the parents shall take ancestral property, whereas self-acquired property shall belong to the brothers.” The Smritichandrika (XI. 4, 14), Vaijayanti and Apararka, following a text of Brihaspati, state, that the brother may inherit before the mother in case she permits it, but not otherwise. The Viramitrodaya (193) makes the prior claim of the parents or brothers to depend on their individual merit. On the other hand, the text of Manu (IX. 217) on the paternal grandmother’s right to inherit after the death of the mother, has caused some writers to place the paternal grandmother before the brothers in the Grandmother.<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">27</a></sup><sup id="fnref:p224-2"><a class="footnote-ref" href="#fn:p224-2">28</a></sup> 206 order of heirs. This course has been adopted by Devanna- LECTURE bhatta writing in the South, and by Nandapandita writing in the North, of India, and before them by Dharegvara (11th century).! The Viramitrodaya has recourse to the same method as in the two previous cases. It regulates the precedence between the grandmother and the brothers according to their relative merit. The leading authorities in every part of India, however, have conformed entirely to the doctrine of Yajnavalkya and Vishnu. The persistency of this doctrine is shown by the fact that it has also been adopted by Haradatta in his Commentaries on Gautama and Apastamba and by the Commentators of Manu, though the literal meaning of Manu’s text (IX. 217) implies that the grandmother shall take immediately after the mother. Whether stepbrothers have any claim to the inheritance Half-blood. according to the leading Smriti-text, depends entirely on the question as to which is the best of the several readings of Yajnavalkya’s text on reunion (II. 139). If Apararka! and Qilapani’s reading and Apararka’s interpretation of it is to be followed, half-brothers can never succeed to one another; and Aparirka says accordingly (in his gloss on II. 138) that uterine brothers alone (take the inheritance) on failure of the parents, on account of their propinquity, and not the stepbrothers? Nilakantha does not give the stepbrother a place here, but he makes him inherit after the grandmother, and together with the grandfather’ The Vivaidachintamani does not insert the stepbrother after the brother in the series of heirs, though it considers him to be mentioned as an heir in a text of Devala (p. 154, Sanskr. text) and acknowledges his right, where he was reunited with his deceased stepbrothers (pp. 157—160). All the leading authorities, however, from Vijnénegvara and his predecessor Vigvarapa‘ downwards, make the half-brothers succeed on failure of uterine brothers, on the ground of propinquity and because the general term Bhrdtar in the text of Yajnavalkya must be used to denote both uterine and stepbrothers, uterine brothers being designed by the word Sodara. The authors quote besides some express<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">29</a></sup><sup id="fnref:p225-2"><a class="footnote-ref" href="#fn:p225-2">30</a></sup><sup id="fnref:p225-3"><a class="footnote-ref" href="#fn:p225-3">31</a></sup><sup id="fnref:p225-4"><a class="footnote-ref" href="#fn:p225-4">32</a></sup> On failure of brothers of the half-blood, the inheritance Lzcrurs descends to the sons of brothers of the whole blood; and on 1% failure of the latter, to the sons of brothers of the half-blood. In cases of competition between brothers and Nephews. nephews, the latter are in general excluded by the rule, that the Sapindas take according to the degree of their nearness, but they succeed to the interest of their father in the property of a predeceased brother of his, which had not yet been divided at the time of their father’s death. The reason of this rule lies in this, that, as stated in the Madanaparijata, their own father has died after the claim to his deceased brother’s property had already vested in him. Some authors insert after the brother the sister, and Sisters and after the nephew the niece; but this view is refuted in the "°™ Mayiakha, Vivadatandava and other works. The Vaijayanti rests it on the following grounds: 1. A grammatical rule of Panini on the meaning of the word Bhrdtar. 2. The equal propinquity of brothers and sisters. 3. Manu’s text (IX. 212) on the sister’s right to succeed along with brothers to the property of a reunited coparcener. The sons of sisters shall take after brother's sons. Balambhatta (Lakshmidevi) agrees with Nandapandita, and though the view that sisters and nieces shall take after brothers and nephews has never gained general ascendency, it is important from a historical point of view as evidencing the growing friendly disposition of the later Jurists towards female succession. The same remark applies to the rule which extends the Sons of succession of the half-blood to those brothers who have the ‘esse same mother in common. This rule is not given any-<sup id="fnref:p226-1"><a class="footnote-ref" href="#fn:p226-1">33</a></sup> 208 Lecrurk where except in Nandapandita’s Vaijayanti,! and the order of precedence among brothers and sisters of the whole blood and of half-blood is established as follows by that writer :—1, brothers of the whole blood; 2, sisters of the whole blood; 8, sons of the same father; 4, sons of the same mother. Grand-nephews come in directly after nephews under Grandnephews, Bengal Law, and according to Aparirka, Varadaraja and Nandapandita. But the Mitakshara, Madhaviya, etc., assign to them a lower place in the order of heirs, as will be seen directly. The nephew is the last of those heirs who are enumerat- Remote kindred. ed singly by Yajnavalkya and Vishnu. On failure of them attaches the succession of remote and very remote relatives, who are designed by these two writers, as in the other Smritis, by those vague and general terms denoting relationship in general which have been briefly referred to ‘before. The vagueness of the ancient rules on this head left a very wide scope for the interpretatory skill of the Commentators, and their divergence both in questions of principle and of detail is very considerable. The principal difference between the Bengal School and the other schools as to the succession of males consists in the<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">34</a></sup></p>
+<p>209 method adopted by the Bengal writers of testing the Leorons claims of an heir by the principle of spiritual efficacy and of introducing under this method a number of cognates between the agnates, instead of placing them after the aguates, as the other schools do. Under the Mitakshara system, affinity is in reality the sole text of the priority of an heir, though the spiritual benefits conferred by him on his deceased relative are occasionally referred to as an additional reason for his right to succeed. Nor has the term Sapinda retained its original meaning in the language of Vijnanecgvara. It does not denote “ a kinsman connected by funeral oblations,” but it means one who has particles of the body in common with his deceased relative, more particularly a blood relation within six degrees, The same explanation is given by Vigvegvara in the Madanaparijata, by. Nandapandita in the Vaijayanti, and by other writers who have followed the system of Vijnanegvara; and it is easy to see how decisively this theory must have operated in favour of the principle of affinity and against the principle of spiritual efficacy in determining the order of succession. Thus Jimatavahana (Dayabh. XL 1, 37—42) deduces both from the express text of Baudhayana and from the derivation of the word Sapinda as denoting one connected by funeral oblations, the doctrine that Sapinda relationship includes the agnates within three degrees only, as far as the Law of Inheritance is concerned, though he admits that, for questions of impurity caused by a death and the like, the number of Sapindas amounts to seven.! Vijnanecvara nowhere refers to a distinction of this kind, and the natural inference is, that the term Sapinda means agnates within six degrees whenever he usesit. Nor does he ever quote Baudhayana’s text on Sapindaship. Passing to the details of the Mitakshara system, I will Mitakahara first advert to an important omission in Colebrouke’s trans- *¥*e™- lation, which, though noted by Dr. Biihler and other Sanskritists, seems to have given rise to several misconceptions. In Mit. IT. 5,5, the two Sanskrit words a Sapta-<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">35</a></sup> 210 mat have been left untranslated, and the second sentence LECTURE in that paragraph ought to run as. follows:—“In this manner must be understood the Succession of Sagotra ’ Sapindas as far as the seventh (person).” The Sagotra Sapindas are the first of the two principal classes into which the Mitakshara divides the Gotraja heirs of Yajnavalkya’s text; the second class being the Samanodakasi.¢., the more remote Gotrajas, from the seventh to the thirteenth degrees inclusive. The whole group of Gotraja heirs is, however, headed by the paternal grandmother, who takes before the paternal grandfather under a text of Manu (IX. 219), and probably also because the mother under Mitakshara Law takes before the father. The paternal grandmother is followed by the paternal grandfather and his sons,—.e., the paternal uncles, and by their son’s sons, in other words, the cousins of preepositus ; then comes the aternal great-grandmother, great-grandfather,together with heir sons and grandsons, and so on, in each line up to the thirteenth degree, or as far as the relationship can be ascertained. Simple as these rules may seem, they are not sufficient in order to establish the order in which the agnates take under Mitakshara Law. It has been pointed out long ago by the Sastris that the enumeration of the agnates in the Mitakshara is not extensive, but exemplificative; and Messrs. West &amp; Biihler have shown that, in the opinion of Vijnanegvara, the designation of Gotraja Sapindas belongs to all agnates within six degrees, while those removed further than six degrees come within the definition of Samanodakas. The question as to the order of precedence between these numerous heirs has given rise to much diversity of opinion. Passing over the opinions of earlier writers, I will only notice the arrangements proposed by Messrs. West &amp; Biihler, and quite recently by a native scholar, V. N. Mandlik.’ The distinctive feature of the Rao Saheb’s system is its close adherence to the letter of the rules of Vijnainegvara and of his Commentator Vigvegvara. At the head of the Gotraja Sapindas he places those eighteen heirs ending with the great-grandfather’s grandson, who are expressly named by Vijnanegvara. Then come twelve other heirs, down to the grandson of the seventh male in ascent, who are mentioned<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">36</a></sup></p>
+<p>211 by Vigvegvara in the Subodhini. Lastly, the descendants Lecrurs from the fourth to the sixth degrees of praepositus, the descendants from the third to the sixth degrees of his brothers, the descendants from the third to the sixth degrees of his paternal uncles, and so on, are added on the strength of Vijnanegvara’s general definition of the term Sapindas. The great objection to this system lies in the low position assigned to the grand-nephew, to the sons of a cousin, and to all other relatives of the same degree, the nd-nephew coming in as the 34th, the son of a cousin as the 42nd, heir, etc. The exclusion of the fourth generation in each line by Vijnanecvara and Vigvegvara is, probably, connected with their general theory about the right of representation, which, as stated in the last Lecture, is not extended beyond the third descendant by either of these authors. Now this narrow view has been entirely overruled in the present day by the teaching of the other authorities as far as the deceased owner’s own line is concerned. It seems but reasonable, therefore, that the same principle should be applied to the lines of the father, grandfather, and more remote ancestors. For the same — reason I am unable to agree entirely with either of the two systems proposed by Messrs. West &amp; Biihler, though under these two systems the position of the grand-nephew is very satisfactory. I would submit for consideration the following arrangement which is based on textual authority thus far, that it accords itself in its first part at least with the system proposed by Apararka, the colleague of Vijninecvara, ‘A translation of this Section of Apararka’s Commentary has been given in Rajkumar Sarvadhikari’s Lectures, pp. 648-649. As, however, the MS. used by my learned predecessor appears to have been deficient in the second portion, I subjoin the text and a translation of it. (For the Sanskrit, see Appendiz.) There the uterine brother is a specially near Sapinda, because he presents water, etc, to the same persons (as the deceased owner himeelf). His son is slightly removed, because he presents one ball fo his own father, who ‘is tha brother of prepositus, and does not receive a ball from the latter. This man’s son is more distant than he is, because the balls he gives to his own father and grandfather are addressed to different persons. But this last man’s son is very remote, because he presenta all the three balla to different persons. Thus the brother, his son, and his son's son are the three nearest Sapindas in the father’s line. The same rule applies to the grandfather’s and great grandfather’s lines. On failure of them the three descendants, viz., the son and the reat,—i.¢.. sons, grandsons, and great gtandsons of each of the three paternal ancestors beginning with the father are heirs (in succession), by reason of their Sapinda connection with prepositus. 212 and by Vijnanecvara’s Commentator, Nandapandita.” From LECTURE the subjoined Table of Sagotra Sapindas under Mitakshara Law, the wives of collaterals and descendants have been omitted, the question as to their position and rights having to be discussed afterwards in connection with the rights<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">37</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">38</a></sup></p>
+<p>218 ¥ trust that this system will not be objected to on the Tnorcas ground of its being rather hard on the fifth, sixth, and seventh descendants of the owner. It is quite an exceptional thing for a man to have a great-great-grandson alive at the time of his death, not to mention more remote descendants. On the whole, the order of the precedence among the more remote Gotraja Sapindas must always remain an open question, but thus much seems clear that the narrower view of the Mitakshara as to the great grandson’s right having been broken through in the case of unobstructed inheritance, it would be inconsistent to adhereto it in the case of obstructed inheritance. After the Gotrajas, the Mitakshara calls the Bandhus, or Bandhus. cognates, to tle succession. That the Bandhus correspond as exactly as possible to the cognates of the Roman Law follows from the definition of Vijnanecvara, who says, that the term Bandhu is an equivalent for Bhinnagotra Sapindas, —i.e., blood-relations within six degrees, who belong to a different family. This definition occurs in an earlior Section of the Mitékshara (II. 5,3). In treating of the succession of Bandhus (IJ. 6) Vijnanecvara, under the before quoted text of Baudhayana or Vriddhe Catatapa, divides them into three species, viz, a man’s own Bandhus, his father’s Bandhus, and his mother’s Bandhus. Each species consists of three Bandhus, and these may be briefly described as being, in the first case, the first cousins of prepositus; in the second case, his father’s; and in the third case, his mother’s first cousins, with the restriction that Sagotra cousins are excluded in all the three cases, as being included under the term Sagotra Sapindas. Each of these nine Bandhus takes on failure of the one preceding in order. 1t is clear that this enumeration is not meant to be exhaustive, but exemplificative. Which other relatives have to be supplied in Vijnanegvara’s opinion, may be seen from his observations on the term Bandhu in the Section on Succession to a Partner in Business. Taking all his remarks on the meaning of Bandhu or Bhinnagotra Sapinda together, and comparing them with what he says about the meaning of Sapinda in the Section on<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">39</a></sup> 214 Marriage,’ the male Bandhus in Vijnanegvara’s system may LECTURE be supposed to include the following persons :? 1. In the deceased owner's own line: the male issue within four degrees of the daughters of his descendants; 2. Inthe father’sline: the male issue within four degrees of the daughters of his father’s decendants; 3. Inthe mother’s line: all relations within four degrees. The extension of the Bandhus to four degrees only is in accordance with the rule that Sapindaship in the female line does not extend beyond four degrees. The later Digests outside of Benyal agree in the main More than nine Banwith the teaching of the Mitakshara. One point is quite dhus. clear, viz., that the opinion sometime held as to the restriction of the term Bandhu to the nine Bandhus specially mentioned is not countenanced by these works. Thus the Viramitrodaya (p. 200) says, that the maternal uncle must needs be included in the term Bandhu in the text of Yajnavalkya (II. 135) The Vivadachintamani (Calc. ed., 156), in enumerating the heirs, paraphrases Bandhu by matuladih, “the maternal uncle and the rest” Elsewhere also the two _ Synonymous terms, Bandhu and Bandhava, though denoting relationship in general, are not seldom explained in the same way. Thus Haradatta, in commenting on the phrase “the mother, father and their Bandhus,” in a text of Gautama (VI. 3), says that their Bandhus means “ the maternal uncle, the paternal uncle, and the rest.” The Sarasvativilasa (§ 647) interprets the term Bandhava by “the maternal uncle and the rest, and the son of the father’s sister and the rest.” * Madhava (p. 55, ef. Goldstiicker, 27, note), in commenting on Yaj. II. 149, interprets Bandhava by “maternal uncles and the rest.” Varadaraja (). 47), in commenting on a text of Katyayana relating to Stridhana, gives precisely the same explanation of the term Bandhu.<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">40</a></sup><sup id="fnref:p233-2"><a class="footnote-ref" href="#fn:p233-2">41</a></sup><sup id="fnref:p233-3"><a class="footnote-ref" href="#fn:p233-3">42</a></sup><sup id="fnref:p233-4"><a class="footnote-ref" href="#fn:p233-4">43</a></sup> Vijnanegvara's definition of Bandhu, as being convertible Lecrunz with Bhinnagotra Sapinda, is repeated in the Viramitro- ** daya (p. 199), Vivadatandava,’ Sarasvativilisa ( § 586) smritiand other Digests of the Mitaksharé School. The Smriti- chaudriké -chandrika, on the other hand, lays down the general rule (XI. 5, 15) that where, in any of the three groups of distant relatives, viz, Sapindas, Samanodakas and Bandhus, one of the textual (Vachanika) nearest kinsman should be wanting, his place shall be taken by another, who is somehow equaltohim. In support of this rule he quotes a text of Gautama (XXVIII. 21). As for the order in which the Bandhus take, it has Order of been proposed by Messrs. West &amp; Biihler to place the nine Leese Bandhus specially named at the head of the Bandhus ; Bandhus. and after them the others in the order of propinquity. This arrangement is based on the principle proclaimed in the Mayakha that incidental heirs are placed at the end. The same principle is virtually enounced by Vijnanecvara himself (Mit. II. 5. 2). It may be questioned, however, whether the uncle should not come in as the very first of the Bandhus. In one passage of the Mitaékshara, when engaged in explaining the term Bandhu, Vijnanegvara refers back to the above definition, and gives to understand that this definition includes primarily the maternal uncle ; and in another passage he says similarly, that the maternal uncle is the first of the Bandhus.? The author of the Viramitrodaya seems to be of the same<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">44</a></sup> 216 Ison opinion, as he points out the absurdity of making the maternal uncle’s son an heir, and excluding the maternal uncle himself, who is more nearly related to the deceased than his son. The passages quoted before from Haradatta, etc., likewise name the uncle as the first of the Bandhus. In the Treatises on Funeral Oblations, and in Sanskrit literature in general, there are several indications tending to show that the relation between a maternal uncle and his nephews was one of special intimacy in India, as amongst other archaic nations,—e. g., among the ancient Teutonic tribes. Whether this institution may have to be traced to the un certainty of paternity in primeval times, or to the view that maternity being more visible, is therefore a nearer kind of relationship than paternity, or whatever other opinion may be entertained of its origin, it is spread over the whole world, and together with it the succession of the nephew to his maternal uncle’s property, which is simply the converse of the uncle’s right to succeed to his nephew. Taking for granted then that the maternal uncle was a specially favoured and influential relative in India, it is but natural to suppose that, in this country as elsewhere, his general position did not fail to influence his rights as an heir. Vice versd, the nephew may be supposed to have possessed a preferential right to succeed to his maternal uncle. An essentially new system of Bandhu relationship under Mitakshara Law has been recently proposed by Rajkumar Sarvadhikari} He takes the three Bandhus each as indicative of the three principal classes of Bandhus, and not as embracing the nine Bandhus specially named only. This theory has the advantage of giving a clue to the order of precedence among the Bandhus. However, though it is developed with rigorous logic frum the data put forth by its author, there is no sufficient foundation for these data in the Mitaksharaé to command its ready acceptance. The distinctive feature of the Bengal system, which con- Bengal system. sists of the insertion of the Bandhus between the agnates by virtue of the principle of spiritual efficacy, has been referred to before. There exists much difficulty as to the way speaks of the relatives called Bandhus, as consisting of the Bandhus on the mother’s side, such as the maternal uncle and the rest. This text oocurs in the Section on Inheritance TI. 12. 2), but it has not been correctly rendered by Colebrooke. Idatticker, ibid, 27, note, and 30,<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">45</a></sup></p>
+<p>217 in which this principle has to be worked out in each case. Lecrurs lt would not be easy, however, to say anything new on this subject after the exhaustive discussion it has met with in several decisions of the High Court of Bengal, and in the Lectures of previous ‘l'agore Professors. Another point of difference between the Mitakshara and Exclusion of females Dayabhaga concerns the position of females among the in the remote heirs. In this case, however, Devannabhatta, Mitra- !</p>
+<p>Bengal</p>
+<p>School, micra and other writers of the Mitakshara School side with the Dayabhaga. Those Indian writers who deny the right to inherit of the distant female relatives found their opinion chiefly on two ancient texts, which declare the general incompetency of women toinherit. It has been pointed out that these texts have no bearing on the Law of Inheritance originally ; but this is a historico-critical question, which does not concern us here. The Dayabhaga takes these texts toshow that females can never inherit except those mentioned in special Sinriti-texts, viz., the widow, daughters, mother and the paternal grandmother, who, according to Jimitavahana, takes after the paternal grandfather. ‘The same opinion, says the Dayabhaga, is conveyed in the text of Yajnavalkya (II. 135) on Succession, by the term Gotraja, “a family member,” literally “born in the family,” which excludes female Sapindas, because they are not born in the same family.’ I must note here au important variation of reading in the text of Yajnavalkya just quoted. The Dayabhaga reads Gotrajd, and this use of the masculine singular form (“a male family member”) ‘precludes absolutely the notion of any female Gotraja being called to the succession under this text. The same reading is given by all other Bengal writers, including Kullaka, the celebrated Commentator of Manu,? and by the Mithila writers? and it may be traced to the Commentary of Aparirka.‘<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">46</a></sup><sup id="fnref:p236-2"><a class="footnote-ref" href="#fn:p236-2">47</a></sup><sup id="fnref:p236-3"><a class="footnote-ref" href="#fn:p236-3">48</a></sup> 218 Looking at this reading from a philological point of view, LECTURE it must be confessed that it is very acceptable, as it corresponds to the term immediately following, Bandhur, which is also a singular form used in a collective sense. But whatever may be the intrinsic merit of this reading, it is not the reading recognized by Vijnanecvara. The Mitakshara exhibits the plural form Gotraja—.e., “ family members,” and this reading has been adopted in all the Bombay, South-Indian and Benares Digests except Apararka. It is obvious that the adoption of this reading creates And in the Smritithe possibility of female succession, which, under the other chandriké reading, is absolutely precluded. But though the plural and Viramitrodaya. form Gotraja, “family members,” may include female relatives, it does not necessarily do so. This point is insisted upon in the Smritichandrika (XI. 5), which states, that although there would be no objection from a grammatical point of view to considering the plural form Gotraja as a compound of two genders, including both male and female relatives of the Gotraja class, it would be necessary to show a special reason for such an assumption as this, the primd facte view of the matter being that it relates to male Gotrajas only. Moreover, Devannabhatta goes on to say: The general incapacity of women to inherit is declared in the Cruti (Veda), and the term Gotraja, in the text of Yajnavalkya, must, therefore, be referred to males only, just as the term Putra (son) in another text, which is discussed by the Commentator of the Apastamba-sitra. Finally, Devannabhatta sefutes the opinion of Vijuanegvara, that the paternal grandmother is to take as a Gotraja relation, her right attaching, in his opinion, directly on failure of the mother (XI. 4,6—11). The position thus assigned to the aternal grandmother is the only point of difference tween the Bengal and Smritichandrikaé doctrines. The Viramitrodaya (174-175 ; 196—200) likewise, while refuting both the Dayabhaga and the Smritichandrik&amp; doctrine Lecture regarding the position of the grandmother, endorses the /%- theory that females cannot inherit except under special texts. It refutes the opinion of Vidyaranya (Madhava), that the Cruti relative to the exclusion of women admits of a different construction, and refers to the wives of paternal uncles, etc., as instances of excluded females. Passing to those Digests, which show themselves favour- Females able to female succession, I will remark first that the admitted to opinion of Madhava has been correctly stated by Mitramigra. Madhava says, indeed, that the Vedic text, which is quoted in support of women’s incapacity to inherit, relates really to their incapacity to take a portion at the solemn Soma sacrifice, and this interpretation has been adopted by Madhava’s successor Varadaraja (40). The Sarasvativilisa, though often referring to the same text in connection with succession, quotes with approval an interretation of it (§ 336), under which the incapacity to merit is restricted to the case of a division between a father and his sons! Nor is the author of the Sarasvativilisa behindhand in applying this principle to obstructed inheritance. He refutes (§§ 583—585) the doctrine of the Smritichandrika, that the, paternal grandmother takes immediately after the mother, and asserts that the opinion pronounced by Vijnanecvara on this subject is the correct one. Madhava’s and Varadaraja’s statements regarding the succession of remote kindred are extremely brief, and contain no reference to the great-grandmother, etc. But from what has been said before about their general opinions regarding the right of women, it follows that this omission cannot be intentional, and that these writers, quite on the contrary, may be supposed to have favoured the claims of the wives and daughters of collaterals even.. In corroboration of this view it may be pointed out that Varadaraja, in<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">49</a></sup> 220 treating of Succession to Stridhana (p. 52), takes the plural LECTURE . form Svasrivadyan, “the issue of the sister, etc.,” in a text of Brihaspati to relate both to male and female issue, and to prove that both males and females should have a claim to the heritage. Of the Benares and Bombay Digests, the Vivadatandava, Subodhini and Madanaparijata do not refer to the wives and daughters expressly, but neither do they exclude them anywhere. The Vaijayanti (XVII. 10), while disapproving altogether of the Succession of the Nine Technical Bandhus, on the ground that the sister and the sister’s son are nearer relatives than the son of the father’s sister and the rest, introduces the sister and the father’s sister, etc., as heirs, where the great-grandfather’s line has been exhausted down to his great-grandson. It may be noticed en passant that Nandapandita agrees with other advocates of women’s rights in applying the text of Manu on the right of the nearest Sapinda to females, though Sapinda in that text is used in the masculine gender? ‘The sister and her sons, etc., are also mentioned among the mother’s Sapindas, who are to inherit “on failure of the father’s Sapindas ;” but who the father’s Sapindas are does not become clear. The Mayakha Maydkha. shows itself far more favourable to female succession than any other of the standard Digests. It agrees with the Mitakshara in placing the grandmother at the head of the Gotrajas, whom it designs as Gotraja Sapindas ; but it does not copy the remark of the Mitakshara, that the Gotrajas consist of three groups of relatives,—the grandmother, the Sapindas, and the Samanodakas. This is no doubt because the Mayukha recognizes the right of the sister also, whom it inserts directly after the grandmother. The reasons adduced for this proceeding are highly interesting, and I may be allowed to quote that passage of the Mayikha in full, particularly as it has not been rendered correctly<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">50</a></sup><sup id="fnref:p239-2"><a class="footnote-ref" href="#fn:p239-2">51</a></sup></p>
+<p>221 in Borrodaile’s translation. -After having stated that, on</p>
+<p>LECTURE failure of the paternal grandmother, the inheritance belongs to the sister, and having quoted in support of this proposition texts of Manu (IX. 187) and Brihaspati, showing that the right to succeed depends on propinquity, Nilakantha goes on to say: “And (she inherits for that reason also) because she is also born in her brother's family (like other Gotrajas), and partakes therefore of the qualities of a Gotrajarelation. It is true that she does not come within the definition of a Sagotra relation. But this (quality of being a Sagotra relation) is not mentioned here as a condition of taking the inheritance.” The locus standi thus created for the sister is that she takes as a Gotraja relation, according to the etymological meaning of that term as denoting one born in the same family. This, as pointed out by Messrs, West &amp; Biihler, shows, that all those females who are born in the same family,—ie., all daughters of male Sapindas —are heirs under Mayikha Law. Nor is it probable that Nilakantha meant to exclude the wives of male Sapindas, for he brings in the grandmother as a Gotraja relative. The Mitakshara finally takes a different view of the</p>
+<p>Mitékmeaning of Gotraja than the Mayiikha. It includes in this shara. term all gentiles,—z.e., all those blood-relations who belong to the same family (Gotra),—and this definition, while in. cluding the wives, tends to exclude the daughters of Gotrajas, because these, by their marriage, pass into a different Gotra, and marriage is obligatory under the Hindu Law. The daughters can, therefore, come in: as Bandhus only, That they do take as Bandhus under the Mitakshara follows from Vijudmegvara’s observations on the meaning of Sapinda, in the Chapter on Marriage, and from the fact that he does not say (like Jimitavahana) that Sapindaship for marriage purposes is different from Sapindaship as applicable in the Law of Inheritance. To the male Bandhus, as given before, we shall thus have to add :—1. The daugnters of the owner's descendants within six degrees ;,2. In his father’s line, daughters within six degrees, and their female issue within four degrees. The order in which they take is very difficult to ascertain, thus much seeming probable, however, that the sisters take after their brothers. The wives of collaterals may be supposed to come in directly after their respective husbands. Against this view of the Mitakshara Law it has been</p>
+<p>An objecurged that the Mitakshara must be supposed to have recogtion 222 LecTuRE nized the binding force of the texts on the disqualification of women to inherit, and of the corresponding rule that this general disability can only be removed y special texts, because the general authority of the Veda and of refuted. Baudhayana is acknowjedged in the Mitakshara.’ However, the Mitakshara nowhere quotes the said Vedic text, nor does the Mayikha. Another western author, Apararka, though acquainted with that text, takes it as an expiane. tory statement only (Arthaveda) and not as a rule (Vidhi)? Vijnaénegvara would have explained it in the same way, most probably, if he had chosen to quote it: for their general reverence of the Cruti and Smriti has never prevented the Indian Commentators from explaining sway such parts of the old law as did not suit their own system. An implicit recognition of the general capacity of women to inherit may be found in the statement of Vijnanegvara, that the texts on exclusion from inheritance are applicable to women as well as to men. The answers of the Castris and -popular practice equally afford reason to believe that the succession of females was persistently admitted in Western India. In the other provinces the opposite view has carried the day, but it is important to observe that this view, though confirmed by such standard works as the Vivramitrodaya and Smritichandrika, was not universal either in Benares or Madras, and that clear vestiges of a different current of opinion may be traced in @ number of important Digests of these two provinces.</p>
+<p>here no relations are in existence, the inheritance goes Strangers. to strangers,—such as the spiritual teacher or pupil of the deceased, the Brahman community, especially learned Brahmans, and lastly to the King, whose right of succession does not, however, arise in the case of property left by a Brahman. There is reason to suppose that this last rule does not correspond to actual usage, and that the Kings were unscrupulous in taking any property which was not claimed by immediate descendants. In a remarkable sage of the drama Sakuntala (Act VI) a king is highly extolled because he has failed to confiscate the property of - @ rich merchant who had left no son, but a pregnant widow behind him. A special line of descent is ordained for the property of Succession hermit,ete, Members of a religious order. The law on this subject is</p>
+<p>) Mandlik, 371. * See ante. principally based on a text of Yajnavalkya (II. 137), which Lecrors has four interpretations: 1. The heirs referred to in this I&lt;. text are three in number, the two last terms forming a Karmadharaya compound, denoting a religious brother of the same School. The three heirs have to be connected in the inverse order with the three classes of proprietors, who are mentioned in the first half of the text, the spiritual teacher succeeding to the property of a student, etc? 2. There are three heirs, but they have to be read in the direct order, the spiritual teacher succeeding to the hermit as according to Vishnu? 3. There are four heirs, the member of the same order being an independent heir, who takes on failure of any of the three first heirs. The three first heirs have to be read in the inverse order 4, There are four heirs, who succeed in their order to each of the three persons mentioned in the first half of the sentence. &lt;According to Apararka, the last term (Akatirthin) denotes either a member of the same sect, or one dwelling in the same holy place, such as Benares.’ Nandapandita shows himself acquainted with all these four doctrines. The question as to whether the descent of reunited pro- Reunion. rty is governed on the whole by the same rules as the Fevelution, of undivided estates, or whether there exists an altogether separate line of descent in the case of: reunited coparceners, is one of the points of contention between the Mitaéksharé and the Dayabhaga. Jimitavahana considers Yajnavalkya’s text regarding the devolution of obstructed property to be applicable to reunited as well as to undivided coparceners, except as far as the rival claims of several brothers are concerned, and most of the special rules regarding reunion have been inserted by him in the Chapter on a Brother’s Right to Inherit Obstructed Property, by which proceeding the Chapter on Reunion has been excessively shortened in the Dayabhaga. The Dayabhaga doctrine has been adopted as usual by the other writers of the Bengal School. Jimitavahana, in his turn, seems to have got his opinion from one of ‘te other Commentators of<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">52</a></sup><sup id="fnref:p242-2"><a class="footnote-ref" href="#fn:p242-2">53</a></sup><sup id="fnref:p242-3"><a class="footnote-ref" href="#fn:p242-3">54</a></sup><sup id="fnref:p242-4"><a class="footnote-ref" href="#fn:p242-4">55</a></sup> 224 Yajnavalkya, Apararka prefaces the texts of Yajnavalkya LECTURE on reunion (III. 138, 139) as follows:—“&lt;It has been stated that the property of a sonless brother, on failure of a widow, daughters and parents, goes to his brothers. To this (general maxim, Yajnavalkya) adds a special rule.” This shows clearly that Apararka agrees with Jimitavahana, and not with Vijnanecgvara, who says in the corresponding portion of the Mitakshara (II. 9.1):—“ The author (Yajnavalkya) next propounds an exception to the maxim that the wife and certain other heirs succeed to the estate of one who dies leaving no male issue.” The other writers of the Mitakshara School have in the main followed Vijnanecvara; only Mitramigra has explained the Mitakshara doctrine of succession to a reunited coparcener in a very peculiar manner, which looks like an attempt to reconcile it with the Dayabhaga doctrine, though he expresses his entire disapproval of that doctrine in one place (p. 205). His own system of succession toa sonless reunited coparcener is based on a casual remark of Vijnanegvara about a text of énkha, and stands as follows: Brothers, father, mother, virtuous wife and coparceners, sister, unreunited Sapindas and Samanodakas. However, this system differs from the Mitakshara, so much that it can certainly not be viewed as based’ upon it, and can have no authority even in the Benares School. In the Mithila School the property of a reunited coparcener, like the property of one undivided, goes first to his widow. Practically speaking, cases of reunion seem to have Extent and importance become very rare in most parts of India, though I am of reunion, informed that they are not quite uncommon in Benares. The applicability of the term reunion has moreover been restricted by most writers by means of a literal interpretation of the text of Brihaspati, which states that he who, after previous separation, dwells again with his father, brother, or paternal uncle, is termed reunited. Some writers, however,—such as Nilakantha, Knmalakara, and Mitramicra, —state this enumeration of relatives with whom reunion may take place to be exemplificative merely, and to include all relatives from whom one may have separated. The writers of the Mithila School extend the denomination of Sainsrishtin to all kinsmen between whom a junction of stock has taken place, and this, as pointed out before, seems to have been the original meaning of this term. Leaving aside the remaining rules of the modern Jurists regarding reunion, I will not omit to note, however, that the subject Lecruze of reunion, though practically unimportant, is highly Ix. interesting from a historical point of view, on account of the light thrown by it on the analogous case of undivided atatus, and on account of the way in which the Mitakshara Order of Succession to Undivided Estates, as shown before, has been influenced by succession to reunited ones.</p>
+<p><em>Scan pages 211–244 of the <a href="https://archive.org/details/outlinesanhisto01jollgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p211-1">
+<p>This text is taken from the ritual of the Soma offerings, and declares in reality that women are not entitled to a portion of these offerings. See West &amp; Bihler, 126 note; Bithler, Baudhiyana II. 2, 3, 46 note. In Baudhayana’s Dharmasitra and in Yaska’s Nirukta (III. 4), this text is referred to inheritance, The first clause of the text, as quoted by Baudhayana, is clearly an interpolation.&#160;<a class="footnote-backref" href="#fnref:p211-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>The reading “ stri cha and the wife” has been adopted by Professor Stenzler in his edition,and by Professor Bihler in his translation, of Gautama. It is vouched for by the standard commentary of Haradatta, by the same writer's commentary on Apastamba by Nandapandita’s Vaijayanti and other Commentaries. The reading “‘stri va, or the wife,” which would give her a nearer claim to the inheritance than the other reading, is found in several copies of the text and in the Mitikshara, Viramitroday&amp;, Dayabhaga and other Digests. An analogous text is quoted from the Dharmasitra of Paithinasi or Cankhalikhita, to the effect that the brothers, parents, or eldeat wife shall inherit.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-2">
+<p>(For the Sanskrit, see Appendir.)&#160;<a class="footnote-backref" href="#fnref:p212-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>The diffcult text of Yajnavalkya (II. 139), on reunion. which has called forth a host of different interpretations (see Goldetiicker, 7-8; Mayne, [Skt.] 502; Mayr’s Ind. Erbrecht, 134, etc.), is usually referred to the succession of stepbrothers. Aparirka. however, reads (for the Sanshrit, see Appendix) and explains “a half-brother, even if united. shall mot take the property of a half-brother; a full brother shall take it, though not reunited, but a half-brother never.” The correctness of this reading and interpretation is confirmed by Cilapani and Vachaspati-migra.&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>Mitakshara IT. 1.8—14, 31—35; Viram., 142—154; Apararka (MS.)&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-2">
+<p>Kull. on M. IX. 188.&#160;<a class="footnote-backref" href="#fnref:p215-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>Mat. IT. 1, 30.&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-1">
+<p>See Lecture XI.&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>May. IV.8, 9; Viram. 132; Smritich. XI. 1, 57; Sarasvati. [Skt.] 513. The corresponding passage of the Mitaksharaé has been omitted in Colebrooke’s translation.&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-2">
+<p>(For the Sanskrit, see Appendiz.)&#160;<a class="footnote-backref" href="#fnref:p218-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-3">
+<p>See also Dayabh. XI. 1, 47.&#160;<a class="footnote-backref" href="#fnref:p218-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-4">
+<p>See Smritichandrika, ibid, and [Skt.] 1. 25.&#160;<a class="footnote-backref" href="#fnref:p218-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-5">
+<p>(For the Sanskrit. see Appendix); Gloss on Vishnu XVII. 5, In his Gloss on XVII, 6. also Nandapandita says: “On failure of the heirs, beginning with the son and ending with the daughter-in-law, the daughters shall take the wealth.” it, the remainder being delivered to her after her marriage.’&#160;<a class="footnote-backref" href="#fnref:p218-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-1">
+<p>(For the Sanskrit, see Appendiz.)&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-1">
+<p>See also Smritichandrika XI. 2, 18.&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-1">
+<p>Mayne, [Skt.] 477.&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-2">
+<p>(For the Sanskrit, see Appendiz.).&#160;<a class="footnote-backref" href="#fnref:p221-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-3">
+<p>This seems to be the import of the difficult [Skt.] 646.&#160;<a class="footnote-backref" href="#fnref:p221-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-4">
+<p>See [Skt.] 562. 565.&#160;<a class="footnote-backref" href="#fnref:p221-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-5">
+<p>Balambhatta’s favourable disposition towards female rights has been combined with the supposed female authorship of the commentary attributed to Balambhatta. See Rajkumar Sarvadhikari’s Lectures, pp. 482- 483. 669. The same explanation, however, does not hold good in the case of Nandapandita..&#160;<a class="footnote-backref" href="#fnref:p221-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>See Lakshmidhara’s elaborate refutation of the theory that the parents inherit before the daughter’s son. Sarasvativ. [Skt.] 657—709.&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-2">
+<p>Dayabh. XI.3; Dayakr. I. 6; Dipakalika (MS.); Balambhattatika (MS.); Apararka (MS.) ; May. IV. 8, 14,15; Vaijayanti (MS.); Smritichandri. XI. 3, 1,9; Vir., p. 188. etc.&#160;<a class="footnote-backref" href="#fnref:p222-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-3">
+<p>Mit. I. 3; Subodhini and Madanaparijata [Skt.] ; Niarayana’s gloss on M. IX. 217. (For the Sanskrit, see Appendiz.) ‘The mother being dead and the father who takes after her having died afterwards; Sarasvativ. [Skt.] 570—572; Vivadach. 293—299 (Tagore); Dig. V. . 8, eccoxxiv; Vivadachandra (MS. )&#160;<a class="footnote-backref" href="#fnref:p222-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-4">
+<p>Kamalakara, i in the Vivadatandava, after stating first the opinion of Vijnanegvara, and then the contrary doctrine of “Apararka, Jimitavahana, that part of India. and the Madanaratna,” goes on tosay (fur the Sunskrit. see Appendir):—&#160;<a class="footnote-backref" href="#fnref:p222-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>But in truth the prior claim of the mother is established. therefore that order of precedence which is stated in the texts of Vishnu and the rest, relates to a father of unequal caste.” This shows that Colebrooke has erred iv referring Kamalakara among the advocates of the father's prior claim.&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-2">
+<p>This doctrine. which is most usually attributed to Crikhara, is also put forth by Kullika in his gloss on M. IX. 217. He is refuted by Rayhavananda. Nundauachiriya is silent.&#160;<a class="footnote-backref" href="#fnref:p223-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>West &amp; Buhler.&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-2">
+<p>This opinion is delivered in the Ratnakara. as quoted in the Vivadachintaémani, p. 155 (Sanskt. text) and in Cilapani’s gloss on Yajn. II. 135. Culapani, relying on a text of Devala, says ( for the Sanskrit, see Apendiz): “The right of the parents to inherit even when brothers are in existence concerns property acquired by the father, grandfather and other (ancestors). What has been acquired without detriment to the paternal estate belongs to the brothers alone, though parents are living.” This remark appears to have been taken from the corresponding part of Apararka’s Commentary, though Apararka’s remarks in the first instance relate to the property of an adulterous widow only. Such property. according to Apararka, shall go to the parents or brothers. (For the Sanskrit, see Appondiz.) The decision is as follows: ‘If the property has been acquired by the brothers without using the paternal wealth. through common exertion, the brothers alone shall be heirs, though the parents be living. Rut if the property has been acquired by the father, grandfather, and the rest, the right of inheritance does not belong to the brothers, but to the parenta.” See also the Kalpataru, as quoted in the Vivadach., ibid., and in the Viram., 192. Smriti-texts in favour of the succession of the half-blood.&#160;<a class="footnote-backref" href="#fnref:p224-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-1">
+<p>Smritich. XI. 4; Vaijayanti XVII. 7. In both works the contrary opinions of Vijnaneovara (Mit. II. 5, 2) is expresely refuted.&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-2">
+<p>(For the Sanskrit, see Appendiz.)&#160;<a class="footnote-backref" href="#fnref:p225-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-3">
+<p>May. IV. 8. 16, 20.&#160;<a class="footnote-backref" href="#fnref:p225-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-4">
+<p>Mit. II. 4,6; Dayabh. XI. 5, 10.&#160;<a class="footnote-backref" href="#fnref:p225-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-1">
+<p>(For the Sanskrit, see Appendiz.) The view that the Mayikha appears to allow the sons of a brother who is dead to share slong with surviving brothers (Mayne. [Skt.] 484) has been called forth by Borrodaile’s entirely erroneous translation of May. IV. 8. 17. A perfectly literal translation of the Sanskrit text, which is the same in the Bombay lithograpbed edition 41a and in N. V. Mandlik’s edition, p. 54, has been given by the latter. What Nilakantha means to say is this, that nephews. though their claim has been barred at the time of their uncle's death by their own father being then alive, succeed to their father's share of the property of their decensed uncle and divide it with their other uncles under the Law of Representation, in case their father dies before the division of his brother's property has been effected. This is precisely the opinion of Vijnanegvara and the other writers.&#160;<a class="footnote-backref" href="#fnref:p226-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>After having established the general right of sisters to inherit, Nandapandita goes on to say: (for the Sanskrit, see Appendix) :— “Then those brothers who are sons of the same mother and father shall inherit in the first instance, because possessing more particlés of their father’s body (than their sisters) they are the next of kin. On failure of them. those sisters who are daughters of the same mother and father shall inherit, because they are more nearly related (to the deceased owner) than brothers born of a different mother, and because the suns of a different mother are distant through their mother, and the sons of a different father through their father. But on failure of sisters the (the half-brothers) shall also inherit under the text: Where there are bo’ uterine brothers and stepbrothers, the uterine brothers shall take alone in spite of the existence of a stepbrother. And then the sons of the same father shall take first, and the sons of the came mother afterwards, because the seed is superior (to the womb) and because the nearness determines the order (of heirs). Thus, supposing a man to have bad two wives and two sons by the one wife. one son by the other wife, the mother of two sons subsequently marries another husband, and bears another son to him. so that she has three sons. In that case, if one of the two sons by her first husband should die. his property is taken by the son of the same mother and father in the first instance. On failare of him it is taken by the son of the same father, though he is born of a different mother, because the seed is superior (to the womb). On failure of him it goes to the son of the same mother and of a different ather,”&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>The etymologically correct explanation of the term ‘Sapinda.’ under which it is connected with the funeral oblations. occurs outside of Bengal also.—e. g.. in the Smritichandrika. Sanskarakanda Chapter on Marriage, where Sapinda is defined as follows :— (For the Sanskrit, see Appendiz): “ Those who give Pindas (funeral balls) to the same person are Sapindas,”&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>West &amp; Bithler's Dig., 124-125; Mandlik, 876-—386,&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>of distant female relations in general</p>
+<p>——20 [Skt.] —L47 [Skt.]</p>
+<p>[Skt.] —l-57</p>
+<p>[Skt.]— Daughter's son [Skt.] —'—42</p>
+<p>—15 [Skt.]</p>
+<p>[Skt.] </p>
+<p>j—28</p>
+<p>Brother</p>
+<p>Daughter</p>
+<p>Owner 1 [Skt.] 7 —Wife 51—52—,— grandmother [Skt.]— Great-great-grandmother [Skt.]—</p>
+<p>Great-grandmother [Skt.]—</p>
+<p>Mother 8—9—</p>
+<p>Grandmother 18—14— Great-grand father’s great-grandmother grandfather&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>Nandapandita’s rules have been</p>
+<p>translated by Colebrooke, Mit. II. 5. 5,</p>
+<p>note. He agrees with Apararka as far</p>
+<p>asthe three first degrees in the three</p>
+<p>lines of the father, grandfather and</p>
+<p>great-grandfather are concerned, but he in- Great-</p>
+<p>serts mother’s Sapindas after these, and does</p>
+<p>not say distinctly in which order the more</p>
+<p>remote relations are to take.&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>The above had been written long since, when Rajkumar Sarvadhikari'’s Tagore Lectures, published 1882. came into my hands. I rejoice to observe the perfect agreement. up to the 39th heir, of the above arrangement with the one proposed by him.&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>It is true that some works give different rules about the extent of Sapindaship, according as it relates to impurity, marriage, or inheritance, This view is taken, [Skt.] g. in the DayaBhaga (XI. 1, 38—42). But in those works which do not establish different sorts of Sapindaship for different purposes, the general rules on Sapindaship must apply to all cases indiscriminately. The statements of the Viramitrodaya (pp. 156-157, 199-200) on this subject are hardly consistent.&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-2">
+<p>See Weat &amp; Biihler, 133—137.&#160;<a class="footnote-backref" href="#fnref:p233-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-3">
+<p>As for the wrong interpretation put on this passage in the case of Gridhari Loll Roy v. The Government of Bengal, see Prof. Goldstiicker’s paper on the Deficiencies, etc., p. 26, note.&#160;<a class="footnote-backref" href="#fnref:p233-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-4">
+<p>In Mr. Foulkes’s translation read—‘ The son of the father’s sister” for “ the father’s sister.”&#160;<a class="footnote-backref" href="#fnref:p233-4" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>(For the Sanskrit, see Appendiz.) Though the Bandhus are Sapindas, they are mentioned separately, because they belong to a differ- ent Gotra, or family. The Vivadatandava quotes and refutes along passage attributed to Apararka, to the effect that the three Bandhus of one’s own only can inherit. The [Skt.] of Aparirka, quite on the contrary, contain the statement that these three Bandhus do not inherit alone (For the Sanskrit, see Appendiz.) “On failure of Gotrajas, a Bandhu (inherits), —i.e., the sons of the father’s sister, of the mother’s sister, of the maternal uncle and other (cognates).” 2? The first passage occurs in the Commentary on Yajnavalkya III, 24. There the word Matula (maternal uncle) is explained as follows: “The word Matula refers by implication to one’s own Bandhus, to the mother’s Bandhus, and to the father’s Bandhus, as wellas being (also) connections through a female. They have been enumerated in the gloss on the text (of Yajnavalkya II. 135), called the wife and the daughter.” The earlier passage of the Mitakshara here referred to is Vijnanegvara’s definition of the term Bandhu (Mit. II. 6). In commenting on II. 149, Vijnanegvara&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>‘Tagore Law Lectures, Mr 130&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>(For the Sanskrit, see Appendiz.) Read in Colebrooke’s translation (Dayabh. XI. 6, 10): “ And for the further purpose of excluding females related as Sapindas (or the wives of Sapindas), since these do nut spring from the same line,” instead of “since these also sprung from the same line,” ? Glogs on M. IX. 187, Kullika’s follower Raghayananda has the same reading (gloss on 185).&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-2">
+<p>See Vivadach. p. 164; Vivadachandra (MS.)&#160;<a class="footnote-backref" href="#fnref:p236-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-3">
+<p>Several [Skt.] of the text of the Yajnavalkya-smriti, especially those coming from Bengal, appear likewise to have preserved this reading. and it has been adopted from them in the two Calcutta Editions of the Sanskrit text of that work, and in Professor Stenzler’s Edition. Mandlik’s Edition has the other reading. Though Apararka does not admit distant female relations to the succession, he does nct base this rule on the Cruti. On the contrary. he says :— (For the Sanskrit, see Appendiz.) The explanatory text--Therefore women are feeble and incompetent to inherit—has to be applied conformably to circumstances in corroboration (of rules otherwise established). It must be referred, therefore, to the ease where there are sons.&#160;<a class="footnote-backref" href="#fnref:p236-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>In the Sarasvativilisa this interpretation is attributed to Vijnanegvara, Asahaya, Medhatithi and others. It is actually found in the Commentary of Aparirka (see the preceding note). It may occur in the lost portion of Medhatithi’s Commentary on Manu, though the analogous text of Manu, IX. 18, is interpreted differently by Medhiatithi. In the Mitakshara I have not been able to find anywhere a reference to the said Cruti-text. The Sarasvativilasa. in one place [Skt.] 144), quotes a text of Gautama on women's incapacity to inherit (read “ women take no share of the inheritance, because they are Niri:driya’”), which is certainly not authentic. The quotations in the Sarasvativilisa, as observed before, are extremely unreliable,&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-1">
+<p>This passage has been omitted in Colebrooke’s Mitaksh. IT. 5. 5. note, where the greater part of Nandapandita's dissertation on this subject has been translated..&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-2">
+<p>The above rendering accords iteelf in the main with Mandlik’s tranelation. Borrodaile: “‘ And (the next rank is} hers, both from her being begotten under the brother's family name, and there being no further reservation with respect to the gentile relationship (Gotrajatva), it does not particularly specify the same gentile kindred. Neither is she mentioned in the text on the occasion of taking the wealth ; [but as next of kin she succeeds].” In this translation the pronoun Wf is referred to the sister, instead of to the abstract noun @alaar&#160;<a class="footnote-backref" href="#fnref:p239-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>Mitakeh. II, 8; Viramitr. 202; Sarasvativilian [Skt.] 614—624; Madhav. 87-38 ; Vivadachint.. Jagannatha, Mayikha. K: ikara, etc.&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-2">
+<p>Madanaratna, Cilapani. The same opinion is referred to by Kamalakara, Ni tha, Mitramicra. ? Dayabh. XI. 6, 35, 36; Dayakr, I, 10, 35, 36.&#160;<a class="footnote-backref" href="#fnref:p242-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-3">
+<p>Smritich. XI.7. Apararka.&#160;<a class="footnote-backref" href="#fnref:p242-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-4">
+<p>Vaijayanti XVII. [Skt.] 1.&#160;<a class="footnote-backref" href="#fnref:p242-4" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-viii-unobstructed-inheritance.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. LECTURE VIII. UNOBSTRUCTED INHERITANCE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. LECTURE VIII. UNOBSTRUCTED INHERITANCE
+</div>
+</div>
+</a>
+<a href="lecture-x-the-history-of-female-property.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. LECTURE X. THE HISTORY OF FEMALE PROPERTY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. LECTURE X. THE HISTORY OF FEMALE PROPERTY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
