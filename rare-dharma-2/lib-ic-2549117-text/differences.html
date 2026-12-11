@@ -1,0 +1,428 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2549117-text/differences.html">
+<link rel="prev" href="dharma.html">
+<link rel="next" href="evolution.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. DIFFERENCES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. DIFFERENCES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Dharma (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+DHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. DIFFERENCES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="differences.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. DIFFERENCES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-differences" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DIFFERENCES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="right-and-wrong.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. RIGHT AND WRONG
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-differences" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DIFFERENCES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-differences">Chapter 1: DIFFERENCES<a class="headerlink" href="#chapter-1-differences" title="Permanent link">&para;</a></h1>
+<h2 id="contents">CONTENTS<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h2>
+<p>CONTENTS LECTURE Ll. Differences Il. Evolution</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0006.jpg" alt="Page 6 of the scan: a picture, a plate or a page with little text." loading="lazy" width="482" height="720">
+<figcaption><strong>Scan page 6.</strong> Page 6 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0007.jpg" alt="Page 7 of the scan: a picture, a plate or a page with little text." loading="lazy" width="482" height="720">
+<figcaption><strong>Scan page 7.</strong> Page 7 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 6–7 of the <a href="https://www.indianculture.gov.in/rare-books/title=Dharma/nid=2549117">original scan</a>.</em></p>
+<h2 id="11-differences">1.1 DIFFERENCES<a class="headerlink" href="#11-differences" title="Permanent link">&para;</a></h2>
+<p>Waewn the nations of the earth were sent forth one after the other, a special word was given by God to each, the word which each was to say to tle world, the peculiar word from the Eternal which each one was to speak. As we glance over the history of the nations, we can hear resounding from the collective mouth of the people this word, spoker out in action, athe contribution of that nation to the ideal and perfect humanity. To Egypt in old days, the word was Religion; to Persia the word was Purity; to Chaldea the word waa Science; to Greece the word was Beauty; to Rome the word was w; and to India, the eldest-born of His children, to India He gave a word that summed up the whole in one, the word Dharma. ‘That is the word of India to the world..</p>
+<p>Bat we cannot speak this word, so ful} of meaning, so vast in its Out-reaching force, without making our bow at the feet of him who is the greatest embodiment of Dharma that the world has ever seen—our bow to Bhigshma, the son of Ganga, the mightiest incarnation of Duty. Come with me for a while, travelling five thousand years back in time, and see this hero, lying on his bed of arrows on the field of Kurakghetra, there holding Death at bay, until the right hour should strike. We pass through heaps upon heaps of the slaughtered warriors, over mountains of dead elephants and horses, and we pass by many @ funeral pyre, many a heap of broken weapons and chariots, We come to the hero lying on the bed of arrows, transfixed with hundreds of arrows and his head resting on pillow of arrows. For he has rejected the pillows they brought him of soft down, and accepted only the arrowy pillow made by Arjune. He, perfect in Dharma, had, while still a youth, for the sake of his father, for the sake of the duty that he owed to his father, for the sake of the love he bore to his father, made that great vow of renouncing family lite, renouncing the crown, in order that, the father’s will might be dons, and the father’s heart be satisfied. And Shantanu gave him his blessing, that wondrous boon, that Death should not come to him until he came at his own command, until he “willed to die. When he fell, pierced by hundreds of arrows, the sun was in his southern path, and the season was not favourable for the death of one who was not to return any more. He used the power that his father had given him, and made Death stand aside until the sun should open up the way to eternal peace and liberation. As he lay there for many a weary day, racked with the agonies of his wounds, tortured by the anguish of the mangled body that he wore, there came around him many Rshis and the remnants of the Aryan kings, and thither came also Shri Krebna, to see the faithful one. Thither came the five princes, the sona of Panda, the victors in the mighty war, and they stood round him weeping and worshipping -him, and longing to be taught by him. To him, in the midst of that bitter anguish, came the words from One whose lips were the lips of God, and He released him from the burning fever, and He gave him bodily rest and clearness of mind and quietness of the inner man, and then He bade him teach to the world what Dharma is—he whose whole life had taught it, who had not swerved from the path of righteousness, who whether as son, or prince, or statesman, or warrior, had always trodden the narrow path. He was asked for teaching by those who were sround him, and Vasudeva bade him speak of Dharma, because he was fit to teach (Mahabharata, Shanti Parva, § LIV). Then there drew closer round him the sons of Pandu, headed by their eldest’ brother Yudhishthira, who was the leader of the host that had brovght Bhishma to his death; and he was afraid of coming near and asking questions, thinking that as the arrows were really his, being shot for his cause, he was guilty of the blocd of his elder, and he onght not to ask to be taught, Seeing his hesitation, Bhishma, whose mind was ever balanced, who had trodden the difficult path of duty without being moved to the right hand or the left, spoke the memorable words: “ As the duty of Brahmanas consists in the practice of charity, study, and penance, so the duty of Kshattriyas is to cast away their bodies in battle. A Kehattriya should slay sires and grandsires and brothers and preceptors and relatives and kinsmen, that may engage with him in unjust battle. This ie their declared duty. That Kghattriya, O Keshava, is said to be acquainted with his duty who slays in battle his very preceptors, if they happen to be sinful and covetous and disregardful of restraints and vows. . . . . Ask me, O child, without any anxiety.” hen, just as Vasudeva, in speaking of Bhishma, had described Bhishma’s right to speak as teacher, so Bhighma himself in turn, in addressing the princes, described the qualities that were needed in those who would ask questions on the problem of Dharma: - “Tet the son of Pandu, in whom are intelligence, self-restraint, brahmacharya, forgiveness, righteousness, mental vigour and energy, put questions to me. Let the son of Pandu, who always by his good offices honours his relatives and guests and servants and others that are dependent on him, put questions to me. Let the son of Pandu, in whom are truth and charity and penances, heroisin, peacefulness, cleverness and fearlessness, put questions to me.” (Ibid., § LV.)</p>
+<p>Such are some of the characteristics of the man who may seek to understand the mysteries of Dharma. Such are the qualities which you and I must try to develop, if we are to understand the teachings, if we are to be worthy to enquire. Then began that wonderful discourse, without parallei among the discourses of the world. It treats of the duties of Kings and of subjects, the duties of the four orders, of the four modes of life, duties for every kind of man, duties distinct from each other and suited to every stage of evolution. Every one of you ought to know that great discourse, ought to study it, not only for its literary beauty, but for its moral grandeur. If we could bot follow on the path traced by Bhighma, then would our evolation quicken, then would the day of India’s redemption draw nearer to its dawn.</p>
+<p>With regard to morality—a subject closely bound up with Dharma, and which cannot be understood without a knowledge of what ie meant by Dharmawith regard to morality, some think that it is a simple thing. So it is in its broad outlines. The boundartes of right and wrong in the common actions of life are clear, simple, and definite. For a man of small development, for » man of narrow intelligence, for a man of restricted knowledge, morality seems simple enongh. But for those of deep knowledge and high intelligence, for those who are evolving towards the higher grades of humanity, for those who desire to understand its mysteries, for them morality is very difficult: “ Morality is very subtle,” as the prince Yudhighthira said when he was dealing with the problem of the marriage of Draupadi with the five sons of Papdu. And one greater than that prince had spoken of the difficulty; Shri Krehna, the Avatara, in His discourse delivered on the field of Kurokghetra, spoke on this very question of the difficulty ofaction. He ssid:</p>
+<p>“ What is action, what inaction? Even the wise ave hereby perplexed. It is needful to discriminate action, to discriminate unlawful action, to discriminate inaction; mysterious is the path of action.” { Bhagavad-Gija, iv, 16-17.)</p>
+<p>Mysterious is the path of action: mysterious, because morality is not, as the simple-minded think, one and the same for ali; because it varies with the Dharma of the individual. What is right for one, is wrong for another. Aud what is wrong for one is right for another. Morality is an individual thing, and it depends upon the Dharma of the man who is acting, and not upon what is sometimes called “ absolute right and wrong”, There is nothing absolute in a conditioned universe. And right and wrong are relative, and must be judged in relation to the individual and his duties. Thus the greatest of all Teachers said with regard to Dharma—and this will guide us in our tangled path—“ Better one’s own Dharma, though destitute of merit, than the Dharma of enother, well discharged. Better death in the discharge of one’s own Dharms; theDharma of another is full of danger.” (Zbid., iv, 35.)</p>
+<p>He repeated the same thought again at the end of that immortal discourse, and He said—but then changed in such a way as to throw fresh light on the subject: ‘Better is one’s own Dharma, though destitute of merits, than the well executed Dharma of another. He who doeth the Karma laid down by his own nature incurreth not sin.” (Jbid., xviii, 47.) There He expounds more fully this teaching, and He traces for us one by one the Dharma of the four great castes, and the very wording that He uses shows us the meaning of this word, which is sometimes translated as Duty, sometimes as Law, sometimes as Righteousness, sometimes as Religion. It means these, and more than any of them, for the meaning is deeper and wider than any of these words expresses. Let us take the words of Shri Krehna when speaking of the Dharma of the four castes: “ Of Brahmanas, Kehattriyas, Vaishyas and Shddras, O' Parantapa, the Karmas have been distributed, according to the gupas born of their own natures, Serenity, self-restraint, susterity, purity, forgiveness and also uprightness, wisdom, knowledge, belief in God, are the Brahmansa-Karma, born of his own nature. Prowess, splendour, firmness, dexterity, and also not fiying from battle, generosity, the nature of a ruler, are the Kghattriya-Karma, born of his own nature. Ploughing, protection of kine, and trade are the Vaishya-Karma, born of his own nature. Action of the nature of service is the Shidra-Karma, born of his own nature. Man reacheth perfection by each being intent on his own Karma.”. Then he goes on to say : “ Better one’s own Dharma, though destitute of merit, than the well executed Dharma of another. He who doeth the Karma laid down by his own nature incurreth not sin.”</p>
+<p>See how the two words Dharma and Karma are interchanged. They give us the key which we shall use to unlock our problem, Let me give you first a partial definition of Dharma. I cannot make the whole -definitidm clear at once. I will give you the first half of it, dealing with the second half when we come to it. The first half is that “ Dharma is the inner nature, which has reached in each man a certain stage of development and unfolding”. It is this inner nature which moulds the outer life, which is expressed by thoughts, words, and actions, the inner nature which is born into the environment snited for its farther growth. ‘The firat, idea to grasp is that Dharma is not an outer thing, like the law, or righteousness, or religion, or justice, It is the law of the unfolding life, which moulds all outside it to the expression of itself.</p>
+<p>Now in trying to trace out this difficult and abstrose subject, I will treat it under three main divisions. First, Differences, for people have different Dharmas. Even in the passage quoted, four great classes are mentioned. Looking more closely, each individual] man has his own Dharma, How shall we understand these? Uniess we grasp something of the nature of differences, why they came to be, why they should exist, and what we mean when we speak of differences ; unless we understand how each man shows by his thoughts, words, and actions, the stage he has reached ; unless we grasp this, we cannot understand Dharma. Then ‘secondly, we shall have to deal with Evolution. For we must trace these differences as they evolve, Lastly, we must deal with the problem of Right and Wrong, for the whole of our study leads up to the answer to the question “How should a man condact his life?” It would not be worth while to ask you t¢ follow: me into regions of thought, unless in the end we are to turm our knowledge to good account, and try to jead lives according to Dharma, thus giving to the world that which India was meant to teach. In what does the perfection of a Universe consist ? When we begin to think over a aniverse and what we mean by it, we find we mean a vast number of separated objects working together more or lese harmoniously. Variety is the key-note of the universe, as unity is the note of the Unmanifest, of the Unconditioned—the One without a second. Diversity is the note of the manifested and conditioned—the result of the will to become many. When a Universe is to come into existence, we learn, the First Cause, the Eternal, the Inconceivable, the Indiscernible, the Subtle, shines forth by His own Will. What that shining forth may mean within Himself none may dare to guess. What it means on the side from which we regard it, that to some extent may be grasped. Ishvara comes forth, but He, coming forth, appears enwrapped in the veil of Maya—there are two sides of the Supreme in manifestation. Many words have been used to express that fundamental pair of opposites: Ishvara and Maya, Sat and Asst, Reality and Unreality, Spirit and Matter, Life and Form. These are words which we, in our limited language, use to express that which is wellnigh beyond the grasp of thinking. All that we can say is: “Thus have the Sages taught us, and thos we in humility repeat.”</p>
+<p>Ishvara and May’. What is the universe to be? It is the image of Ishvara reflected in Mayé—the perfected image of Ishvara, as He has chosen to condition Himself for this particular universe whose birth-hour is come. His image—limited, conditioned. Hia Self-conditioned image, the universe is in perfection to declare. But how shall that which is limited, that which is partial, image Ishvara? By the multiplicity of parts working together in one harmonious whole ; infinite variety of differences, and the manifold combinations of each with each, shall speak forth the law of the divine thought, until the whole thought is expressed in the totality of that perfected Universe. You should try to catch some glimpse of what this means, Let us together seek to understand.</p>
+<p>Ishvara thinks of Beauty; at once His mighty energy, all-potent, generative, strikes upon Maya and develops it into‘myriad forms of objects that we call beautiful. It tonches the matter that is ready to be moulded—for example, water; and the water takes on # million forms of Beauty. We see one in the vast expanse of ocean, still and tranquil, where no wind is blowing, and where the sky is mirrored in its deep bosom. Then we catch another form of Beauty, when the wind lashes it into billows upon billows, and abyss beneath abyss, till the whole mass is terrible in its fury and grandeur. Then a new form of Beanty comes forth from it, and the raging &amp;nd the foaming waters are hushed, and the ocean is changed into myriad ripples, glittering and glistening under the moon which shines upon them, her rays broken and bent into a thousand corruscations, And this gives us another hint of</p>
+<p>DIFFSRENCKS . it what Beauty means. And then we look at the ocean where no land limits the horizon and where the rast expanse is unbroken, and again we stand on the shore and see the waves breaking at our feet. With every change of mood of the sea, its waters speak outs new thought of Beauty. Another glimpse of the thought of Beauty thrown into water we see in the mountain lake, in the stillness and serenity of its quiet bosom; and in the stream that leaps from rock to rock; and in the torrent that dashes itself into ‘millions of spray-drops, catching and refracting the sunlight into all the hues of the rainbow. So from water in every shape and form, from the tossing ocean to the frozen iceberg, from the foggy mists to the gorgeously coloured clouds, bursts forth the thought of Beauty impressed upon it by Ishvara, when ‘the word came forth from Him. When we leave the water, we learn new thoughts of beauty in the tender creeper, in its mass of brilliant colours, in the stronger plant and the sturdier oak, and the dark obscurity of forest depths. New thoughts of Beauty come to us from the face of every mountain peak, and from the vast, rolling prairie where the earth seems to break into. new possibilities of life, from the sand of the desert, from the green of the meadow. Jf we are tired of the earth, the telescope brings to our view the Besuty of myriads of suns, tushing and rolling through the depths of space. Then the mioroscope reveals to our wondering gase<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">1</a></sup> opened to us for the contemplation of Beauty. Araond ue we have thousands and millions of objects that are all beautiful. From the grace of the animal, from the strength of man, from the supple charm of woman, from the dimples of the laughing children, from all thege things we catch some glimpses of what the thought of Beauty is in the mind of Ishvara. Ta this fashion we may sense something of the way in which His thoaght broke into myriad forme of splendour, when He spoke as Beauty to the world. The same is the case with Strength, Energy, Harmony, Music, and soon. You grasp, then, why there shauld be variety : because no limited thing may fally tell Him, because no limited form may fully express Him. But as each becomes perfect of its kind, all combined may partly reveal Him. Thus the perfection of the Universe is perfection in variety and in the harmony of interrelated parts. Having reached that conception, we begin to see that the Universe can only gain perfection by each part performing its own function, and developing completely its own share of life. If the tree tries to imitate the mountain, or the-water to imitate the earth, each would miss its own beauty end fail to show that of the other. The perfection of the body does not depend upon every ce!l doing the work of the other cells, but in eavh cell doing its own part perfectly. We have brain, lungs, heart, digestive organs, and so on. If the brain tried to do the work of the heart, and the lungs tried to digest food,</p>
+<p>DI¥FREXNOES 13 then the body would indeed be in a melanchely condition. The health of the body is secured by each organ doing its own part. We thus realise that as the universe develops, sach part is going along the road which is marked out by the law of its own life. The image of Ishvara in nature will never be perfect, until each part is complete in itself and in its relations to the others.</p>
+<p>How can these innumerable differences arise ? How ean all these differences come into existence ? How does the Universe, as it evolves as a whole, stand in relation to its parts evolving exch on its separate line? We are told thet Ishvara, expressing himeelf on the Prakyti side, shows forth three qualities— Sattva, Rajas, and Tamas. No UEnglish words are equivalent to or can satisfactorily translate these. I may, however, for the moment translate Tamas as inertia, the quality that does not move, that gives stability ; Rajas is the quality of energy and motion; and Sattva is perhaps best expressed by harmony, the quality of pleasure-giving, as all pleasure springs from harmony and only harmony can give it. Then we leatn that these three gunas are further modified in seven kinds of ways, seven great lines, as it were, along which innumerable combinations evolve. Every religion speaks of this sevenfold division, every religion proclaims its existence. In Hinduisin, they are the five great elements and the two beyond. Thess are the seven Purushas of whom Mapu speaks.</p>
+<p>These three guyas combine and divide, arranging into seven great groups, from which arise vast numbers of things by various combinations; remember that into each separate thing each of these qualities enters in different proportions, modified in one of the seven. fundamental ‘ways.</p>
+<p>From this primary, difference brought over from a Universe of the past—for world is linked to world and Universe to Universe—we find that the downpouring life divided and subdivided itself as it fell junto matter, till, reaching the circumference of the mighty circle, it rolled back upon itself. Evolution begins at the turning-point, where the wave of life begins to return to Ishvara. The previous stage is the stage of involution, during which this life is becoming involved in matter; in evolution it is unfolding the powers that it contains. We may quote Manu where he says that Ishvara placed His seed in the mighty waters. The life which Ishvara gave was not a developed life, but a life capable of development. Everything exists in germ at first. As the parent gives his life to generate the child, and as that life-seed is built up through many combinationg, until it reaches birth, and then year after year, through childhood, youth and manhood, until matarity is reached, and the image of the father is seen again in the son; se does the Eternal Father, when He places the seed in the womb of matter, give the life, bat it is not yet evolved. Then it begins its upclimbing, bringing out one phase after another of the life that it is gradually becoming able to express. As we study the Universe, we find that its varieties differ in their age. This is a thought which bears upon our problem. This world was not brought into ite present condition by one creative word. Slowly and gradually and by prolonged meditation did Brahma make the world. One after another living forms came forth. One after another the seeds of life were sown. If you look at any Universe at any point of time, you will find that the variety of that Universe hus Time for its chief factor. The age of the developing germ will mark the stage at which that germ has arrived. In a Universe, at one and the same time, there are germa of various ages and stages of development. There are germs younger than minerals, making what are called elemental kingdoms. The developing germs called the mineral kingdom are older than these. Germs evolving as the vegetable world are older’ than those of the mineral, that is, they have a longer stretch of evolution behind them; the animals are germs with a yet longer past, and the germs we call humanity have the longest past of all,</p>
+<p>Each great class has this diversity as to its beginning in time, So also the separated individual life in one man~—not the essential life, but the individual and separated Jife—is different from that of another, and we differ in the age of our individual] existences as we differ in the age of our bodies. The life is one —one life in all; but it is infolded at different stages of time, as regards the starting-point of the seed that there is growing. You should grasp that idea clearly. When a Universe comes to its ending, there will be present in it entities at every stage of growth. I have already said that world is linked to world, and Universe linked to Universe. Some units at the beginning will be at an early stage of evolution ; some will be ready to expand ere long inte the consciousness of God. In that Universe, when its life-period is over, there will be all. the differences of growth dependent upon differences in time. There is one life in all, but the stage of unfoldment of a particular life depends upon the time through which it has been separately evolving. There you grasp the very root of our problem—one life, undying, eternal, infinite as to its source and goal ; but that life manifesting itself in different grades of evolution, and at different stages of unfoldment, different amounts of its inherent powers showing ferth according to the sge of the separated life. Those are the two thoughts to grasp, and then you can take the other portion of the definition of Dharma.</p>
+<p>Dharma may now be defined as the “inner nature of a thing at any given stage of evolution, and the law of the next stage of its unfolding ’—the nature at the point it has reached in unfolding, and then the law which brings about its next stage of unfolding. The nature itself marks out the point in evolution it has reached; then comes what it must do in order to evolve further along its road. ‘l'ake those two thoughts together, and then you will understand why perfection must be reachdéd by following one’s own Dharma, My Dharma is the stage of evolution which my natare has reached in unfolding the seed of divine life which is myself, piue the law of life according to which the next stage is to be performed by me. It belongs to this separated self. I must know the stage of my growth, and J must know the: law which will enable me to grow further ; then I know my Dharma, and by following that Dharma J am going towards perfection.</p>
+<p>It is clear then, realising what this means, why we should each of us study this present condition and this next stage. {tf we do not know the present stage, we must be ignorant of the next stage which we should aim at, and we may be going against our Dharma and thus delaying our evolution, Or, knowing both, we may work with our Dharma and quicken our evolution, Here comes a great pitfall. We seo that a thing is good, noble and great, and we long to accomplish in ourselves that thing. Is it for us the next stage of evolution? Is it the thing which the law of our unfolding life demands, in order that that life may unfold harmoniously ? Our immediate aim is not that which is best in itself, but that which is best for usin our present stage, and carries ua one step onward. Take a child. There is no doubt that if you take a woman-child, she has before her a futures nobler, higher, and more beautiful than the present when she is playing with her dolls; she will be a mother with a baby in her arms instead of a doll; for that is the ideal of perfect womanhood—the mother with the child. But while that is the ideal of a perfect woman, to grasp at that ideal before the time is ripe will do harm and not good. Everything must come in its proper time and place. Hf that mother is to be developed to the perfection of womanhood, and is to be the mother of a family, healthy, strong, able to bear the pressure of the great life-stream, then there must be the period when that child must play with her dolis, must learn lessons, must develop the body. But jf, thinking that motherhood is higher and nobler than play, that motherhood should be grasped before its time, and a child be born from a child, the babe suffers, the mother suffers, the nation suffers; and this because the season has not been regarded, the law of unfolding life is violated. Alt sorts of suffering arise from grasping the fruit ere the fruit ia ripe. I take that example because it is a striking one. It will help yon to see why our own Dharma ia better for us than the well executed Dharma of unother that is not in the line of our unfolding life. That lofty post may be for us in the future, but the time must come, the frait must ripen. Pluck it ere it is ripe, and your teeth are set on edge. Let it remain on the tree, obeying the law of time and sequential evolution, and the sou) will grow according to the power of an endless life. That then gives us another key to the problemfunction is iu relation to power. Function grasped before power is developed is mischievous in the extreme to the organism. So we learn the Jessons of patience and of waiting on the Good Law.- You might judge the progress of a man by his willingness to work with nature and to submit to the law, That ja why Dharma is spoken of as law, and sometimes as duty ; for both these ideas grow ont of the rootthought that it is the inner nature at a given stage of evolution and the law of the next stage of its development. This explains why morality is relative, why duty must differ for every soul, according to the stage of its evolution, When we come to apply this to questions of right and wrong, we shall find that we can sclve some of the subtlest problems of morality by desling with them on this principle. Ina con ditioned universe, absolute right and wrong are not to be found, but only relative rights and wrongs. ‘The absolute is in Ishvara alone, where it will for ever be found.</p>
+<p>Differences are thus necessary for our conditioned consciousness. We think by differences, we feel by differences, and we know by differences. It is only by differences that we know that we are living and thinking men. Unity makes on consciousness no impression. Differences and diversities—those are the things which make the growth of consciousness possible. ‘The unconditioned consciousness is beyond our thinking. We can only think within the limits of the separated and the conditioned.</p>
+<p>We can now see how differences in nature come to be, how the time factor comes in, and how, though all have the same nature and will reach the same goal, yet there are differences in the stages of manifestation, and therefore in the laws appropriate for every stage. That is what we need to grasp to-night, before we deal with the complex problem, how this inner nature develops. Truly difficult is the subject, yet the We shall deal this evening with the second section of the subject commenced yesterday. You may remember I divided the subject under three heads, for the sake of conveniénce—Diffarences, Evolution, and the</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0027.jpg" alt="Page 27 of the scan: a picture, a plate or a page with little text." loading="lazy" width="482" height="720">
+<figcaption><strong>Scan page 27.</strong> Page 27 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 8–27 of the <a href="https://www.indianculture.gov.in/rare-books/title=Dharma/nid=2549117">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p18-1">
+<p>the Beauty of the infinitely small, as the telescope does of the infinitely great: and thus a new door is&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="dharma.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: DHARMA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+DHARMA
+</div>
+</div>
+</a>
+<a href="evolution.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. EVOLUTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. EVOLUTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
