@@ -1,0 +1,434 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2545074-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="index-to-cases.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manual of the Mahommedan Law of Inheritance and Contract (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-manual-of-the-mahommedan-law-inheritance-and-contract.html" class="md-nav__link">
+<span class="md-ellipsis">
+A MANUAL OF THE MAHOMMEDAN LAW INHERITANCE AND CONTRACT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-to-cases.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO CASES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>of Inheritance, we observed that when the Directors of the Honourable the East India Company were compelled to undertake the government of the different provinces of India, they very wisely determined not to interfere with the laws, or religions ofthe natives. This was the course pursued by the Mahommedans on their conquest of the country. They abstained from interfering with the civil laws of the Hindoos, but superseded their criminal laws by that of the Koran, and the administration of the country was conducted by the British on the native model. In the time of Warren Hastings the first attempt was made to place within the reach of European intelligence a knowledge of the native laws. It was in his time that a translation was made of the Hedayah, a commentary on the Mahommedan laws, civil and criminal, by Mr. Hamilton. In 1793 Lord Cornwallis introduced into Bengal, a code providing for the regulation of civil, and criminal justice, and fiscal law, altering as little as possible the existing native laws, but introducing courts of varioug grades, and a system of procedure ; and these regulations were subsequently adopted as models by the Bombay and Madras Governments, so that at the commencement of the 19th century the laws administered in India, amongst others, were Mahommedan laws to Mahommedans. In the Mofussil it was the criminal law of the Koran as modified by regulatiow that was administered to Mahommedans and Hindoos. The judges in the Presidency towns were barristers sent out from England to pre-side in the Supreme Coyrts, and they administered justice within the small extent of territory comprised within their jurisdiction. Although they were yequired to administer Mahommedan and Hindoo systems of law, yet that which they really did administer was the law of England. The jadges of the Mofussil, or Provincial Courts were selected from amongst the writers, or civil servants, who obtained their appointments from the Directors of the East India Company, and the only knowledge of the laws which they possessed, and which they were destined to administer, was acquired whilst preparing for the few examinations which it was necessary that they should pass previous to their proceeding to India. But as to practical knowledge of the laws, with few exceptions, they had none. Prior to 1846 English barristers were not at liberty to practise in the Mofussil Courts. Their exclusion was attended with a twofold disadvantage: the knowledge of the principles of the laws could not be brought to bear upon the intelligence of the Mofussil judge, and they themselves were deprived of the inducement to study the native laws with that degree of attention which might tend to elucidate their principles. In 1855 the method of selection for the Indian Civil Service was changed, and the competitive system of examination was substituted.</p>
+<p>But the facilities afforded since this change for the acquisition of a knowledge of the native laws by the candidates who passed the competitive examination are not even as great as those under the old East India Company’s system, for, the Directors provided competent masters to instruct the students. Under the present system they are without any instructor, and are forced to derive their legal inspiration from works which have been published forty-four years agg. The competitors are detained here for two years after they pass the first examination, to complete their studies, and the curriculum is one that requires almost superhuman application to get through, with the desired object, which cannot certainly be a mere smattcring, within the time limited. The result is, that something must be neglected, or else very super-ficially acquired, and it is no common thing to hear the candidates say, that they will leave the study of the native laws until the last subject, the very one of all others, that is of the first importance to them, and tothe natives of India. The author has frequently been applied to by students to ascer-</p>
+<p>INTRODUCTION. xrxxi whether the native laws of India have undergone any, id if so, what progressive development, for, they are unable to ther from works published so far back, what is the present of the law. This is certainly a state of things that thould not be. The natives of India are acute and can readily discover ignorance. If, therefore, we wish to retain four hold upon them, to secure their allegiance, and to prevent mutinies, it can only be done by proving to them that while we preserve to them their laws, and their religion, upon which their laws are founded, we respect the one and the other, and that can only be done by sending to administer their laws, judges who have made them their study.</p>
+<p>This is a subject the importance of which it is impossible to overrate. Upon the honest, fair,dmpartial, and able administration of the law, no less than the patient and courteous conduct and bearing of the Judge, depends the continuance of our supremacy in India. Of the course of legal study selected for the candidates, there is less to complain than of the mode in which that study is enforced, and the sources from which inspiration is sought. The subject is worthy of a better system. The candidates are required to study Indian law, including the Penal Code, the Codes of Civil and Criminal Procedure, and the Indian Succession Act: these are British Indian laws. But they are also required to study the principles of Hindoo and Mahommedan law. With regard to the former class, the students of course obtain their information from the Acts themgelves. With regard to the latter, the class books selected for study and examination were published as far back as forty-four years ago, and from these same sources are the students of the Indian Universities compelled to acquire their legal knowledge. That works of more recent date, bringing the law down to the present time, are imperatively demanded, there can b8 no doubt. We venture to hope that the present work, as well as that which we published last year on the germane subject of the Hindoo Law of Inheritance, will enable the Commissioners to remove this reproach from the system of the legal training which has been adopted for candidates for judicial offices ineIndia. The failure to pass the examinations with credit shows the requirement of the proper superintendence of the legal education of the candidates by a competent professor, who understands the law theoretically and practically. The Hindoo and Mahommedan modes of thought and feeling are alike new to the English mind, and in the absence of any preparation of the mind in this direction, the English student is entirely at ses when he first attempts to master native law books. Those selected place the subject in the most uninviting form. It is worse than folly, therefore, to leave a young man to his own devices, or to throw him into the hands of mere crammers, who themselves have but little familiarity with the subjects which they profess to teach. The objection raised to the manifestly advantageais course which we advocate is that, if a legal professor were appointed by the Indian Office, we should be falling back again upon the condemned MHaileybury system. We can hardly understand how such an argument can be seriously advanced or supported. Can men learn the laws of any country by intuition, or be supposed to master Hindoo and Mahommedan law by reading Strange and Macnaghten? In our own legal university, where we are living under the law, and are therefore reasonably presumed to know something of its principles, the complaint is that the Council of Legal Education is wanting in its duties to students by reason of the paucity of professors whom they employ. But whether that be so with reference to the legal education of English law students, or not, it certainly does apply with great force to Indign law students, for, although many gentlemen come from India at great expense (and their numbers are daily increasing, a practice which the public service requires should be stimulated rather than discouraged), to study and obtain the degree of Barrister-at-law, with the intention of returning to their native land to practise thtir profession, there is really no provision made for teaching them the very laws they will have to aid in administering on their return home. The Indian students complain of this, and not without reason.*<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">1</a></sup> If the India Office and the Council of Legal Education were in accord upon this subject, there could be little difficulty in making an arrangement that would be advantageous to themselves and to the students (whether belonging to the Civil Service, or the Inns of Court) who intend practising in India, and therefore, require to know the native laws. This is especially worthy of the consideration of the Council of Legal Education, as it is not improbable that the Benchers will require Indian pupils, seeking a remission of terms, to pass an examination in law. But to return.</p>
+<p>After the government of the country was assumed by the Crown, the Supreme Courts of the Presidency towns, and the Sudder Courts, which exercised an appellate control over the proceedings of the Mofussil Courts, were in 1862 amalgamated under the designation of the High Court, the judges of both courts continuing to hold office, and future vacancies being provided for, by the appointment of a certain number of Barristers, Indian Civilians, Uncovenanted Judges, or Vakeels. It was provided by the Charter establishing the High Court that the law and practice, as modificd by subsequent enactments which prevailed in the late Sudder Courts, should apply to cases civil and criminal, coming from the Mofussil, and the law and practice of the late Supreme Courts, similarly modified, should apply to cases originating in the Presidency towns. The law administered in India with regard to Mahommedans is that of</p>
+<p>1. Th® Soonees.</p>
+<p>2. The Sheeas. The Charter of George II., granted in 1758, is the first instance we find of the reservation of their own laws to the natives of India. This was effected by an express exception from the jurisdiction of the Maypr’s Court, of all suits and actions between the Indian natives only. Warren Hastings’ plan for the administration of justice in the year 1772 by its 23rd rule especially reserved their laws to the natives. In 1780 the first regulation énacted by the Bengal Government after Parliament had invested the Governor-General and Council with that power embodied thé’ 28rd rule, and the 27th e 111 section enacted ‘that in all suits regarding inheritance, marriage, and caste, and other religious usages and institutions, the laws of the Koran with respect to the Mahommedans... shall be invariably adhered to.’’ In the revised code, which passed the following year, this section was re-enacted with the addition of the word ‘‘ succession.”’ In 1781, the declaratory Act of 21 Geo. ITI. c. 70, sec. 17, enacted, that disputes between the native inhabitants of Calcutta, touching their inheritance and succession to lands, rents, and goods, and all matters of contract, and dealing between party and party, shall be determined in the case of Mahommedans by the laws and usages of Mahommedans, and where one of the parties shall be a Mahommedan by the laws and usages of the defendant, and their laws and customs were expressly preserved to them by section 18, which enacted that ‘‘In order that regard should be had to the civil and religious usages of the said natives, the rights and authorities of fathers of families, as the same might have been exercised by the . . . . +. =Mahommedan law, shall be preserved to them within the said families.” And by section 19, the Court was empowered to frame process, and make such rules and orders for the execution thereof, in suits civil and criminal against the natives, as might accommodate the same to the religion and manners of the natives, as far as the same might consist with the due execution of the laws, and the attainment of justice. The 87 Geo. III. c. 142, extended these provisions to the Presidencies of Madras and Borfibay. The 13th section added to the words of the 17th section of the 21 Geo. IIT. c. 70, supra, the following words, ‘‘ Or by such laws and usages as the same would have been determined by, if the suit had been brought and the action commenced in a native court, and wherg one of the parties shall be a Mahommedan . . . by the laws and usages of the defendant ;* and in all suits so to be determined by the laws and usages of the natives, the said Courts shall make such rules and orders for the conduct°’of the same, and frame * These regulations apply . . + Mahommedans, not by birth only, but by ae Abua he ny. Abraham, 9 Moore's In. Ap., 319. such process for the execution of their judgments, sentences, or decrees, as shall be most consonant to the religions and manners of the said natives, and to the said laws and usages respectively, and the easy attainment of the ends of justice, and such means shall be adopted for compelling the appearance of witnesses, and taking their examinations as shall be consistent with the said laws and usages, so that the suits shall be conducted with as much care, and at as little expense as shall be consistent with the attainment of sub-stantial justice.”</p>
+<p>The Charters of Justice forthe Supreme Courts at Madras and Bombay contained similar provisions. And the Charters of Justice for the High Courts at the different Presidencies also contain similar provisions.</p>
+<p>The Legislature has ever been scrupulous in interfering with the religious prejudices, or institutions of the natives of India. There is only one instance in which they have interfered with respect to inheritance and succession, viz., in the case of apostacy, or change of religion. Formerly difference of religion excluded from inheritance, Macn. Prin. 6; Bail. Inh., p. 25. But the Legislature, by Act XXTI. of 1850, provided that so much of any law or usage now in force, within the territories subject to the government of the East India Company, as inflicts upon any person forfeiture of rights or property, or may be held in any way to impair, or affect any right of inheritance, by reason of his or her renouncing, or having been excluded from the communion of any religion, or being deprived of caste, shall cease to be enforced as law in the Courts of the East India Company, and in the Courts established by Royal Charter within the said territories. The two great branches of the law which the Indian civilian and the Indian barrister will find most difficult to acquire are the Mahommedan and Hindoo. With the latter or any other branch of English law we have nothing to do. The Hindoo Law of Inheritance we have already treated at length in another work. The one now offered to the public is intended to set forth the doctrines of the Mahommedan law, being based upon the text of Macnaghten, elucidated by the cases that have been decided by the High Courts of the several Presidencies since their establishment, and by the decisions of the Privy Council.</p>
+<p>Before adverting to our object in undertaking the task, we shall endeavour to render as clear an account as possible of these two schools of law, and the sources from which a knowledge of these laws can be best obtained.</p>
+<p>The civil law of the Mahommedans, like that of the Hindoos, is emphatically a religious one. It is believed to have been derived from direct revelation. The Koran, though variously interpreted, is regarded by the Mussulmans of every denomination as the fountain head, and first authority of all law, religious, civil, and criminal.</p>
+<p>The Mahommedan law &amp;, as we have before observed, divided into two schools, called the Soonee and the Sheea; and here let us pause, in order to make a short sketch of the origin of these two sects. On the death of the Prophet a great and irreconcilable schism broke out amongst his followers as to the right to the succession of the Khilafat. On the murder of the third Khilafa, or Ceilipha, Usman, and the elevation of Ali Muhammad’s cousin, and son-in-law to the dignity of Amir-al Alwminin, the breach became complete and final, the faithful scparating themselves into two sections, afterwards known as the Soonees and the Sheeas. The former are so called from the great deference they pay to the Soona, or traditions of the Prophet’s precepts and examples, as already explained. The term Sheea is applied to the rival faction, apparently ix reproach, as it signifies sectary, or dissenter. These two parties being cut off from intercommunication, naturally diverged from each other in their interpretation of the law. They form, therefore, the two great schools of law, both paying equal deference to the paramount Soonee sect. The Soonees are by far a more numerous and influential sect than their rivals, especially in India, where they comprise the more wealthy and intelligent classes, and where their doctrines are those chiefly recognized by our Courts. Mr. Morley, in the Digest, tit. Inheritance, vol. i. p. 889, on the authority of My. Baillie, says that the general law of the country is that of Abu Haneefa, and no other is administered in the Supreme Courts in cases of Mahommedan inheritance. In the “Introduction” to the Digest, p. 179, he corrects this error, referring to Baillie (Inheritance, Preface, p.6), as the originator of the error, in which it is said that no other than the Soonee law has ever been administered in the Supreme Court of Bengal. The error must be manifest, when we remember that the Charters of Justice for India require that the law of the defendant is to govern the case. The Soonees are subdivided into many sects, and four of these are generally named as the most important. They originated with certain eminent Mujtahid Imams. They are called after their founders, the celebrated sages Abu Haneefa, Malik Ben Annas, Mahommad Ash Shafii, and Ahmed Ibn Hanbal. The tenets of the first prevail most generally throughout India, and are usually admitted by our tribunals. Abu Haneefa’s views are distinguished by the stress he lays on the Kiyas, and the extent to which he permits the right of private judgment to be exercised. His principles have received further development and application from two eminent disciples of his—Abu Yusuf and Muhammed. Muhammad Ash Shafii is the only one of the four, except Abu Hancefs, whose doctrines have any currency in India, and even his only, in some places along the sca coast of the peninsula. Malik Ben Annas was characterized by an extreme respect for tradition: his tenets are not known to prevail in India. Ahmed*Ibn Hanbal, by an excessive veneration for the Koran, which he maintained to be uncreated and eternal. They are not known in India. Sources of Mahommedan law.— The Mahommedans recognize four sources of their law, viz., the Koran, the Soona and Hadis, the Ijm4a, and the Kiyés. The Koran consists of a collection of the revelations made by Mahommed, either as he reduced them to writing himself, or communicated them orally to his followers. The collection was made by Abu Bakr, the prophet’s successor, and placed in the hands of Umar’s daughter, Hafsa, one of the prophet’s widows. cases that have been decided by the High Courts of the several Presidencies since their establishment, and by the decisions of the Privy Council.</p>
+<p>Before adverting to our object in undertaking the task, we shall endeavour to render as clear an account as possible of these two schools of law, and the sources from which a knowledge of these laws can be best obtained.</p>
+<p>The civil law of the Mahommedans, like that of the Hindoos, is emphatically a religious one. It is believed to have been derived from direct revelation. The Koran, though variously interpreted, is regarded by the Mussulmans of every denomination as the fountain head, and first authority of all law, religious, civil, and criminal.</p>
+<p>The Mahommedan law fs, as we have before observed, divided into two schools, called the Soonee and the Sheea; and here let us pause, in order to make a short sketch of the origin of these two sects. On the death of the Prophet a great and irreconcilable schism broke out amongst his followers as to the right to the succession of the Khilafat. On the murder of the third Khilafa, or Ceilipha, Usman, and the elevation of Ali Muhammad’s cousin, and son-in-law to the dignity of Amir-al Aluminin, the breach became complete and final, the faithful separating themselves into two sections, afterwards known as the Soonees and the Sheeas. The former are so called from the great deference they pay to the Soona, or traditions of the Prophet’s precepts and examples, as already explained. The term Sheea is applied to the rival faction, apparently ix reproach, as it signifies sectary, or dissenter. These two parties being cut off from intercommunication, naturally diverged from each other in their interpretation of the law. They form, therefore, the two great schools of law, both paying equal deference to the paramount Soonee sect. The Soonees are by far a more numerous and influential sect than their rivals, especially in India, where they comprise the more wealthy and intelligent classes, and where their doctrines are those chiefly recogniZed by our Courts. Mr. Morley, in the Digest, tit. Inheritance, vol. i. p. 889, on the authority of Mi. Baillie, says that the general law of the country is that of Abn Haneefa, and no other is administered in the Supreme Courts in cases of Mahommedan inheritance. In the ‘‘ Introduction” to the Digest, p. 179, he corrects this error, referring to Baillie (Inheritance, Pre- Jace, p.6), as the originator of the error, in which it is said that no other than the Soonee law has ever been administered in the Supreme Court of Bengal. The error must be manifest, when we remember that the Charters of Justice for India require that the law of the defendant is to govern the case. The Soonees are subdivided into many sects, and four of these are generally named as the most important. They originated with certain eminent Mujtabid Imams. They are called after their founders, the celebrated sages Abu Haneefa, Malik Ben Annas, Mahommad Ash Shafii, and Ahmed Ibn Hanbal. The tenets of the first prevail most generally throughout India, and are usually admitted by our tribunals. Abu Hancefa’s views are distinguished by the stress he lays on the Kiyas, and the extent to which he permits the right of private judgment to be exercised. His principles have received further development and application from two eminent disciples of his—Abu Yusuf and Muhammed. Muhammad Ash Shafii is the only one of the four, except Abu Haneefa, whose doctrines have any currency in India, and even his only, in some places along the sca coast of the peninsula. Malik Ben Annas was characterized by an extreme respect for tradition: his tenets are not known to prevail in India. Ahmed@Ibn Hanbal, by an excessive veneration for the Koran, which he maintained to be uncreated and cternal. They are not known in India. Sources of Mahommedan law.— The Mahommedans recognize four sources of their law, viz., the Koran, the Soona and Hadis, the Ijm4a, and the Kiy4s. The Koran consists of a collection of the revelations made by Mahommed, either as he reduced them to writing himself, or communicated them orally to his followers. The collection was made by Abu Bakr, the prophet’s successor, and placed in the hands of Umar’s daughter, Hafsa, one of the prophet’s widows. ° cases that have been decided by the High Courts of the several Presidencies since their establishment, and by the decisions of the Privy Council. _ Before adverting to our object in undertaking the task, we shall endeavour to render as clear an account as possible of these two schools of law, and the sources from which a knowledge of these laws can be best obtained.</p>
+<p>The civil law of the Mahommedans, like that of the Hindoos, is emphatically a religious one. It is believed to have been derived from direct revelation. The Koran, though variously interpreted, is regarded by the Mussulmans of every denomination as the fountain head, and first authority of all law, religious, civil, and criminal.</p>
+<p>The Mahommedan law fs, as we have before observed, divided into two schools, called the Soonee and the Sheea; and here let us pause, in order to make a short sketch of the origin of these two sects. On the death of the Prophet a great and irreconcilable schism broke out amongst his followers as to the right to the succession of the Khilafat. On the murder of the third Khilafa, or Ceilipha, Usman, and the elevation of Ali Muhammad’s cousin, and son-in-law to the dignity of Amir-al Aluminin, the breach became complete and final, the faithful scparating themselves into two sections, afterwards known as the Soonecs and the Sheeas. The former are so called from the great deference they pay to the Svona, or traditions of the Prophet’s precepts and examples, as already explained. The term Sheea is applied to the rival faction, apparently iw reproach, as it signifies sectary, or dissenter. These two parties being cut off from intercommunication, naturally diverged from each other in their interpretation of the law. They form, therefore, the two great schools of law, both paying equal deference to the paramount Soonee sect. The Soonees are by far a more numerous and influential sect than their rivals, especially in India, where they comprise the more wealthy and intelligent classes, and where their doctrines are those chiefly recogni&#36;ed by our Courts. Mr. Morley, in the Digest, tit. Inheritance, vol. i. p. 839, on the authority of My. Baillie, says that the general law of the country is that of Abu Haneefa, and no other is administered in the Supreme Courts in cases of Mahommedan inheritance. In the ‘‘ Introduction” to the Digest, p. 179, he corrects this error, referring to Baillie (Inheritance, Pre- Jace, p.6), as the originator of the error, in which it is said that no other than the Soonee law has ever been administered in the Supreme Court of Bengal. The error must be manifest, when we remember that the Charters of Justice for India require that the law of the defendant is to govern the case. The Soonees are subdivided into many sects, and four of these are generally named as the most important. They originated with certain eminent Mujtahid Imams. They are called after their founders, the celebrated sages Abu Haneefa, Malik Ben Annas, Mahommad Ash Shafii, and Ahmed Ibn Hanbal. The tenets of the first prevail most generally throughout India, and are usually admitted by our tribunals. Abu Jiancefa’s views are distinguished by the stress he lays on the Kiyas, and the extent to which he permits the right of private judgment to be exercised. His principles have received further development and application from two eminent disciples of his—Abu Yusuf and Muhammed.</p>
+<p>Muhammad Ash Shafii is the only one of the four, except Abu Haneefa, whose doctrines have any currency in India, and even his only, in some places along the sca coast of the peninsula. Malik Ben Annas was characterized by an extreme respect for tradition: his tenets are not known to prevail in India. AhmedIbn Hanbal, by an excessive veneration for the Koran, which he maintained to be uncreated and eternal. They are not known in India. Sources of Mahommedan law.— The Mahommedans recognize four sources of their law, viz., the Koran, the Soona and Hadis, the Ijm4a, and the Kiy4és. The Koran consists of a collection of the revelations made by Mahommed, either as he reduced them to writing himself, or communicated them orally to his followers. The collection was made by Abu Bakr, the prophet’s successor, and placed in the hands of Umar’s daughter, Hafsa, one of the prophet’s widows. °</p>
+<p>The Soona are the precepts and example left by Mahommed himeelf. The Hadis are his sayings and traditions, i.e., the oral law, which is held to be second only in authority to the Koran itself.</p>
+<p>These precepts and traditions are divided into two classes, viz., the Kads (holy), which are supposed to have been directly communicated to Mahommed by the angel Gabriel, and the Nabawi (prophetic), or those which are from the prophet’s own mouth, and are not considered as inspired. Both these, however, have the force of law, and, with the Koran, constituted the whole body of the law at the time of Mahommed’s death. ‘‘I leave with you,” says the prophet, ‘two things, which, as long as you adhere thereto, will prevent you from error—these are the book of God, and my practice.”</p>
+<p>In addition to the Koran, and the oral traditions there are two other great sources of Mahommedan law, viz., the Tjm&amp;a (concurrence) and the Kiy&amp;s (ratiocination). The Ijm4a is composed of the decisions of Mahommed (Sahébah), the disciples of his companions (Taébiiitn), and the pupils of these disciples; these decisions are said to have been unanimous on each point, and are next in authority to the Koran and Soona, or Hadis. Both the Soona and the Ijm4a were originally preserved by tradition, and were transmitted through successive generations, by learned men, who made the study of the Koran and the traditions, and their memorial preservatio&amp; an especial object. These learned men were called Hafiz* (preserver), and in communicating their narratives to their disciples they invariably mentioned, as a kind of preface, the series of persons through whom they had successively passed, before they came into their possession. This preface is called the Isndd (support), and according to the credibility attached to the narrators whose names are enumerated as the Isndéds, depends<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">2</a></sup> the authenticity and authority of the tradition related; some sects absolutely rejecting traditions which are received as authoritative by others. The Isn4ds were retained in the books after the Soona and Ijmf&amp;a had become reduced to writing, and collected together in the works hereafter noticed. The Kiy4s, which is the fourth source of the Mahommedan law, consists of analogical deductions derived from a comparison of the Koran, the Soona and the Ijm&amp;a, when these do not apply either collectively or individually to any particular case. This exercise of private judgment is allowed with a greater or less extension of limit by the different Mahommedan sects; some, however, refusing its authority altogether. It appears, then, that, although the sources of the law are the same throughout the Mahommedan world, there is a variety in the manner of their reception, and in the laws derived from them, accordingly as they are applied to the different sects.</p>
+<p>Of these four chief sects of the Soonees the followers of MA4lik and Ibn Hanbal may be considered as the most rigid, those of Ash Shafii as holding doctrines most conformable to the spirit of Islam, and Abu Haneefa as containing the mildest, and most philosophical tenets of all. The second great Mahommedan sect, the Sheeas, upheld the supremacy of Ali Ben Abi Talib, the first convert to Islam, the cousin and son-in-law of Mahommed. The Sheeas assert Phat Ali was the only lawful successor of the Prophet. The Sheeas are divided into five principal sects, and these are again subdivided into other classes. Although differing in points of faith and religious doctrine, the Sheea sects, with few trifling exceptions, never hold any variety of opinion in matters of law. These are the chief sects of the Mahommedans, who differ in opinion with regard to legal doctrine. The Koran is received as an universal authority. It is in the interpretation of it that the divergence commences, and this differs according to the views of the different commentators of the various sects,—the Sheeas, more particularly, rendering the meaning of many texts in a manner.totally opposed to their acceptation by the Soonees.</p>
+<p>The traditions and the Ijm&amp;a are also looked upon by all Mussulmans as authorities in the second degree, but their value depends upon their Isnéds. It is an error to suppose that the Sheeas reject entirely the authority of tradition, for they admit the legality of the Soona when verified by any of the twelve Imaéms; and all equally venerate the precepts and examples of the Prophet and the twelve Im4ms themselves, and the traditions that have been handed down by the princes and partizans of Ali, rejecting only such portions of the Soona as have been derived from persons contaminated by crime, or disobedience to God. In the latter class they range all the traditions recorded on the authority of the three first Khalffahs and of such of the companionsthe T&amp;biifn and their disciples—as were not included amongst the supporters of Ali Ben Abi Talib. When therefore it is asserted that the Sheeas reject the authority of tradition, it must only be understood to mean that they pay no regard to the Soonee sects, holding their names in abhorrence. What has been said with regard to the traditions as received by the Sheeas, applies equally to the Ijmda, the authority of which depends upon the source from which it is derived.</p>
+<p>The Kiy&amp;s is variously received by the different sects. Mr. Morley, from whose Introduction to Mahommedan Law we have been quoting, classifies the law-books of the Mussulmans, so far as they apply in India, into ‘six great divisions, viz. :— 1. The Koran itself and the Tafsirs, or commentaries, which serve to interpret and illustrate the difficult passages and to expound the meaning of the sacred text. 2. The works which treat of traditions and the commentaries thereon. 8. The general treatises on the fundamental principles of law, spiritual and temporal, and practical jurisprudence, together with the digests of general ‘or special law, and their commentaries. 4, The separate treatises on the law of inheritance, or tim-al-éts-Furaiz, a branch of the flm-al-Fikh, which exist in considerable numbers, although the subject is almost always included in the general treatises.</p>
+<p>§. The books of decisions comprised by the Mussulman lawyers under the Ilm-al-Fatéwa, or science of decisions, which is also a branch of the Im-al-Fikh. These consist simply of the recital of the decisions of eminent lawyers in particular cases, and form a body of precedent, having various authority, and serving for the guidance of lawyers in subsequent decisions, much in the same manner as our reports of decided cases in England.</p>
+<p>6. Original works on the subject by Europeans. It would be tedious in a practical work of this nature, and would not be attended with any advantage commensurate with the space occupied, to enumerate the numerous works that have been written upon Mahommedan law. There is a long catalogue of them in the Introduction to Morley’s Digest. For our present purpose we shall refer to those only which are of most frequent reference in our courts in India. I. Of the Commentaries, or Tafsirs, on the Koran, the most famous amongst the Soonees are the Kush-Shaf, by Abu-al- Kasim and the Anw4r-at-Tanz{l, by Nasir ad-Din Abd-Allah. Both these works are of almost universal authority amongst the Soonees. The Tafsir-al-Ghazala, entitled Yakut-at-Tawil, and the Durr-al-Mansdr of Jalal ad-Din, are also of repute amongst the Soonees. Amongst the Sheeas is the Commentary of Abi Jaafar at-Tdsi, commtnly called the Tafsi at-Tusi, entitled by its author, Mujmia-al-Bayanli Olam al-Koran, by the same author; but the most famous of the Sheea Tufsirs is that by Kamal-ad-Din, known as the Tafsir-i-Husaini. II. The chief authorities in matters of tradition amongst the Soonees are the books known by, the name of the six Sahihs, or six books of the Soona ; whilst the Sheeas have their own four books of Hadis, which are venerated and esteemed by them above all others on the same subject. Two of these, known as the Sahih-al-Bukkari, and the Sahih Muslim, are the most celebrated amongst the Soonees, and are quoted together under the name of Sahihaih, or “two Sabibs. The third collection of traditions is the Jémia-wa al-Ial. The fourth book of the Soona was written by Abu- Dawid.</p>
+<p>A fifth was written by Abu Abd, entitled Al-Mujtaba.</p>
+<p>The Kitab as-Susan, called Susan Ibn M4jah, by Abu Aba Allsh, is the sixth book of the Soona.</p>
+<p>These six books are generally known by the name of Al- Kutub as-Sittat fi al-Hadis, or the six books on the traditions. The first two are denoted Sahihain, or the two authentic collections. The remaining four are called Al-Kutub al- Arbaa, or the four books. There are other collections of traditions of more or less authority, according to the reputations of their authors. They are enumerated by Mr. Morley.</p>
+<p>The Ilm Al Hadis has occupied the attention of many Sheea writers from an early period. But it is stated that the Sheeas of India consider four later works as the most authentic; these are called the Kutub-i-Arbaa, and are, as it seems, held by them in the same estimation as the six Sahihs amongst the Soonees. The first two in order of these four works are the Tahzib al-Ahkam and the Istibsar. The third is the Jamia al Kafi, by Mahommed Ben. This work is of the highest authority in India. It comprises thirty books, and is said to have occupied its author twenty years in its composition. The fourth is the Man Ja Yazashu al-Fakih, by Abu Jaafar. It is of great note in India. There are numerous other writers of more r less note on the Sheea Hadis referred to by Mr. Morley. IiI. The Digest and Special Treatises, and their Commentaries, are extremely numerous. We can do little more than refer to them. The general respect paid by the Soonees to the six Sahihs is not paid to the class of legal works now under consideration, each sect holding separate doctrines, and referring to distinct authorities. The doctrines of Abu Haneefa are those that prevail amongst the Soone&amp; sect in India. His principal work is entitled Fikh-al-akbar, it treats of the flim al-Kalém. His doctrinés are sometimes qualified by his two famous disciples and pupils. Sir W. Jones says, ‘ that although Abu Haneefa be the acknowledged head of thé prevailing sect, and has given his name to it, yet so great veneration is shown for Abu Yusuf and the lawyer Mahommed, that when they both dissent from their master, the Musulman judge is at liberty to adopt either of the two decisions which may seem to him the more consonant to reason, and founded on the better authority.” And where the two disciples differ from their master and from each other, the authority of Abu Yusuf, particularly in judicial matters, is to be preferred to that of Mahommed, but when one of them agrees with Abu Haneefa, then his opinion prevails. Without stopping to refer to the several legal works of Abu Yusuf and Imam Mahommed and their commentators, we come to the Hedayah, which is the most celebrated Digest, or law treatise according to the doctrines of Abu Haneefa and his disciples, Abu Yusuf and Imam Mahommed, which exists in India. It has been declared that this work has superseded all previous books on the law, and that all persons should remember the rules prescribed in it, and that it should be followed as a guide through “life.” It was translated by Mr. Hamilton at the request of Sir W. Jones. It omits altogether the Law of Inheritance, a most important subject. There are many glosses upon it. Those most conspicuous for their reputation in India are the Nihdéyah, the In4yah, the Kiffyah, and the Fath al-Kadfr. The first supplies the omission of the Law of Inheritance in the Hedayah, alth&#36;ugh it is not regarded as of equal authority with the Furdiz as-Sirajiyyah. The Inayah is much esteemed for its careful analysis and interpretation of the text. The Kiffyah, besides the author’s own observations, gives concisely the substance of other commentaries. The Fath al- Kadir is the most comprehensivg of all the comments on the Hedayah, and includes a collection of decisions which render it extremely useful. The Nanz Ad-Dakdéik is a book of great reputation, principally derived from th8 Wafi, and containing questions and decisions according to the doctrines of Abu Haneefa, Abu Yusuf, and Imam Mahommed, Ztfar, Ash Shafi, Malik, and others. The Talyin Al-Hak4ik is also in great repute in India on account of its holding the doctrines of the Haneefa sect against those of the followers of Ash Sh&amp;fit. There are other commentaries and elementary treatises, for the enumeration of which we have not space, but they will be found in Mr. Morley’s Introduction. That learned writer says :— ‘‘ These are the principal law books of the third class that are known, and are of authority amongst the Soonees of the Haneefa sect in India, but, as may be imagined, there are only a few of those quoted in the Courts, the Hedayah and its comments, illustrated by the books of Fatawa, generally sufficing to satisfy the judges, and to offer sufficient grounds on which to base a decision.” -</p>
+<p>The Sheea works of the third class are perhaps not so numerous, in proportion to those of the Soonees, as are their works on the traditions, the writers of the Sheea sect having expended more labour upon theological controversy, and that portion of the law immediately connected with the doctrine of their faith, and their religious observances, than upon those branches which treat of civil and criminal jurisprudence. The most famous of this class of works are the treatises entitled the Jamia al-Kabir; the Kib&amp;b ash- Sheréia by Abu al-Hasan. This writer is looked upon as a high authority, although his fame has been eclipsed by his more celebrated son, Abt Jaafar Mahommed. When these two writers are quoted they arc called the two Saduks. The best known of the law books of the present class, composed by Abi Jaafar, is the Maknaa fial-Fikh: Passing over other writers of some note, we come to Shaikh Muayyid, the most generally known cf all the Sheea lawyers. His great work, the Shardia al-Islim, is more universally referred to than any other Sheea law book, and is the chief authority for the law of the Indian followers of Ali. A valuable and voluminous commentary on this work, called Masélik al-Afham, was written by Zain ad-Din Alf As-Séili, commonly called the Second Sahid. The Jamia Ash-Sheréia and the Mudkhal dar Usul-i Fikh,“by Yahya Ben Ahmad al-Hilli, are in the greatest repute. The Shaikh al-Allamé#h is called the chief of the lawyers of Hillah, nor is his name second to any other as a writer of the present class of Sheea law books, his legal works being very numerous and frequently referred to as authorities of undisputed merit. The most famous are the Talkhis al- Mirém, the Gayat al-AhkA4m, and the Tahir Ahk4m, which last is a justly celebrated work. The Mukhtaluf Ash-Sheea is also a well-known composition of this great lawyer, and his Irshad al-Azhdn is constantly quoted as an authority under the name of Irsh4d i-All4mah.</p>
+<p>The Jamia i-Abb4si is a concise and comprehensive treatise on Sheea law in twenty books.</p>
+<p>There are two more modern Sheea works of the present class, which are deserving of notice; the Mufatih, by Mahommed Ben Murtaza, surnamed Muhsan, and a commentary on that work by his nephew of the same name, but surnamed H&amp;di. The Mukhtasar-i-N&amp;fia is a Sheea law treatise, very frequently quoted, but its author’s name is not known. A general digest of the Imameceyah law in temporal matters was compiled under the superintendence of Sir W. Jones, the text of which is still in MS.; a portion of it was translated by Colonel Baillie. IV. The works which treat separately and especially of the Ilm al-Furaiz, or science of dividing inheritances are not numerous in India, the Sirajiyyah and its commentary, the Shurafeeah, being almost the only works on the subject referred to by the lawyers of the Haneefi school. Zaid Ben S#bit is the earliest authority on the Ilm al- Furaiz, and may be called the father of the Law of Inheritance. Mahommed is reported to have said to his followers, ‘‘the most learned amongst you in the laws of heritage is Zaid,” and the Kalifahs Omar and Othman considered him without an equal as a judge, a jurisconsult, a caleulator in the division of inheritance, and a reader of the Koran. But the highest authority on the Law of Inheritance amongst the Soonees of India is the Sirajiyyah, which is sometimes called the Furaiz as-Saj4wandi. This work has been commented upon by upwards df forty writers, the most celebrated of these, and the one most generally employed to explain the text is the Shurafeeah. Persian translations of the Sirajiyyah, and of the Shurafeeah were made by order of Warren Hastings, in pursuance of his plan for rendering the native laws accessible to those to whom the administration of justice was entrusted. This work and an abstract of the Shurafeeah, was translated by Sir W. Jones. Mr. Morley says, ‘Mr. Neill Baillie has well observed of Sir W. Jones’ translation, The Sirajiyyah is very brief and abstruse, and without the aid of a commentary, or living teacher to unfold and illustrate its meaning, can with difficulty be understood even by Arabic scholars. It is therefore not a matter of surprise that its translation by Sir W. Jones should be almost unknown ‘to English lawyers, and be, perhaps, never referred to in Her Majesty’s Supreme Courts of Judicature in India. With the assistance of the Shurafeea, it is brought within the reach of the most ordinary capacity, and if the abstract translation of that commentary, for which we are also indebted to Sir W. Jones, had been more copious, nothing further would have been requisite to give the English reader a complete view of this excellent system of jurisprudence. Mr. Baillie himself subsequently supplied this desideratum, by his admirable treatise on the Law of Mahommedan Inheritance.’</p>
+<p>The earliest treatises on the fim al-Furaiz by Sheea writers appear to have come from the pen of Abd al-Aziz Ben Ahmed and Abu Mahommed al-Kindi, the best known and most esteemed are the IThtijaj ash-shiah,‘the Kitab al- Mawaris, the Hamal al-Furaiz and the Furaiz ash-Shariyah. Abu Jaafar Mahommed at-Tusi has left a work on inheritance entitled Al-Tjaz fi al-Furaiz.</p>
+<p>V. The last class of native works to be noticed are those which treat of the fim al.Fatawa, or science of decisions. They are very numerous, amounting to several hundred; the greater portion are unknown, or never used in India. Mr. Morley says, ‘‘ Almost all these collections have the title of Fat&amp;éwa, but some appear under other designations; some give the decisions of particular lawyers, or those found in particular books; others those which tend to illustrate the doctrines of the several sects, whilst others again are devoted to recording the opinions of learned jurists who were natives, or residents of certain places, or lived at certain times.” It is unnecessary to refer to them here. They are enumerated in Morley. Of the collections of decisions now known in India none is so frequently referred to as the Fataéwa al-Alumgeeree. Although the Fat&amp;éwa Kazi Khan is considered of equal authority with the Hedayah it is neither so generally used, nor so publicly diffused as the Fatawa Alumgeeree. The latter work, from its comprehensive nature, is applicable in almost every case that arises involving points of Haneefa law, and is on that account produced, and quoted as an authority almost every day in “India. It contains a bare recital of law cases without any arguments, or proofs, an omission which renders it defective for elementary instruction. The immense number of cases, however, compensate in some measure for this want. Mr. Neill Baillie has recently published a translation of selected portions of two books of the Fatawa Alumgeeree that comprises the whole subject of sale. The Fat4wa al-Ankirawi is after the doctrines of Abu Haneefa, and is a work of great authority.</p>
+<p>The Fatawa Hammadiyah is also of considerable authority.</p>
+<p>The Fat&amp;wa as-Sirajiyyah is referred to by Mr. Baillie in his work on Inheritance as an authority.</p>
+<p>There are diso several collections of decisions after the doctrine of Ash-Shafii.</p>
+<p>VI. Several Europeans havewritten works of authority on the subject of Mahommedan law. Sir W. H. Macnaghten, of the Bengal Civil Service, whose work forms the basis of this publication, was the first English wrjter who published an original treatise on the subject of Mahommedan law. His work is entitled ‘‘ Principlesand Precedents of Mahommedan Law.” No work was ever presented to the public with greater diffidence, no work has ever attained a higher character for accuracy. The learned editor of the Second Edition, Mr. Sloan, of the Madras Bar, an indefatigable and successful labourer in the same field, observes: ‘‘ The author could scarcely have anticipated, when presenting it to the judicial service, that almost from the very day of its publication, it would have been considered the safest guide in the administration of Mahommedan law and an indisputable authority, both for the Crown and Mofussil courts. The accuracy of its doctrine has been established by the concurrent testimony of innumerable Fatawas delivered by Mouftees and Cauzies, whose lives have been exclusively devoted to the study of this particular law, and such has been the success attending the production, that after a test of years before every court in India, as well as before Her Majesty’s Privy Council, not a single precedent has ever been questioned, nor a single conclusion over-ruled.” Without going to this extent, see p. 40, et seq., we may observe that although it is forty-four years since the work was published, it is the only one, and perhaps for the best of all reasons, viz. that there was no other which has been placed by the Civil Commissioners in the hands of students for the Civil Service in India. ‘The precedents are of the greatest importance. Some writers do not consider them so. Mr. Baillie, Deg. M.L. xxii., says, they are not the decisions of Courts of Justice, but Fatawa or opinions of their law officers, delivered in answer to questions proposed to them by the judges. They cannot, therefore, be properly said to be precedents in the same authoritative sense in which the word is applied to decisions in courts of justicein England. Theauthor himself has treated them rather as illustrations of his ‘‘ principles,” which he has adduced from higher atthority .... The late Mr. Wilson, taking the like view of them, has omitted them altogether in a recent edition of the ‘‘ Principles.” This is certainly not the view that Macnaghten took of them, for he distinctly says in his preliminary remarks, ‘‘ The precedents consist of legal expositions which have been actually delivered in the several Courts of Justice. I have selected such as appeared to me of the greatest importance, and those which seemed to embrace doctrinal points most likely to arise... .. none have been admitted but such as appeared to me to admit of no doubt as to their accuracy.” But whatever may have been Mr. Wilson’s reasons for omitting them from his edition, or the opinions of other learned writers as to their judicial authority, we have exercised our own judgment in their favour by using them as illustrations of the principles which their author intended them to elucidate, and we have done so advisedly, for it is our opinion that the chief value of a work intended for the student consists in the number and variety of its illustrations. They not only save most valuable time in searching for examples which a student, unacquainted with the principles of the law, is frequently unable to find ; but they also impress the memory in a more lasting form than any other mode of teaching. We all know how easily the principle is grasped when the example is put. It is true that the student could refer to the precedents for himself under Macnaghten’s arrangement; but it is conceived that the mode adopted in the present work of placing the precedent immediately after the principle by way of illustration, will save much valuable time, and will render the principle more intelligible. Macnaghten’s Principles and Precedents has now so long stood the test of judicial scrutiny and investigation that it meets the highest respect as a text-book and an authority; and no work upon the subject that did not largely draw from its source of inspiration would meet with much favour with the Indian public: the greatest Mahommedan lawyers pay as much deference to it as English lawyers, we have therefore selected it as the basis of the present compilation. ad A very useful manual has been based upon its principles by M. Sadagopah Charloo, of the Madras Sudder Bar; but it contains no illustrations, and does not profess to include the cases that have been reported since Macnaghten’s work was published. Professor Wilson’s is a mere “reprint of the principles without the precedents. In 1882, Mr. Neill Baillie published a very valuable treatise on the law of inhetitance, founded on the Stirajiyyah and its commentary, the Shureefeea, which are standard Arabic works on the Soonee system %f the law of inheritance, Abridged translations of these two works are to be found amongst Sir W. Jones's works. Speaking of the Sirajiyyah Macnaghten says: ‘‘I am strongly disposed to believe that no possible question could occur on the Mahommedan law of succession which might not be correctly and easily answered by this work.”</p>
+<p>Mr. Baillie has also published the law of sale, based upon the Fatawa Alumgeeree. He describes it as a “ faithful transcript’’ of the original. Elberling’s treatise is a compendium of inheritance, gift, will, sale, and mortgage, and possesses great merit.</p>
+<p>We have already commented upon the Hedayah, or Guide. It was translated by Mr. Hamilton, under the directions of Warren Hastings. The translation is contained in four thick quarto volumes, but is rarely met with.</p>
+<p>In 1865, Mr. Baillie also published a very valuable digest of Mahommedan law, upon the subjects of marriage, fosterage, divorce, slavery, parentage, maintenance, pre-emption, gift, appropriation, wills, inheritance, claims, and judicial proceedings. In 1865, Mr. Almaric Rumsey published a chart of family inheritance according to the orthodox Mahommedan law, with an explanatory treatise. One of the features in this little work is to show that the numerous problems which have hitherto been worked by obsolete and clumsy methods will all readily yield to the power of European arithmetic. We have already stated our reasons for not adopting this system..</p>
+<p>These are all the legal works that have been written by Europeans on the civil law of the Soonee sect. A general digest of the Imameeyah, or Sheea law, was compiled under the superintendence of Sir W. Jones. The translation of this work was placed in the hands of Col. Baillie, who only completed the first part of it, leaving the remainder unfinished. This, and a few stray notes in other works, are the only means of obtaining a knowledge of the Sheea law that the English student possesse8.</p>
+<p>The authoritative character of Macnaghten’s work has no doubt induced the Commissioners of the Civil Service to select it as a class-book for the candidates for that service; but as it was published upwards of forty-four years ago it is submitted that the time has arrived for a new work. We have based the present work upon the text of Macnaghten’s Principles and Precedents because no work would be received by the public that did not recognize an authority of such deserved celebrity. We have, however, recast it, and framed it upon the model of our English law books. We have incorporated in it all the decisions of the Privy Council, and of the High Courts of the several Presidencies in India. We have not aimed at the production of a philosophical work, but of a purely practical one, capable of supplying a want which has been long felt by students, who have not found Macnaghten’s arrangement*as simple and practical as it might have been. We have endeavoured to enforce the principles not only from Macnaghten’s Precedents but from other text writers; illustrating them wherever practicable, by the decisions of the Lords Commissioners of Her Majesty’s Privy Council, and of the High Courts of the several Presidencies since their establishment. We have preferred taking the law from that period, as these courts have been presided over by barristers of legal training and judicial habits, and we may regard their decisions as establishing a current of authorities which may be treated as precedents. Although the decisions of the Sudder Courts have not been altogether excluded they have been sparingly cited, because they cannot have the same judicial weight which the decisiens of the High Court possess, for the reason that the former were presided over, with few exceptions, by judges who had not the advantage of legal education and training. The work comprises the Law of Inheritance as applicable to the Soonee sect, with a concise chapter on the chief points on which the Sheea sect differs from them. It also contains short chapters including the leading features uf the law of contracts, sale, debt, pre-emption, gifts during life, bequests, endowments; the relationts of life, marriage, dower, divorce, parentage, minority, guardianship. The author ventures to hope tha» he has attained the object he had in view in preparing this work, and that it will be found an useful companion to his work on the Hindoo Law of Inheritance, which he is gratified to find has been appreciated by his pupils. He is not without hope, also, that as the work comprises the decisions of the High Courts of each of the Presidencies, and of the Privy Council upon questions of Mahommedan law, it will be found of practical utility to the Judicial Bench, and the legal practitioner. Tho author regrets that he has not been able to obtain the reports of the North-Western Provinces.</p>
+<p>THe AUTHOR. 5, Essex Court, Trmpre,</p>
+<p>March, 1869.</p>
+<p><em>Scan pages 34–61 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manual_of_the_Mahommedan_Law_of_Inheritance_and.../nid=2545074">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p37-1">
+<p>_." Since this has been in type, the subject has come under the consideration of the Bencherse&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>This appellation is given to any ose who knows the Koran by heart, but it is more particularly used by the Soonee writers to desigpate those who have committed to memory the six great collections of traditions, and who can cite the Isnuds with discrimination, Morley’s Dig. Intro., ccxxviii.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="index-to-cases.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX TO CASES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX TO CASES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
