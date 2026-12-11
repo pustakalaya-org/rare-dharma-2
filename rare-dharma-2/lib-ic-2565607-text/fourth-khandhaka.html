@@ -1,0 +1,659 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565607-text/fourth-khandhaka.html">
+<link rel="prev" href="third-khandhaka.html">
+<link rel="next" href="transliteration-of-oriental-alphabets.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. FOURTH KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-fourth-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. FOURTH KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vinaya Texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patimokkha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PATIMOKKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAHAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECOND KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THIRD KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. FOURTH KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fourth-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. FOURTH KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-fourth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-fourth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-fourth-khandhaka">Chapter 5: FOURTH KHANDHAKA<a class="headerlink" href="#chapter-5-fourth-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="51-fourth-khandhaka">5.1 FOURTH KHANDHAKA<a class="headerlink" href="#51-fourth-khandhaka" title="Permanent link">&para;</a></h2>
+<p>(THE PAVARAWA CEREMONY AT THE END OF THE</p>
+<p>RAINY SEASON. VASSA).</p>
+<p>1. At that time the blessed Buddha dwelt at SAvatthi,- in the Getavana, the garden of Andthapizdika. At that time a number of Bhikkhus, companions and friends of each other, entered ypon Vassa in a certain district'of che Kosala country. Now those Bhikkhus thought: ‘What shall we do in order that we may keep Vassa well. in unity, and in concord, and without quarrel, and that we may not suffer from want of food ?’</p>
+<p>2. Then those Bhikkhus thought: ‘If we do not speak to or converse with each other, if he who comes back first from the village, from his alms-pilgrimage, prepares seats, gets water for washing the feet, a foot-stool, and a towel}, cleans the slop-basin and gets it ready, and puts there (water to) drink and food,— 3. ‘And if he who comes back last from the village, from his alms-pilgrimage, eats, if there is any food left (from the dinner of the other Bhikkhus) and if he desires to do.sc, and if he does not desire (to eat), throws it away at a place free from grass, or pours it away into water -in which: no living things are; puts away the water-for washing the feet, the foot-stool, and the towel'; cleans the slop-basin and<sup id="fnref:p370-1"><a class="footnote-ref" href="#fn:p370-1">1</a></sup> puts it away, puts the water and che food away, and sweeps the dining-room,—</p>
+<p>4. ‘And if he who sees a water-pot, or a bowl for food, or a vessel for evacuations, empty and void, puts it (into its proper place), and if he is not able to do so single-handed, calls some one else and puts it away with their united effort! without uttering a word on that account,—-thus shall we keep Vassa well, in unity, and in concord, and without quarrel, and not suffer from want of food 3,’</p>
+<p>5-7. And those Bhikkhus did not speak to or converse with each other. He who came back from the village from his alms-pilgrimage first, prepared seats (&amp;c., as above, § 4,down to)... . without uttering a word on that account.</p>
+<p>8. Now it is the custom of the Bhikkhus who have finished their Vassa residence, to go to see the Blessed One. Thus those Bhikkhus, when they had finished their Vassa residence, and when the three months (of Vassa) had elapsed, set their places of rest in order, took their alms-bowls and robes, and went on their way to Savatthi. Wandering from place to place, they came to Savatthi, to the Getavana, the garden of Anathapigedika, to the Blessed One; having approached the Blessed One and re eed ee. pectfully saluted him, they sat down near him. 9. Now it is the custom of the blessed Buddhas<sup id="fnref:p371-1"><a class="footnote-ref" href="#fn:p371-1">2</a></sup><sup id="fnref:p371-2"><a class="footnote-ref" href="#fn:p371-2">3</a></sup> to exchange greeting with incoming Bhikkhus. And the Blessed One said to those Bhikkhus : ‘ Do things go well with you,O Bhikkhus? Do you get enough to support yourselves with? Have you kept Vassa well, in unity, and in concord, and without quarrel ? and have you not suffered from want of food ?’</p>
+<p>‘Things go tolerably well with us, Lord; we get enough, Lord, wherewith to support ourselyes; we have kept Vassa well, in unity, in concord, and without quarrel: and have not suffered from want of food.’</p>
+<p>10, The Tathagatas sometimes ask about what they know; sometimes they do not ask about what they know. They understand the right time when to ask, and they understand the right time when not to ask, The Tathdgatas put questions full of sense, not void of sense; to what is void of sense the bridge is pulled down for the Tathagatas, For two purposes the blessed Buddhas put questions to the Bhikkhus, when they intend to preach the doctrine, or when they intend to institute a rule of conduct to their disciples.</p>
+<p>rr. And the Blessed One said to those Bhikkhus ‘In what way, O Bhikkhus, have you kept Vassa well, in unity, and in concord, and without quarrel, and not suffered from want of food ?’</p>
+<p>‘We have entered upon Vassa, Lord, a number of Bhikkhus, companions and friends of each other, in a certain district of the Kosala country. Now, Lord, we thought: “ What shall we do (&amp;c., as in §1)?” Then we thought, Lord: “If we do not speak (&amp;c., as in §§ 2-4).” Thus, Lord, we did not speak to or converse with each other (&amp;c., down to :) without uttering a word on that account. In that way, Lord, we have kept Vassa well, in unity, and in concord, and without quarrel; and have not suffered from want of food.’</p>
+<p>12. Then the Blessed One thus addressed the Bhikkhus : ‘ Indeed, O Bhikkhus, these foolish men who profess to have kept Vassa well, have kept it badly; indeed, O Bhikkhus, these foolish men, who profess to have. kept Vassa well, have kept it liké a herd of cattle; indeed... . have kept it like a herd of rams; indeed....have kept it like a company of indolent people. How can these foolish persons, O Bhikkhus, take upon themselves the vow of silence, as the Titthiyas do?</p>
+<p>13. ‘This will not do,O Bhikkhus, for converting the unconverted (&amp;c., as in Book III, chapter 14, § 3).’</p>
+<p>And when he had rebuked them and delivered a religious discourse, he thus addressed the Bhikkhus</p>
+<p>‘Let no one, O Bhikkhus, take upon himself the vow of silence, as the Titthiyas.do. He who does, commits a dukka/#a offence.</p>
+<p>‘I prescribe, O Bhikkhus, that the Bhikkhus, when they have finished their Vassa residence, hold Pavaraza with each other! in these three ways: by what has been seen, or by what has been heard, or by what is suspected. Hence it will result that you live in accord with each other, that you atone for the offences (you have committed), and that you keep the rules of discipline before your eyes.</p>
+<p>14. ‘And you ought, O Bhikkhus, to hold Pav4raza in this way<sup id="fnref:p373-1"><a class="footnote-ref" href="#fn:p373-1">4</a></sup></p>
+<p>‘Let a learned, competent Bhikkhu proclaim the following atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. To-day is the Pav4raz&amp; day. Ifthe Samgha is ready, let the Samgha hold Pavaraza.”</p>
+<p>‘Then let the senior Bhikkhu adjust his upper robe so as to cover one shoulder, sit down squatting, raise his joined hands, and say: “I pronounce my Pav4razé, friends, before the Samgha, by what has been seen, or by what has been heard, or by what is suspected?; may you speak to me, Sirs, out of compassion towards me; if I see (an offence), I will atone for it. And for the second time, &amp;c. And for the third time I pronounce my Pavarama.... (&amp;c., down to). ... if I see (an offence), I will atone for it.”</p>
+<p>‘Then let (each) younger Bhikkhu adjust his upper robe... . (&amp;c.)*’</p>
+<p>1. At that time the XAabbagyiya Bhikkhus, while the senior Bhikkhus were crouching down and were performing their Pavaram, remained on their seats. The moderate Bhikkhus were annoyed, murmured, and became angry: ‘How can the Xhabbaggiya Bhikkhus remain on their seats, while the senior<sup id="fnref:p374-1"><a class="footnote-ref" href="#fn:p374-1">5</a></sup><sup id="fnref:p374-2"><a class="footnote-ref" href="#fn:p374-2">6</a></sup> Bhikkhus crouch down, and perform their Pavarand?’</p>
+<p>Those Bhikkhus told the thing to the Blessed One.</p>
+<p>‘Is it true, O Bhikkhus, al the Khabbaggiya Bhikkhus, &amp;c. ?’</p>
+<p>‘It is true, O Lord.’</p>
+<p>Then the blessed Buddha rebuked them: ‘How can these foolish men, O Bhikkhus, remain on their seats (&amp;¢., as above)? This will not do, O Bhikkhus, for converting the unconverted (&amp;c., as in chap. 1, § 13).’</p>
+<p>Having rebuked them and delivered a religious discourse, he thus addressed the Bhikkhus: ‘ Let no one, O Bhikkhus, remain on his seat, while the senior Bhikkhus crouch down, and perform their Pavaraza. He who does, commits a dukka/a offence. I prescribe, O Bhikkhus, that all of you crouch down while -Pavarama is being performed.’</p>
+<p>2. At that time a certain Bhikkhu weak from age, who waited crouching till all had finished their Pavdrana, fell down fainting. They told this thing to the Blessed One. ‘I prescribe, O Bhikkhus, that (every Bhikkhu) crouches down the whole while till he has performed his PavaraA, and sits down on his seat when he __ has performed it.’ 1. Now the Bhikkhus thought: ‘How many Pavarama (days) are there ?’ They told this thing to the Blessed One. -*There are the two following Pavadraza (days), O Bhikkhus: the fourteenth and the fifteenth (of the half month)!; these are the two Pavdra#4 (days), O Bhikkhus.’</p>
+<p>2. Now the Bhikkhus thought: ‘How many Pavdraza services are there ?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘There are the four following Pavarana services, O Bhikkhus, &amp;c.?’</p>
+<p>3. Then the Blessed One thus addressed the Bhikkhus: ‘Assemble, O Bhikkhus, the Samgha will hold Pavarawza.’ When he had spoken thus, a certain Bhikkhu said to the Blessed One: ‘ There is a sick Bhikkhu, Lord, who is not present.’</p>
+<p>‘I prescribe, O Bhikkhus, that a sick Bhikkhu shall declare (lit. give) his Pavdraza. And let him declare it, O Bhikkhus, in this way: Let that sick Bhikkhu go to some Bhikkhu, adjust his upper robe so as to cover one shoulder, sit down squatting, raise his joined hands, and say: “I declare my Pavaraza, take my Pavdrawa, perform the Pavaraza for me.” If he expresses this by gesture, or by word, or by gesturé and word, the Pavarawa has been declared. If he does not express this by gesture, &amp;c., the PavAraza has not been declared. 4-5. ‘If (the sick Bhikkhu) succeeds in doing so, well and good. If he does not succeed, let them take that sick Bhikkhu, O Bhikkhus, on his bed or<sup id="fnref:p376-1"><a class="footnote-ref" href="#fn:p376-1">7</a></sup><sup id="fnref:p376-2"><a class="footnote-ref" href="#fn:p376-2">8</a></sup><sup id="fnref:p376-3"><a class="footnote-ref" href="#fn:p376-3">9</a></sup></p>
+<p>‘I prescribe, O Bhikkhus, that on the day of PavdramzA he who declares his Pavaraz, is to declare also his consent? (to acts to be performed eventually by the Order), for (both declarations) are required for the Samgha (and for the validity of its acts) *,’</p>
+<p>At that time relations of a certain Bhikkhu kept him back on the day of Pavaraza, &amp;c.*</p>
+<p>1. At that time five Bhikkhus dwelt in a certain district (or, in a certain residence of Bhikkhus) on the day of Pavarana. Now these Bhikkhus thought : ‘ The Blessed One has prescribed the holding of Pavaraw4 by the Samgha, and we are (only) five persons‘. Well, how are we to hold Pavarana?2’ They told this thing to the Blessed One. ‘I prescribe,O Bhikkhus, that five Bhikkhus should hold Pavaraza in a (regular) chapter ®,’ 2. At that time four Bhikkhus dwelt in a certain<sup id="fnref:p377-1"><a class="footnote-ref" href="#fn:p377-1">10</a></sup><sup id="fnref:p377-2"><a class="footnote-ref" href="#fn:p377-2">11</a></sup><sup id="fnref:p377-3"><a class="footnote-ref" href="#fn:p377-3">12</a></sup><sup id="fnref:p377-4"><a class="footnote-ref" href="#fn:p377-4">13</a></sup> district on the day of Pavaraza. Now these Bhikkhus thought : ‘ The Blessed One.has prescribed that five Bhikkhus shall hold Pavdrava in a (regular) chapter, and we are (only) four persons. Well, how are we to hold Pavarama ?’ They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that four Bhikkhus should hold Pavaraza with each other.</p>
+<p>3. ‘And let them hold Pavaraz4,O Bhikkhus,. in this way: Let a learned, competent Bhikkhu proclaim the following #atti before those Bhikkhus: “Hear me, Sirs. To-day is Pavaraw4 day. If you are ready, Sirs, let us hold Pavara#A with each other.”</p>
+<p>‘Then let the senior Bhikkhu adjust his upper robe, &amp;c., and say to those Bhikkhus: “I pronounce my Pavdraw4, friends, before you, by what has been seen, or b:- what has been heard, or by what is suspected ; may you speak to me, Sirs, out of compassion towards me; if I see (an offence), I will atone for it. And for the second time, &amp;c.; and for the third time, &amp;c.”</p>
+<p>‘Then let each younger Bhikkhu, &amp;c.’</p>
+<p>4. At that time three Bhikkhus dwelt in a certain district on the day of Pavdraz&amp;. Now these Bhikkhus thought : ‘ The Blessed One has prescribed that five Bhikkhus.shall hold Pavdraa in a (Fegular) chapter, that four Bhikkhus shall hola Pavarawa with each’ other, and we are (only) three persons. Well, how are we to hold Pavarama?’</p>
+<p>‘I prescribe, O Bhikkhus, that three Bhikkhus should hold PavarawzA with each other. And let them hold PavaramwA (&amp;c., see § 3).’</p>
+<p>5. At that time two Bhikkhus dwelt in a certain district on the day of Pavaraz4. Now these Bhikkhug thought : ‘ The Blessed One has prescribed that five Bhikkhus, &amp;c., that four Bhikkhus, &amp;c., that three Bhikkhus, &amp;c., and we are (only) two persons. Well, how are we to hold Pavarané ?’</p>
+<p>‘I prescribe, O Bhikkhus, that two Bhikkhus should hold Pavaraza with each other.</p>
+<p>6. ‘And let them hold Pavarazaé, O Bhikkhus, in this way: Let the senior Bhikkhu adjust his upper robe, &amp;c., and say to the junior Bhikkhu: “I pronounce my PavaravA, friend, &amp;c.”</p>
+<p>‘Then let the junior Bhikkhu, &amp;c.’</p>
+<p>7. At that time there dwelt a single Bhikkhu in a certain district on the day of Pavarandé. Now this Bhikkhu thought: ‘The Blessed One has prescribed that five Bhikkhus, &amp;c., &amp;c., and I am only one person. Well, how am I to hold Pavarana?’</p>
+<p>8. ‘In case there dwell, O Bhikkhus, in a certain district on the day of Pavarawz4, a single Bhikkhu: Let that Bhikkhu, O Bhikkhus, sweep the place which the Bhikkhus use to frequent,—the refectory, or hall, or place at the foot of a tree; let him (then)</p>
+<p>Rg te et ie a provide water and food, prepare seats, put a lamp there, and sit down. If other Bhikkhus come, let him hold Pavd4raz4 with them; if they do not come, let him fix his mind upon the thought “To-day is my Pav4rawva.” If he does not fix his mind upon this thought, he commits a dukkaéa offence. 9. ‘Now, O Bhikkhus, where five Bhikkhus dwell (together), they must not convey the Pavdraza4? of one (to their assembly) and hold Pavdraz4 by Se a<sup id="fnref:p379-1"><a class="footnote-ref" href="#fn:p379-1">14</a></sup> four (as) in a (regular) chapter. If they do, they commit a dukka/Za offence.</p>
+<p>‘Now, O Bhikkhus, where four Bhikkhus dwell (together), they must not convey the PavdrazA of one (to their assembly) and hold PavadranA with each other by three. If they do, they commit a dukkaZa offence. ‘ Now, O Bhikkhus, where three Bhikkhus (&amp;c., as in the last clause).</p>
+<p>‘Now, O Bhikkhus, where two Bhikkhus dwell, one of them must not convey the Pavdraza of the other one, and fix (only) his thoughts (upon the Pavarama). If he does, he commits a dukkaéa offence.’</p>
+<p>1. At that time a certain Bhikkhu was guilty of an offence on the day of Pavaraz4. Now this Bhikkhu thought : ‘The Blessed One has prescribed: “Pavaraza is not to be held by a Bhikkhu who is guilty of an offence’.” Now I am guilty of an offence. What am I to do?’ They told this thing to the Blessed One. ‘In case, O Bhikkhus, a certain Bhikkhu be guilty of an offence on the day of Pav4ra#4 (&amp;c., as in II, 27. 1, 2, down to;) “ When I shall feel no doubt, then I will atone for that offence.” Having spoken thus, let him hold Pavarawa. But in no case must there any hindrance arise to holding Pavarawa from such a cause.’</p>
+<p>2-3. At that time a certain Bhikkhu remembered<sup id="fnref:p380-1"><a class="footnote-ref" href="#fn:p380-1">15</a></sup> an offence, while Pavara#z4 was being held (&amp;c., see I], 27. 4-8).</p>
+<p>End of the first Bhazavara.</p>
+<p>7-13.</p>
+<p>7. 1. At that time there assembled in a certain residence (or district) on the day of Pavarana a number of resident Bhikkhus, five or more. They did not know that there were other resident Bhikkhus absent. Intending to act according to Dhamma and Vinaya, thinking themselves to be complete while (really) incomplete, they held Pavaraz&amp;. While they were holding Pavarawa, other resident Bhikkhus, a greater number (than the first ones), arrived.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>2. ‘In case there assemble, O Bhikkhus. in a certain residence on the day of Pavarama (&amp;c., as in § 1,down to)....they hold Pavarawz4. While they are holding PavArama, other resident Bhikkhus, . a greater number, arrive. ‘Let (all) those Bhikkhus, O Bhikkhus, hold Pavaraw4 again; they who have held Pavadraw4, are free from guilt.</p>
+<p>3. ‘In case there assemble, &amp;c..... While they are holding Pavdrawa, other resident Bhikkhus; exactly the same number (as the first ones), arrive. Those who have held Pavaraw4, have held it correctly; let the other ones hold Pavdram4; they eee TC IS a - - - - - C who have held Pavarawa, are free from guilt.’<sup id="fnref:p381-1"><a class="footnote-ref" href="#fn:p381-1">16</a></sup></p>
+<p>1-3. ‘Let no one, O Bhikkhus, hold PavdranA in a seated assembly (of Bhikkhus) before a Bhik-</p>
+<p>4. ‘Let no one, O Bhikkhus, hold Pavaraza by (accepting) the Pavaraza declaration of a pArivasika’, except if the assembly has not yet risen (at the. time when the Pavdram4 is declared). And let no one, O Bhikkhus, hold Pavaraw&amp; ou another day than the Pavdraza day, except for the sake of (preserving) concord among the Samgha *’</p>
+<p>1. At that time a certain residence (of Bhikkhus) in the Kosala country was menaced on the day of Pavarama by savage people. The Bhikkhus were not able to perform Pavdrana with the threefold formula.,</p>
+<p>They told this thing to the Blessed One. obvious and sufficiently indicated by §§ 1-3; instead of, ‘Let them proclaim their P&amp;risuddhi’ (II, 28, 4, &amp;c.), read here, ‘Let them pronounce their Pavaran4.’<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">17</a></sup><sup id="fnref:p382-2"><a class="footnote-ref" href="#fn:p382-2">18</a></sup><sup id="fnref:p382-3"><a class="footnote-ref" href="#fn:p382-3">19</a></sup></p>
+<p>‘I allow you, O Bhikkhus, to perform Pavarawa with the twofold formula’.’</p>
+<p>The danger from savage people became still more urgent. The Bhikkhus were not able to perform ' Pavdrazé with the twofold formula.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘T allow you, O Bhikkhus, to perform Pavaranza with the onefold formula +.’</p>
+<p>\~The danger from savage people became still more urgent. The Bhikkhus were not able to perform Pavaraz4 with the onefold formula.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I allow, O Bhikkhus, that all the Bhikkhus who have kept Vassa together, perform Pavara#xa (by one common declaration).’</p>
+<p>2. At that time in a certain district on the day of Pavdramwa the greater part of the night had passed away while (lay-)people were offering gifts (to the Bhikkhus). Now the Bhikkhus thought: ‘The greater part of the night has passed away while the people were offering gifts. If the Samgha performs Pavaraw#4 with the threefold formula, it ‘will not have finished the Pav4raz4 when day breaks. Well, what are we to do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>3. ‘In case, O Bhikkhus, in a certain district on the day of Pava4rama the greater part of the night has passed away while people were offering gifts (to the Bhikkhus). Now if those Bhikkhus think: “The greater part (&amp;c., down to :) when day breaks,”<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">20</a></sup> let a learned, competent Bhikkhu proclaim the following #iatti before the Samgha: “Let the Samgha, reverend Sirs, hear me. While people were offering gifts, the greater part of the night has passed away. If the Samgha performs Pavadraz4 with the threefold formula, it will not have finished the Pavarawa4 when day breaxs. If the Samgha: is ready, let the Samgha hold Pavdrawé with the twofold formula, or with the onefold formula, or by common declaration of all the Bhikkhus who have kept Vassa together.”</p>
+<p>4. ‘In case, O Bhikkhus, in a certain district on the day of Pavarawa the greater part of the night has passed away while the Bhikkhus were in confusion the Bhikkhus were reciting the Dhamma, those versed in the Suttantas were propounding the Suttantas, those versed in the Vinaya were discussing the Vinaya, the Dhamma preachers were talking about the Dhamma. Now if those Bhikkhus think; “The greater part of the night has passed away while the Bhikkhus were in confusion. If the Samgha performs PavarazA with the threefold formula, it will not have finished the Pavarawza when day breaks,” let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the. Samgha, &amp;c. The greater part of the -night has passed away while the Bhikkhus were in, confusion. If the Samgha performs Pavarané (&amp;c. as in §.3).”’</p>
+<p>5. At that time in a certain district in the Kosala country a great. assembly of Bhikkhus had come together on the day of Pavdrawa, and there was: but a small place protected from rain, and a great cloud was in the sky. Now the Bhikkhus thought: ‘A great assembly of Bhikkhus has come together</p>
+<p>Zz 2 340 MAHAVAGGA. _ IV, 15, 6. here, and there is but a small place protected from rain, and a great cloud is inthe sky. Ifthe Samgha -performs Pavdrawza with the threefold formula, it will not have finished the Pavara#4 when this cloud will begin to rain, Well, what are we to do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>6. ‘In case, O Bhikkhus, in a certain district a great assembly of Bhikkhus has come together on the day of Pavaraw4, and there is but a small place protected from rain, and a great cloud is in the sky. Now if those Bhikkhus think... . (&amp;c., as in § 3 to the end).</p>
+<p>7. ‘In case, O Bhikkhus, in a certain district on the day of Pav4rama danger arises from kings, danger from robbers, danger from fire, danger from water, danger from human beings, danger from non-human beings, danger from beasts of prey, danger from creeping things, danger of life, danger against chastity. Now if those Bhikkhus think: “Here is danger for our chastity. If the Samgha performs Pavaraw4 with the threefold formula, it will not have finished the Pavara#z4 when this danger for chastity will arise,” let a learned, competent Bhikkhu....’ (&amp;c., as in § 3 to the end).</p>
+<p>1. At that time the X/abbaggiya Bhikkhus held _Pavarana being guilty of an offence. They told this thing to the Blessed One. ‘Let no one, O Bhikkhus, hold Pavaraz&amp; who is guilty of an offence. He who does, commits a dukka#a offence. I prescribe, O Bhikkhus, that you ask a Bhikkhu who holds Pavdraza being guilty of an offence, for his leave’ and reprove him for that offence.’</p>
+<p>2. At that time the X/abbaggiya Bhikkhus, when asked for leave, were not willing to give leave (to Bhikkhus who were going to reprove them for an offence).</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that you inhibit the Pavaramz&amp; of 2 Bhikkhu who does not give leave. And you ought to inhibit it, O Bhikkhus, in this way: Let (a Bhikkhu) say on the day of Pavaraz4, on the fourteenth or on the fifteenth day (of the half month), in presence of that person, before the assembled Samgha: “ Let the Samgha, reverend Sirs, hear me. Such and such a person is guilty of an offence; I inhibit his Pavdraw&amp;; PavdrazA must not be held in his presence.” Thus his Pavaran is inhibited.’</p>
+<p>3. At that time the XAabbaggiya Bhikkhus, who thought: ‘Otherwise good Bhikkhus might inhibit our PavAran&amp;,’ themselves inhibited beforehand, without object and reason, the Pavarawa of pure Bhikkhus who had committed no offence, and they also inhibited the Pavara#4 of Bhikkhus who had already performed their Pavarawa, They told this thing to the Blessed One.</p>
+<p>‘Let no one, O Bhikkhus, inhibit, without object’ and reason, the Pavaraw4 of pure Bhikkhus who. have committed no offence. He who does, commits a dukka/a offence. And further, O Bhikkhus, let no<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">21</a></sup> one inhibit the Pavdraz4 of Bhikkhus who have already performed their Pavaraza. He who does, commits a dukka/a offence. 4. ‘And thus, O Bhikkhus, (you may discern whether) the Pavdrawz4 is (duly) inhibited or not inhibited.</p>
+<p>‘In what cases is the Pavdrawa, O Bhikkhus, not inhibited? When Pavdraza, O Bhikkhus, is pronounced, declared, and finished with the threefold formula, and if (a Bhikkhu then) inhibits the Pavd4raw4 (of another Bhikkhu), the PavArazA is not inhibited. When Pavaramn4, O Bhikkhus, is pronounced, declared, and finished with the twofold formula, with the onefold formula, by common declaration of all Bhikkhus who have kept Vassa together, and if (a Bhikkhu then) inhibits, .... (&amp;c., as before). In these .cases, O Bhikkhus, the Pavdraw4 is not inhibited.</p>
+<p>5. ‘And in what cases, O Bhikkhus, is the Pavaravz&amp; inhibited? When Pavara#z4, O Bhikkhus, is pronounced, declared, but not finished? with the threefold formula, and if (a Bhikkhu then) inhibits the Pava4ram4 (of another Bhikkhu), the Pavaraza’is inhibited,....(&amp;c.*). In these cases, O. Bhikkhus, the Pavarawa is inhibited.</p>
+<p>6. ‘In case,O Bhikkhus, one Bhikkhu, on the day of Pavdraw4, inhibits the Pavdrawz4 of another Bhikkhu: then if the other Bhikkhus know with regard to that (inhibiting) Bhikkhu: “This vene-<sup id="fnref:p387-1"><a class="footnote-ref" href="#fn:p387-1">22</a></sup> rable brother is not of a pure conduct in his deeds, nor in his words, nor as regards his means of livelihood, he is ignorant, unlearned, uriable to give explanation when he is questioned,” (let them say to him): “Nay, friend, let not quarrel arise, nor strife, nor discord, nor dispute,” and having thus put him to silence, let the Samgha hold PavaramA.</p>
+<p>7-9. ‘In case, O Bhikkhus, &amp;c,*</p>
+<p>10. ‘In case, O Bhikkhus, one Bhikkhu on the day of Pavaraza inhibits the Pavaraza of another. Bhikkhu: then if the other Bhikkhus know with regard to that (inhibiting) Bhikkhu: “ This venerable brother is of a pure conduct in his deeds and in.his words and with regard to his means of livelihood, he is clever, learned, and able to give explanation when he is questioned,” Jet them-say to him: “ If you inhibit, friend, the Pavaraza of this Bhikkhu, on what account do you inhibit it, on account of a moral transgression; or on account of a transgression against the rules of conduct, or on account of heresy ?”</p>
+<p>11, ‘If he replies: “I inhibit it on account of a moral transgression, I inhibit it on account of a transgression against the rules of conduct, I inhibit it on account of heresy,” let them say to him: “Well, do you know, Sir, what a moral transgression is, what a transgression against the rules of conduct is, what heresy is?” If he replies, “I<sup id="fnref:p388-1"><a class="footnote-ref" href="#fn:p388-1">23</a></sup> know, friends, what a moral transgression is, &amp;c.,” let them say to him: “ And what is, friend, a moval transgression, &amp;c. ?”</p>
+<p>12, ‘If he replies: “ The four parigike offences and the thirteen samghAdisesa offences are the moral transgressions; thulla#​#aya offences, pakittiya offences, pasidesantya offences, dukkaZa offences, and wicked language are the transgressions against the rules of conduct; false doctrine and.... doctrine? are heresy,” let them say to him: “If you inhibit, friend, the Pavarawa of this Bhikkhu, do you inhibit it on account of what you have seen, or of what you have heard, or of what you suspect?”</p>
+<p>13. ‘If he replies: “I inhibit it on account of what I have seen, or on account of what I have heard, or on account of what I suspect,” let them say to him: “If you inhibit, friend, the Pavarana of this Bhikkhu on account of what you have seen, what have you seen? What is it that you have seen? When have you seen it? Where have you seen it? Have you seen him committing a paragika offence? Have you seen him committing a samghadisesa offence? Have you seen him: committing a thulla#daya offence, a pafittiya offence, a pa¢idesantya offence,a dukka/a offence, or making himself guilty of wicked language? And where were you? And where was this Bhikkhu? And what did you do? And what did this Bhikkhu do?”<sup id="fnref:p389-1"><a class="footnote-ref" href="#fn:p389-1">24</a></sup></p>
+<p>14. ‘If he then replies: “I do not inhibit, friends, the Pavaraza of this Bhikkhu on account of what I have seen, but I inhibit it on account of what I have heard,” let them say to him: “If you inhibit, friend, the Pav4rawza of this Bhikkhu on account of what you have heard, what have you heard? What is it that you have heard? When have you heard it? Where have you heard it? Have you heard that he has committed a p4rdgika offence, .... (&amp;c., down to)....or that he has made himself guilty of wicked language? Have you heard it from a Bhikkhu? Have you heard it from a Bhikkhuni? Have you heard it from a sikkham4né4, from a sAmamera, from a sdmamert, from an updsaka,-from an upasikA, from kings, from roya: officers, from Titthiyas, from Titthiya disciples?”</p>
+<p>15. ‘If he then replies: “I do not inhibit, friends, the Pavaraza4 of this Bhikkhu on account of what I have heard, but I inhibit it on account of what I suspect,” let them say to him: “If you inhibit, friend, the Pavdraw#a of this Bhikkhu on account of what you suspect, what do you suspect? What is.it that you suspect? When do you suspect it? Where do you suspect it? Do you suspect that he has committed a paragika offence,.... (&amp;c., down to).... wicked language? Does your suspicion come from what you have heard from a Bhikkhu,.... (&amp;c,, down to).... from Titthiya disciples?”</p>
+<p>16. ‘If he then replies: “I do not inhibit, friends, the PavdrawaA of this Bhikkhu on account of what 1 suspect; I do not know the reason why I inhibit the Pavaraza of this Bhikkhu,” and if that Bhikkhu, O Bhikkhus, who reproves (the other one), being questioned by intelligent fellow Bhikkhus, is not able to convince their minds, you are right in saying that in such case the Bhikkhu who has been reproved is blameless. But if that Bhikkhu, O Bhikkhus, who reproves (the other one), being questioned by intelligent fellow Bhikkhus, is able to convince their minds, you are right in saying that in such case the Bhikkhu who has been reproved is blamable.</p>
+<p>17. ‘If that Bhikkhu, O Bhikkhus, who reproves (another one), admits that he has charged him unfoundedly with a p4ragika offence; let the Samgha enter upon the samgh4disesa proceedings? (against the accuser) and then hold Pavarama.</p>
+<p>‘If that Bhikkhu, O Bhikkhus, who reproves (another one), admits that he has charged him unfoundedly with a samghAdisesa ‘offence, let the Samgha treat (the accuser) according to the law* and then hold Pav4rama.</p>
+<p>‘If that Bhikkhu, O Bhikkhus, who reéproves (another one), admits that he has charged him unfoundedly with a thulla#​#aya offence, or with a paittiya offence, or with a pasidesantya offence, or with a dukka/a offence, or with having used wicked language, let the Samgha treat (the accuser) according to the law* and then hold Pavarama.</p>
+<p>18, ‘If that Bhikkhu, O Bhikkhus, who has been reproved, admits that he has committed a parazika Offence, let the Samgha expel him and then hold Pavarama., ‘If that Bhikkhu, &amp;c., admits that he has com-.<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">25</a></sup><sup id="fnref:p391-2"><a class="footnote-ref" href="#fn:p391-2">26</a></sup> mitted a samgh4disesa offence, let the Samgha enter upon the samgh4disesa proceedings (against him) and then hold Pavaraza,</p>
+<p>‘If that Bhikkhu, &amp;c., admits that he has committed a thulla#saya offence, or a pa4ittiya offence,.... (&amp;c., down to).... wicked language, let the Samgha treat him according to the law and then hold Pavéraza,</p>
+<p>19. ‘In case, O Bhikkhus, a Bhikkhu on the day of Pavadraza is guilty of a thulla#​#aya offence. Some Bhikkhus believe that it is a thullatéaya offence, other Bhikkhus believe that it is a samghAdisesa offence. In that case,O Bhikkhus, let those Bhikkhus who take it for a thulla#kaya offence, take that Bhikkhu, O Bhikkhus, aside, treat him according to the law, go back to the Samgha, and say: “The offence, friends, which this Bhikkhu has committed, he has atoned for according to the law. Ifthe Samgha is ready, let the Samgha hold Pavarana.”</p>
+<p>20. ‘In case, O Bhikkhus, a Bhikkhu on the day of Pavdrawza4 is guilty of a thullaésaya offence, Some Bhikkhus believe that it is a thullaééaya offence, other Bhikkhus believe that it is a paé4ittiya offence. Some Bhikkhus believe that it is a thulla#éaya offence, other Bhikkhus believe that it is a pa¢idesantya offence; a thullazaya offence; a dukka/¢a offence; a thulla#éaya offence, an offence by wicked language. In that case (&amp;c., as in § 19, down to the end),</p>
+<p>21, 22. ‘In case, O Bhikkhus, a Bhikkhu on the day of Pavarama is guilty of a pa#ittiya offence, of a pA¢idesantya offence, of a dukkaZa offence, of an offence by wicked language. Some Bhikkhus believe that it is an offence by wicked language, other Bhikkhus believe that it is a samgh4disesa offence, &amp;c. Some Bhikkhus believe that it is an offence by wicked language, other Bhikkhus believe that it is a dukka/a offence. In that case, O Bhikkhus, let those Bhikkhus who take it for an offence by wicked language, take that Bhikkhu, O Bhikkhus, aside (&amp;c., see § 19).</p>
+<p>23. ‘If, O Bhikkhus, a Bhikkhu speaks thus before the assembly on the day of Pavaraza: “Let the Samgha, reverend Sirs, hear me. Here this deed is known (to me), but not the (guilty) person. If the Samgha is ready, let the Samgha hold Pavaraz4 excluding this deed,” (the Bhikkhus) ought to reply: “The Blessed One, friend, has prescribed that they who hold Pavdram4, ought to be pure. If a deed is known, but not the (guilty) person, report it (to us) now.”</p>
+<p>24. ‘If,O Bhikkhus, a Bhikkhu speaks thus before the assembly on the day of Pavaraza: “Let the Samgha, reverend Sirs, hear me. Here a person is known (to me as guilty), but not his deed. If the Samgha is ready, let the Samgha hold Pavaraz excluding this person,” (the Bhikkhus) ought to reply: “The Blessed One, friend, has prescribed that they who hold Pavdram4, ought to be complete. Ifa person is known to you (as guilty), but not his deed, report it, (to us) now.” 25. ‘If, O Bhikkhus, a Bhikkhu speaks thus before the assembly on the day of PavdrawA: “Let the Samgha, reverend Sirs, hear me. Here a deed is known (to me) as well as the (guilty) person. If the Samgha is ready, let the Samgha. hold Pavarama excluding this deed and this person,” (the IV, 17,1. THE PAVARANA CEREMONY. . 349 Bhikkhus) ought to reply: “The Blessed One, friend, has prescribed that they who hold Pavaéraza, ought to be pure as well as complete. If the deed and the (guilty) person are known to you, report it (to us) now.”</p>
+<p>26. ‘If, O Bhikkhus, a deed becomes known before the Pavaraz4, and the (guilty) person afterwards (i.e. after the Pavarawa), it is right to bring it forward (then).</p>
+<p>‘If, O Bhikkhus, the ‘guilty) person becomes known before the Pavérana, and his deed afterwards, it is right to bring it forward (then)..</p>
+<p>‘If, O Bhikkhus, the deed as well as the (guilty) person becomes known before the Pavaraw4, and if (a Bhikkhu) raises up that matter again after the Pavaraz4, he makes himself guilty of a padittiya offence for raising up (a matter that has been settled)*.’</p>
+<p>1. At that time a number of Bhikkhus, companions and friends of each other, entered upon Vassa in a certain district of the Kosala country. In their neighbourhood other Bhikkhus, litigious, contentious, quarrelsome, disputatious persons, who used to raise questions before the Samgha, entered upon Vassa with the intention of inhibiting, on the Pava- .rama day, the Pavdrawza of those Bhikkhus when<sup id="fnref:p394-1"><a class="footnote-ref" href="#fn:p394-1">27</a></sup><sup id="fnref:p394-2"><a class="footnote-ref" href="#fn:p394-2">28</a></sup> they should have finished their Vassa residence. Now those Bhikkhus heard: ‘In our neighbourhood other Bhikkhus, &amp;c. Well, what are we to do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>2. ‘In case, O Bhikkhus, a number of Bhikkhus, companions and friends of each other, enter upon Vassa in a certain district. In their neighbourhood other Bhikkhus, .. . . (&amp;c., §1). I prescribe, O Bhikkhus, that those Bhikkhus hold U posatha twice or thrice on the fourteenth day (of the half-month)? in order that they may be able to hold Pavarava before those (other) Bhikkhus. If those litigious, contentious, .... (&amp;c., §1) Bhikkhus approach that district, let the resident Bhikkhus, O Bhikkhus, quickly assemble and hold Pavaraz4; having held Pavaraza, let them say to them: “We have held our Pavdraza, friends; do you do, Sirs, as you think fit.” 3. ‘If those litigious,....(&amp;c., §1) Bhikkhus come to that residence unexpectedly, let the resident Bhikkhus, O Bhikkhus, prepare seats (for them), get water for the washing of their feet, foot-stools, and towels’, then let them go to meet them, take their bowls and their robes, and offer them (water) to drink; having thus looked after those Bhikkhus, let them go outside the boundary and hold Pavaraw4; having- held Pavdram4, let<sup id="fnref:p395-1"><a class="footnote-ref" href="#fn:p395-1">29</a></sup><sup id="fnref:p395-2"><a class="footnote-ref" href="#fn:p395-2">30</a></sup> them say: “ We have held our PavarawA, friends, do you do, Sirs, as you think fit.”</p>
+<p>4. ‘If they succeed in this way, well and good; if they do not succeed, let a learned, competent, resident Bhikkhu proclaim the following #atti before the resident Bhikkhus: “Let the resident Bhikkhus hear me, Sirs. If you are ready, Sirs, let us now hold Uposatha and recite the PAtimokkha, and let us hold Pava4rawz4 on the next new-moon day.” If, O Bhikkhus, the litigious,.... (&amp;c., §1) Bhikkhus say to those Bhikkhus: “ Well, friends, hold PavdrazA with us now,” let them reply: “You are not masters, friends, of our PavéranA; we will not hold Pavaraz4 now.”</p>
+<p>5. ‘If, O Bhikkhus, those litigious, ... . (&amp;e., § 1) Bhikkhus stay there till that new-moon day, let a learned, competent, resident Bhikkhu, ....?</p>
+<p>6. ‘If, O Bhikkhus, those litigious, . . . . (&amp;c., § 1) Bhikkhus stay there still till that full-moon day, those Bhikkhus, O Bhikkhus, ought to hold Pavara#4 all of them, no matter whether they like it or not, on the next full-moon day, on the day of the komudt £4tumésint*</p>
+<p>7. ‘If those Bhikkhus, O Bhikkhus, hold PavaravA, and a sick Bhikkhu inhibits the Pavaraza of a healthy Bhikkhu, let them say (to the inhibiting Bhikkhu) : “ You are sick, Sir, and the Blessed One has said that a sick person cannot endure being questioned. Wait, friend, until you have recovered;<sup id="fnref:p396-1"><a class="footnote-ref" href="#fn:p396-1">31</a></sup><sup id="fnref:p396-2"><a class="footnote-ref" href="#fn:p396-2">32</a></sup> 352 MAHAVAGGA. IV, 17, 8 having recovered, you may reprove him, if you like.” If they speak to him thus, and he reproves (that Bhikkhu) notwithstanding, he makes himself guilty of the pa&amp;ittiya offence of disregard’.</p>
+<p>8. ‘If those Bhikkhus, O Bhikkhus, hold Pavaraz4, and a healthy Bhikkhu inhibits the Pavarava of a sick Bhikkhu, let them say (to the inhibiting Bhikkhu): “This Bhikkhu is sick, friend, and the Blessed One has said that a sick person cannot endure being questioned. Wait, friend, until this Bhikkhu has recovered ; when he has recovered you may reprove him, if you like.” If they speak to him thus, .... (&amp;c., as in § 7).</p>
+<p>9. ‘If those Bhikkhus, O Bhikkhus, hold Pavéraz4, and a sick. Bhikkhu inhibits the Pavara#za of another sick Bhikkhu, let them say (to the inhibiting Bhikkhu): “You are sick, Sirs, and the Blessed One has said that a sick person cannot endure being -questioned, Wait, friend, until you have recovered; when he has recovered* you may reprove him; if you like.” If they speak to him thus,.... (&amp;c., as in § 7),</p>
+<p>10. ‘If those Bhikkhus, O Bhikkhus, hold Pavaramv4, and a healthy Bhikkhu inhibits the Pavarana of another healthy Bhikkhu, let the Sasmgha question and examine them both and tréat them according to the law, and then hold Pavdraza’<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">33</a></sup><sup id="fnref:p397-2"><a class="footnote-ref" href="#fn:p397-2">34</a></sup> IV, 18,3. THE PAVARANA CEREMONY. 353</p>
+<p>1. At that time a number of Bhikkhus, companions and friends of each other, entered upon Vassa in a certain district of the Kosala country. These Bhikkhus, living in unity, and concord, and without quarrel, had found a comfortable place to dwell in. Now those Bhikkhus thought: ‘Living in unity, &amp;c., we have found a comfortable place to dwell in. If we hold Pavaraza now, (other Bhikkhus) migh come ona journey, having held their Pavarawa, (and might occupy this place); thus we should lose this place which is comfortable to dwell in. Well, what are we to do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>2. ‘In case, O Bhikkhus, a number of Bhikkhus, companions and friends of each other, have entered upon Vassa in a certain district. These Bhikkhus, wees (&amp;e., § 1).</p>
+<p>‘If these Bhikkhus think ; “ Living in unity, .... (&amp;c., § 1, down to:) thus we should lose this place which is comfortable to dwell in,” I allow, O Bhikkhus, these Bhikkhus to agree upon pavdranasamgaha'</p>
+<p>3. ‘And you ought, O Bhikkhus, to agree upon it in this way: Let them all assemble together. When<sup id="fnref:p398-1"><a class="footnote-ref" href="#fn:p398-1">35</a></sup> they have assembled, let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. Living in unity,.... (&amp;c., §1, down to:) thus we should lose this place which is comfortable to dwell in. Ifthe Samgha is ready, let the Samgha agree upon pavAdramAsamgaha; let it now hold Uposatha and recite the Patimokkha, and let the Samgha hold Pavaraz4 on the next komudt AAtumAsint day. This is the #atti.” "4. ‘“Let the Samgha, &amp;c.?”</p>
+<p>5. ‘If, O Bhikkhus, after those Bhikkhus have agreed upon pav4raz4samgaha, a Bhikkhu should say: “I wish, friends, to go on my travels through the country; I have a business in the country,” let them reply to him: “Good, friend, hold Pavarana and go.” If that Bhikkhu, O Bhikkhus, when holding Pavara#a inhibits the Pavarawza of another Bhikkhu, let (that other Bhikkhu) say to him: “ You are not master of my PavarawaA, friend; I will not hold Pavaraza now.” ‘If, O Bhikkhus, when that Bhikkhu holds Pav4raza, another Bhikkhu inhibits his PavdrawaA, let the Samgha question and examine them both and treat them according to the law. 6. ‘lf that Bhikkhu, O Bhikkhus, has finished that business in the country and comes back to that district before the day of komud! £4tumAsint, and if a Bhikkhu, O Bhikkhus, when the Bhikkhus hold Pavaram4, inhibits the Pavdrana of that Bhikkhu (who has been absent), let him say (to the<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">36</a></sup> IV, 18, 6. THE PAVARANA CEREMONY. 355 inhibiting Bhikkhu): “You are not master of my Pavarama, friend; I have held my Pavarama.” . ‘If, O Bhikkhus, when the Bhikkhus hold Pavaraza, this Bhikkhu inhibits the Pavarawa of another Bhikkhu, let the Samgha question and examine them both and treat them according to the law, and then hold Pavaraza.’</p>
+<p>End of the Pavaraz4-Khandhaka.</p>
+<p>Aa2</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0401.jpg" alt="Page 401 of the scan: a picture, a plate or a page with little text." loading="lazy" width="541" height="917">
+<figcaption><strong>Scan page 401.</strong> Page 401 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 370–401 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vinaya_Texts:_Part_I/nid=2565607">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p370-1">
+<p>See the note on 1,6, II.&#160;<a class="footnote-backref" href="#fnref:p370-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-1">
+<p>We are not quite sure of the meaning of the compounds Dbattha-vika@rena and hattha-vilahghakena. Buddhaghosa says merely hatthavilanghakena ’ti hatthukkhepakena.&#160;<a class="footnote-backref" href="#fnref:p371-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-2">
+<p>For this whole passage, compare Xullavagga VIII, 5, 3. The single actions which these Bhikkhus do, are quite correct, except that they keep silence during the whole time of Vassa, and especially at the end of it, for which time Buddha, on this occasion, prescribes the Pavdran&amp; ceremony.&#160;<a class="footnote-backref" href="#fnref:p371-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p373-1">
+<p>? Literally, invite each other; i.e. every Bhikkhu present invites. his companions to tell him if they believe him guilty of an offence, having seen that offence, or having heard‘of it, or suspecting it.&#160;<a class="footnote-backref" href="#fnref:p373-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p374-1">
+<p>Le. Linvite the Samgha to charge me with any offence they think me guilty of, which they have seen, or heard of, or which they suspect..&#160;<a class="footnote-backref" href="#fnref:p374-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p374-2">
+<p>As in the preceding sentence, except that the young Bhikkhus do not address the Samgha, ‘ Friends,’ but, ‘Reverend Sirs.’&#160;<a class="footnote-backref" href="#fnref:p374-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-1">
+<p>his chair to the assembly, &amp;c.*</p>
+<p>? Comp. II, 14, 1, and the note on II, 34, r.&#160;<a class="footnote-backref" href="#fnref:p376-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-2">
+<p>This passage is exactly identical with tt 14, 2. 3 splicing ‘Uposatha service’ by ‘Pavarazé service.’&#160;<a class="footnote-backref" href="#fnref:p376-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-3">
+<p>This passage is a repetition of II, 22, 2-4, the words, ‘ Hold Uposatha,’ ‘ Declare the Parisuddhi, &amp;c., being replaced respectively by ‘Hold Pavaran4,’ ‘Declare the Pavarana,’ &amp;c.&#160;<a class="footnote-backref" href="#fnref:p376-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-1">
+<p>See II, 23. ? Comp. the finishing clause of II, 23.&#160;<a class="footnote-backref" href="#fnref:p377-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-2">
+<p>This is a repetition of II, 24, but instead of ‘Uposatha’ and *Parisuddhi’ read ‘ Pavaérana.’&#160;<a class="footnote-backref" href="#fnref:p377-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-3">
+<p>As a general role five Bhikkhus were sufficient to form the quorum ; but for the performance of several among the official acts of the Order the presence of more: than five members was required; see IX, 4, r seq.&#160;<a class="footnote-backref" href="#fnref:p377-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-4">
+<p>See IX, 4,1.&#160;<a class="footnote-backref" href="#fnref:p377-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p379-1">
+<p>See ‘chap. 3, [Skt.] Compare II, chap, 22, and chap. 26, [Skt.] ro.&#160;<a class="footnote-backref" href="#fnref:p379-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p380-1">
+<p>See chap. 16, [Skt.] 1.&#160;<a class="footnote-backref" href="#fnref:p380-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-1">
+<p>The following paragraphs and chapters exactly follow the course indicated by II, 28-35. The alterations to be made are LOOT&#160;<a class="footnote-backref" href="#fnref:p381-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-1">
+<p>See II, 36, 1-3.&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-2">
+<p>Comp. II, 36, 4, with the note.&#160;<a class="footnote-backref" href="#fnref:p382-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-3">
+<p>See, for instance, the cases in chap. 17. Buddhaghosa’s explanation is different ; he says: ‘Concord among the Samgha is to be understood of such cases as that of Kosambi.’ It is said in the account of the schism of Kosambt that, if concord has been re-established, the reconciled parties hold Uposatha together (X, 5,14; comp. II, 36, 4); Buddhaghosa apparently extends this - to holding Pavarana also:</p>
+<p>[x3] z&#160;<a class="footnote-backref" href="#fnref:p382-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-1">
+<p>"This means apparently that the Bhikkhus were not obliged to pronounce the formula of Pavérana (chap. 1, 14) thrice, but twice or-once respectively,&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>Comp. II, 16, 1,&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-1">
+<p>Correct in the Pali text pariyositdya into apariyositaya. -_. [Skt.] The paragraph is repeated with the agar ‘With the twofold formula,’ ‘with the onefold formula,’ and ‘by common declaration of all the Bhikkhus who have kept Vassa together,’ respectively, instead of ‘ with the threefold formula.’&#160;<a class="footnote-backref" href="#fnref:p387-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p388-1">
+<p>Asin [Skt.] But instead of ‘Not of a pure conduct in his deeds, nor in his words, nor as regards his means of livelihood,’ read respectively, ‘Of a pure- conduct in his deeds, but not in his words, nor as regards his means of livelihood’ [Skt.] 7); * Of a pure conduct in his deeds and in his words, but not with regard to his means of livelihood’ [Skt.] 8); ‘Of a pure conduct in his deeds and in his words and with regard to his means of livelihood’ [Skt.] 9).&#160;<a class="footnote-backref" href="#fnref:p388-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p389-1">
+<p>The meaning of antaggahika aisthi (Sanskrit 4ntargrahiké drish/i? Antagrahik4 drish/i?) is unknown to us; Buddhaghosa gives no explanation. Perhaps it may mean doctrine partly false and partly correct (eclectic).&#160;<a class="footnote-backref" href="#fnref:p389-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>See the 8th Samgh4disesa rule.&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-2">
+<p>See the 76th P&amp;Zittiya rule. - .* According to Buddhaghosa, the Bhikkhu who brings such an ro Here charge against a fellow Bhikkhu, is guilty of a dukka/a Offence.&#160;<a class="footnote-backref" href="#fnref:p391-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-1">
+<p>«Because it had not been possible to decide the matter at the Pavarana’ (Buddhaghosa).&#160;<a class="footnote-backref" href="#fnref:p394-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-2">
+<p>See the 63rd Pafittiya rule,&#160;<a class="footnote-backref" href="#fnref:p394-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-1">
+<p>In this way, when the inimical Bhikkhus are arriving about the. time of Pavaran&amp;, the resident Bhikkhus count the day which is the thirteenth or fourteenth to the other Bhikkhus, as the fifteenth, and thus they are enabled to finish their Pavarama before they can be prevented..&#160;<a class="footnote-backref" href="#fnref:p395-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-2">
+<p>See I, 6, rx.&#160;<a class="footnote-backref" href="#fnref:p395-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-1">
+<p>As in [Skt.] 4, down.to the end of the paragraph; instead of, ‘On the next new-moon day, it is to be read here, ‘On the next full-moon day.’&#160;<a class="footnote-backref" href="#fnref:p396-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-2">
+<p>See the note on III, 14, 11.&#160;<a class="footnote-backref" href="#fnref:p396-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-1">
+<p>See the 54th Padittiya rule.&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-2">
+<p>Probably we should read in the P&amp;li text, ‘&amp;rogo droga akankhaméno Aodessasiti.’ Then the translation would be: ‘When you have recovered and he has recovered, &amp;c.’&#160;<a class="footnote-backref" href="#fnref:p397-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-1">
+<p>Literally this word means, we believe, ‘Keeping back one’s own Pavérana.’ Buddhaghosa says: ‘When the decree of pavaranasamgaha has been issued, the Bhikkhus (who have issued it) ought to live as in the rainy season. Incoming Bhikkhus are not allowed to take possession of their places of rest. On the other side, they ought not to interrupt their Vassa residence,’</p>
+<p>[13] Aa&#160;<a class="footnote-backref" href="#fnref:p398-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-1">
+<p>Here follows the usual formula of a fiattidutiya kamma as in Book H, chap. 6. Comp. the note on Book I, chap. 28, [Skt.] 3.</p>
+<p>mB ek&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="third-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. THIRD KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. THIRD KHANDHAKA
+</div>
+</div>
+</a>
+<a href="transliteration-of-oriental-alphabets.html" class="md-footer__link md-footer__link--next" aria-label="Next: TRANSLITERATION OF ORIENTAL ALPHABETS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

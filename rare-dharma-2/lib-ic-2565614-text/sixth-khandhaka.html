@@ -1,0 +1,1269 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565614-text/sixth-khandhaka.html">
+<link rel="prev" href="kullavagga-vi-1.html">
+<link rel="next" href="seventh-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. SIXTH KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-sixth-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-the-new-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THE NEW EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kullavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KULLAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kullavagga-vi-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KULLAVAGGA. VI, 1
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sixth-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-sixth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-bhanavaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE BHANAVARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-pali-words-explained-or-referred-to-in-the-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-sixth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-sixth-khandhaka">Chapter 3: SIXTH KHANDHAKA<a class="headerlink" href="#chapter-3-sixth-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="31-sixth-khandhaka">3.1 SIXTH KHANDHAKA<a class="headerlink" href="#31-sixth-khandhaka" title="Permanent link">&para;</a></h2>
+<p>On DweLiincs AND FUuRNITURE. 1. Now at that time the Blessed Buddha* was staying at Ragagaha in the Ve/uvana, in the Kalandaka Nivdpa®. And at that time no permission had been given to the Bhikkhus by the. Blessed One with respect to dwellings. So the Bhikkhus dwelt now here, now there—in the woods, at the foot of trees, on hill-sides, in grottoes, in mountain caves, in cemeteries, in forests, in open plains, and in heaps of straw. And at early morn they came in from this place or from that placefrom the woods (&amp;c., as before) decorous in their walking and turning, in their looking on or looking round, in stretching out their arms or in drawing them back, with eyes cast down, and dignified in deportment*. 2., Now at that time the Seéthi of Ragagaha went’ at early morn to his garden. And the Setthi of<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">1</a></sup><sup id="fnref:p170-2"><a class="footnote-ref" href="#fn:p170-2">2</a></sup> RAgagaha saw those Bhikkhus coming in from this place and from that place, from the woods (&amp;c., as in § 1, down to the end), and on seeing them he took pleasure.therein'. And the Seéthi of Ragagaha went up to those Bhikkhus, and said to them:</p>
+<p>‘If, Sirs, I were to have dwellings erected for you, would you take up your abode in those dwellings ?’</p>
+<p>‘Not so, O householder. Dwellings have not been allowed by the Blessed One.’</p>
+<p>‘Then, Sirs, ask the Blessed One about it, and let me know.’</p>
+<p>‘Very well, O householder,’ said they, in assent to the Se#éhi of Ragagaha. And they went up to the Blessed One, and saluted him, and took their seats on one side. And when they were so seated, they said to the Blessed One:</p>
+<p>‘The Setthi of Ragagaha, Lord, wishes to have dwellings erected for us, What, Lord, should be done ?’ Then the Blessed One, on that occasion and in that connection, when he had delivered a religious discourse, addressed the Bhikkhus, and said ‘I allow you, O Bhikkhus, abodes of five kinds— Viharas, Addhayogas, storied dwellings, attics, caves *” 3, Then those Bhikkhus went up to the Ses¢hi of</p>
+<p>» and said to him: ‘The Blessed One, Sir, has allowed us dwellings; do, therefore, what seemeth to thee good.’ And the Seé¢Ai of Ragagaha had sixty dwelling-places put up in one day.<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">3</a></sup><sup id="fnref:p171-2"><a class="footnote-ref" href="#fn:p171-2">4</a></sup> 4. And when the Sesthi of RAagagaha had completed those sixty dwelling-places, he went up to the place where the Blessed One was, and [invited him and the Bhikkhu Samgha for the morrow’s meal; and so on, a&#36; usual, down to the time when, after the meal, the Sethi] said to the Blessed One ‘I have had, Lord, these sixty dwelling-places made for the sake of merit, and for the sake of heaven. What am I to do, Lord, with respect to them ?’ ‘Then, O householder, dedicate? these. sixty dwelling-places to the Samgha of the four directions, whether now present, or hereafter to arrive.’ ‘Even so, Lord!’ said the Se¢#Ai of Ragagaha, in assent to the Blessed One, and he dedicated those sixty dwelling-places to the use of the Samgha of the four directions whether present or to come*.’ 5. Then the Blessed One gave thanks to the Setthi of Ragagaha in these verses *: “zx, Cold he wards off and heat, so also beasts of prey,</p>
+<p>And creeping things and gnats, and rains in the wet season..</p>
+<p>And when the dreaded heated winds arise, they are kept off.<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">5</a></sup><sup id="fnref:p172-2"><a class="footnote-ref" href="#fn:p172-2">6</a></sup><sup id="fnref:p172-3"><a class="footnote-ref" href="#fn:p172-3">7</a></sup><sup id="fnref:p172-4"><a class="footnote-ref" href="#fn:p172-4">8</a></sup> 2, To give Vih4ras to the Samgha, wherein in safety and in peace</p>
+<p>To meditate and think at ease, the Buddha calls the best of gifts. 3. Let then the able man, regarding his own weal,</p>
+<p>Have pleasant monasteries built, and lodge there learned men’. 4. Let him with cheerful mind give food to them, and drink,</p>
+<p>Raiment, and dwelling-places, to the upright in heart. s. Then shall they preach to him the Truth—</p>
+<p>The Truth dispelling every grief—</p>
+<p>Which Truth when here that man perceives</p>
+<p>He sins no more, and dies away *!’ And when the Blessed One had given thanks to the Se¢fhi of RAgagaha in these verses, he rose from his seat, and departed thence,</p>
+<p>1. And the people heard, saying, ‘Viharas have been allowed by the Blessed One.’ And they built VihAras zealously. Those Viharas had no doors *, and snakes, scorpions, and centipedes got in.<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">9</a></sup><sup id="fnref:p173-2"><a class="footnote-ref" href="#fn:p173-2">10</a></sup><sup id="fnref:p173-3"><a class="footnote-ref" href="#fn:p173-3">11</a></sup> They told this matter to the Blessed One.. ‘I allow, O Bhikkhus, a door'.’ They made holes in the wall, and tied the door on with string or with creepers, These were eaten by mice and white ants ; and when the things by which ' the doors had been tied on had been eaten away, the doors fell. They told this matter to the Blessed One. ‘I allow, O Bhikkhus, door-posts and lintel, hollow like a mortar, for the door to revolve in, and projections to the door for it to revolve on.’</p>
+<p>The doors would not come to.</p>
+<p>‘I allow, O Bhikkhus, a hole to pass a string through with which to pull the door to, and a string for that purpose.’ ‘</p>
+<p>The doors could not be made fast*.</p>
+<p>‘I allow, O Bhikkhus, rings on the door for the bolt to work along in, blocks of wood fixed to the edge of the door-post and containing a cavity for the bolt to go into, a pin to secure the bolt by, and a bolt.’,</p>
+<p>Now at that time the Bhikkhus were not able to open the door. oe '</p>
+<p>They told this matter to the Blessed One. different from ‘door,’ in that it is never used for the entrance into an inner chamber. It is always the outer entrance (and the entrance at the front as distinguished from the entrance at the. back) of a house, or one of the principal entrances to a walled town or village. See, for instance, P4éittiya XIX ; KXullavagga VIII, 5, 1, VIII, 8, 1; Gataka I, 63, 114, 346, 361, II, 63, 140.<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">12</a></sup> ‘1 allow, O Bhikkhus, key-holes, and keys of three kinds—bronze keys, and keys of hard wood, and keys of horn.’ a When anybody unlocked them’, and entered, the Vihdras became unprotected. They told this matter to the Blessed One.</p>
+<p>‘1 allow, O Bhikkhus, a yantaka, anda pin to it*.’</p>
+<p>2. Now at that time the Viharas were thatched; and in the cold season they wére cold, and in the hot season hot.</p>
+<p>They told this ‘matter to'the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to cover them (with skins)*, and to plaster them within and without.’</p>
+<p>Now at that time the VihAras had ‘no windows, and they were bad for the eyes, and had a disagreeable odour.</p>
+<p>They told this matter to the Blessed One. .J Tallow, O Bhikkhus, windows of three kindswindows made with railings 4, windows made with network'*, and-windows made’ with slips of wood *’<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">13</a></sup><sup id="fnref:p175-2"><a class="footnote-ref" href="#fn:p175-2">14</a></sup><sup id="fnref:p175-3"><a class="footnote-ref" href="#fn:p175-3">15</a></sup><sup id="fnref:p175-4"><a class="footnote-ref" href="#fn:p175-4">16</a></sup><sup id="fnref:p175-5"><a class="footnote-ref" href="#fn:p175-5">17</a></sup> Squirrels and bats' entered through the opening for the window. ‘I allow, O Bhikkhus, window-blinds (or curtains)*’ The squirrels and bats still got in through the interstices between the blind (and the wall). ‘I allow, O Bhikkhus, shutters, and rolls or bags (to fill up, interstices with) *. 3. Now at that time the Bhikkhus slept on the floor, and both their limbs and their robes ‘became dirty., They told this matter to the Blessed One. ‘I allow, O Bhikkhus, mats made of grass.’ The mats were eaten by mice and white ants. ‘I allow, O Bhikkhus, a solid bench or divan (built up against the wall of a room, or under the verandah against the outside wall of the<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">18</a></sup><sup id="fnref:p176-2"><a class="footnote-ref" href="#fn:p176-2">19</a></sup><sup id="fnref:p176-3"><a class="footnote-ref" href="#fn:p176-3">20</a></sup></p>
+<p>On the solid bench their limbs ached.</p>
+<p>‘I allow, O Bhikkhus, bedsteads made of laths of split bamboo *.’</p>
+<p>Now at that time a bier-like masdraka? bedstead—a masdraka chair—a bier-like bundikabaddha® bedstead—a bundikabaddha chair—a bier-like kulfra-padaka‘* bedstead—a kullra-padaka chair—a bier-like 4ha#éa-pddaka® bedstead —an Aha#sa-pddaka chair—had come into the possession of the Samgha. in the house. Waskaduwa Subhdti has this in his mind in the explanation he gives in English of vedika (Abhidhina-ppadipika, verse 222), though he applies it to the wrong word. &gt; Bidala-maft#akam né&amp;ma vetta-mafitam, velu-vilivihi va vitam (B.). The word occurs in the Gataka Commentary I, 9, lines 26, 34. Compare the Sanskrit bidala and vidala.<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">21</a></sup><sup id="fnref:p177-2"><a class="footnote-ref" href="#fn:p177-2">22</a></sup><sup id="fnref:p177-3"><a class="footnote-ref" href="#fn:p177-3">23</a></sup><sup id="fnref:p177-4"><a class="footnote-ref" href="#fn:p177-4">24</a></sup> They told this matter (in each case) to the Blessed One. ‘I allow you, O Bhikkhus, (each of these things).’ 4. Now at that time a rectangular chair 7—an arm-chair*—a sofa*—a sofa with arms to it*—a state chair ’—a cushioned chair *—a chair raised on a pedestal '—a chair with many legs *—a board (to recline on)*—a cane-bottomed chair*—a strawbottomed chair—had come into the possession of the Samgha.</p>
+<p>They told this matter (in each case) to the Blessed One..</p>
+<p>‘J allow you, O Bhikkhus, (each of these things).<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">25</a></sup><sup id="fnref:p178-2"><a class="footnote-ref" href="#fn:p178-2">26</a></sup><sup id="fnref:p178-3"><a class="footnote-ref" href="#fn:p178-3">27</a></sup><sup id="fnref:p178-4"><a class="footnote-ref" href="#fn:p178-4">28</a></sup><sup id="fnref:p178-5"><a class="footnote-ref" href="#fn:p178-5">29</a></sup><sup id="fnref:p178-6"><a class="footnote-ref" href="#fn:p178-6">30</a></sup><sup id="fnref:p178-7"><a class="footnote-ref" href="#fn:p178-7">31</a></sup><sup id="fnref:p178-8"><a class="footnote-ref" href="#fn:p178-8">32</a></sup></p>
+<p>5. Now at that time the XAabbaggiya Bhikkhus slept on lofty beds.</p>
+<p>People coming on a visit to the Vihdra, when they saw them, murmured, &amp;c., saying, ‘ Like those who still live in the pleasure of the world.’</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘You are not, O Bhikkhus, to sleep on lofty beds. Whosoever does so, shall be guilty of a dukka/a*,</p>
+<p>Now at that time a certain Bhikkhu, when sleeping on a low couch, was bitten by a snake *, They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, supports to your bedsteads *,’</p>
+<p>Now at that time the X4abbaggiya Bhikkhus used lofty supports to their bedsteads, and rocked themselves with these bedstead supports, backwards and forwards ¢, ‘You are not, O Bhikkhus, to use lofty supports to your bedsteads, Whosoever does so, shall be guilty of a dukkaéa, I allow you such supports up to eight inches in length,’ 6. Now at that time a quantity of string had come into the possession of the Samgha. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to weave (a texture of string across) the bedstead.’ Much string was taken up by (passing it round) the sides of the bedstead,<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">33</a></sup><sup id="fnref:p179-2"><a class="footnote-ref" href="#fn:p179-2">34</a></sup><sup id="fnref:p179-3"><a class="footnote-ref" href="#fn:p179-3">35</a></sup><sup id="fnref:p179-4"><a class="footnote-ref" href="#fn:p179-4">36</a></sup> ‘I allow you, O Bhikkhus, to. pierce the sides of the bedstead, and thus to weave the string across and across".’ ste rai tt A cloth had come into their possession.. » ))!</p>
+<p>‘I allow you, O Bhikkhus, to use it as a carpet *’:</p>
+<p>A mattress stuffed with cotton* had come into their possession. Non</p>
+<p>‘T allow you, O Bhikkhus, to comb out the cotton, and make the cotton up into pillows‘ if it be of any of these three kinds—cotton produced on trees, cotton produced on creepers, cotton produced from Pofaki-grass.’</p>
+<p>Now at that time the K/abbaggiya Bhikkhus made use of pillows half the size of a man’s body.</p>
+<p>People who came on a visit to the Viharas murmured, &amp;c., on seeing this, saying, ‘ Like those who<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">37</a></sup><sup id="fnref:p180-2"><a class="footnote-ref" href="#fn:p180-2">38</a></sup><sup id="fnref:p180-3"><a class="footnote-ref" href="#fn:p180-3">39</a></sup><sup id="fnref:p180-4"><a class="footnote-ref" href="#fn:p180-4">40</a></sup></p>
+<p>They told this matter to the Blessed One.</p>
+<p>* You are not, O Bhikkhus, to make use of pillows half the size of a man’s body. Whosoever does so, shall be guilty of a dukkaZza. I allow you, O Bhikkhus, to have pillows the size of a man’s head.’</p>
+<p>7. Now at that time there was a festival on a high place’ at Ragagaha. The people provided for the use of high officials bolsters stuffed with wool, or cotton cloth, or bark, or grass, or leaves. When the festival had been held they tore open the covers of skin and carried them off. And the Bhikkhus saw much wool, and cotton cloth, and bark, and grass, and leaves thrown away on the spot where the festival had been held; and on seeing this, they told the matter to the Blessed One. ‘I allow, O Bhikkhus, bolsters* of five kindsthose stuffed with wool, or cotton cloth, or bark, or. grass, or talipot leaves,’ Now at that time a bed coverlet had come into the possession of the Samgha. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to cover a bolster with it.’ Now at that time the Bhikkhus folded up bed bolsters on to chairs *, and chair bolsters on to bedsteads, and the bolsters came to pieces. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, chairs and bedsteads covered (with upholstered cushions to fit them).’ *Giragga-samaggo. See our note above on V, 2, 6. *Bhisi. See the note on this word at Mahfvagga VIII, 13, 1.<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">41</a></sup> They covered the bedsteads and chairs without putting a cloth beneath them’, and the stuffing came out from below. ‘I allow you, O Bhikkhus, first to spread out a cloth under the bedsteads or chairs, and then to upholster them.’ They tore off the coverings *, and took them away. ‘I allow you, O Bhikkhus, to bespatter (the coverings with dye)*’ They still took them away. ‘I allow you, O Bhikkhus, to use coverings coloured in patches ‘4,’</p>
+<p>They still took them away. ‘I allow you, O Bhikkhus, to colour the coverings in patches only the size of a man’s hand °,’ _} Ullokam akaritva hettha Ailimikam adatva (B.). The word occurs again at Mah4vagga I, 25,15 = Xullavagga VIII, I, 3, Where cobwebs are to be removed with a cloth (ullok@!).<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">42</a></sup><sup id="fnref:p182-2"><a class="footnote-ref" href="#fn:p182-2">43</a></sup></p>
+<p>1. Now at that time the sleeping-rooms of the Titthiyas were whitewashed, the foors of their rooms were coloured black, and the walls coloured with red chalk'. Much people went to look at their sleeping-rooms.</p>
+<p>They told this matter to the Blessed One, ‘I allow, O Bhikkhus, the use in your Viharas of whitewash, black colouring, and red colouring.’</p>
+<p>Now at that time the whitewash would not lie on to the rough walls,,</p>
+<p>They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to apply the husks of grain made up into little balls ; and when you have thus removed the unevenness with your hands *, to lay on the whitewash.’ The whitewash would not adhere. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to apply soft clay; and when you have thus removed the unevenness with your hands *, to lay on the whitewash.’ (Still) the whitewash would not adhere. ‘I allow you, O Bhikkhus, the use of slime® (of<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">44</a></sup><sup id="fnref:p183-2"><a class="footnote-ref" href="#fn:p183-2">45</a></sup><sup id="fnref:p183-3"><a class="footnote-ref" href="#fn:p183-3">46</a></sup></p>
+<p>Now at that time the colouring matter of red chalk would not lie on the rough walls. They told this matter to the Blessed One. ‘T allow you, O Bhikkhus, to apply the husks of ‘Stave grain made up into little balls; and when you have thus removed the unevenness with your hands, to lay on the colouring matter of red chalk.’ The red colour would not adhere. ‘I allow you, O Bhikkhus, to apply clay mixed with the red powder which adheres to the grain of rice under the husks'; and when you have so taken off the unevenness with your hands to lay on the red colouring matter.’ Still the red colouring matter would not adhere. - ‘I allow you, O Bhikkhus, the use of a paste made of mustard seed 2, and of oil of beeswax *,’</p>
+<p>It lay on the wall too thickly in great drops *. ‘I allow you, O Bhikkhus, to wipe it down with a cloth °,’</p>
+<p>Now at that time the black colouring matter did not lie on the rough ground.</p>
+<p>‘T allow you, O Bhikkhus, to apply husks of grain<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">47</a></sup><sup id="fnref:p184-2"><a class="footnote-ref" href="#fn:p184-2">48</a></sup><sup id="fnref:p184-3"><a class="footnote-ref" href="#fn:p184-3">49</a></sup><sup id="fnref:p184-4"><a class="footnote-ref" href="#fn:p184-4">50</a></sup><sup id="fnref:p184-5"><a class="footnote-ref" href="#fn:p184-5">51</a></sup> made up into little balls; and when you have thus removed the unevenness with your hands, to lay on the black colouring matter.’ The black colouring matter would not adhere. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to apply clay mixed with (the excrement of) earth-worms!; and when you have thus removed the unevenness with your hands, to lay on the black colouring matter.’ Still the black colouring matter would not adhere. They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, the use of slime and astringent liquid *.’</p>
+<p>2, Now at that time the K#abbaggiya Bhikkhus had imaginative drawings? painted on their Vihdras —figures of men, and figures of women.</p>
+<p>People, when they saw them on going to visit the Vihdras, murmured, &amp;c., saying, ‘Like those who still enjoy the pleasures of the world.’ They told this matter to the Blessed One. ‘You are not, O Bhikkhus, to have imaginative drawings painted—figures of men, and figures of<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">52</a></sup><sup id="fnref:p185-2"><a class="footnote-ref" href="#fn:p185-2">53</a></sup> women. Whosoever does so, shall be guilty of a tin dukkaZa. I allow you, O Bhikkhus, representations of wreaths and creepers and bone hooks and cupboards.’ 3. Now at that time the Viharas had too lowa basement (&amp;c., as in V, 11, 6 as to roofing, stairs, and balustrade).</p>
+<p>Now at that time the Vihdras were crowded with people*, The Bhikkhus were ashamed to lie down to sleep.</p>
+<p>‘I allow you, O Bhikkhus, the use of curtains.’</p>
+<p>They lifted up the curtains and looked in.</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to put up a lath and plaster wall half the height of the Vihara.’</p>
+<p>They looked on from over this half-wall.</p>
+<p>‘I allow you, O Bhikkhus, to make inner chambers of three kinds—chambers in shape like a palankeen®, chambers in shape like a quart measu¢e *, and chain-<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">54</a></sup><sup id="fnref:p186-2"><a class="footnote-ref" href="#fn:p186-2">55</a></sup><sup id="fnref:p186-3"><a class="footnote-ref" href="#fn:p186-3">56</a></sup><sup id="fnref:p186-4"><a class="footnote-ref" href="#fn:p186-4">57</a></sup><sup id="fnref:p186-5"><a class="footnote-ref" href="#fn:p186-5">58</a></sup></p>
+<p>Now at that time the Bhikkhus made inner chambers in the middle of small Vihdras, and there was no room to move about in.</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to make the inner chambers at one side of small Vihdras, and in the middle of large ones *’</p>
+<p>4 Now at that time the lower part of the lath and plaster wall of the VihAra decayed.</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, buttresses of timber 3,’</p>
+<p>Rain leaked through on to the lath and plaster wall of the Vihara®.</p>
+<p>‘I allow you, O Bhikkhus, a protecting arrangement‘ and cement®.’</p>
+<p>Now at that time a snake fell from the roof on to the back of a certain Bhikkhu. He was terrified, and made an outcry*. The Bhikkhus, running up, said to that Bhikkhu: ‘Why, Sir, do you make an outcry?’ Then that Bhikkhu told the matter to<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">59</a></sup><sup id="fnref:p187-2"><a class="footnote-ref" href="#fn:p187-2">60</a></sup><sup id="fnref:p187-3"><a class="footnote-ref" href="#fn:p187-3">61</a></sup><sup id="fnref:p187-4"><a class="footnote-ref" href="#fn:p187-4">62</a></sup><sup id="fnref:p187-5"><a class="footnote-ref" href="#fn:p187-5">63</a></sup><sup id="fnref:p187-6"><a class="footnote-ref" href="#fn:p187-6">64</a></sup> a i ee el the Bhikkhus, and they told the matter to the Blessed One. ‘I allow you, O Bhikkhus, a ceiling-cloth.’ 5. Now at that time the Bhikkhus hung their bags at the feet of the bedsteads, and at the feet of the chairs; and they were gnawed by the mice and white ants. They told this matter to the Blessed One. -*]T allow you, O Bhikkhus, pins in the wall, and bone hooks ".’ Now at that time the Bhikkhus laid aside their robes on the bedsteads and on the chairs, and the robes were torn. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, bamboos to hang your robes on, and strings to hang your robes on?’</p>
+<p>Now at that time the Vih4ras had no verandahs, ' and no defences *, . They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, verandahs‘, covered terraces’, inner verandahs*, and over-hanging eaves 7,’<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">65</a></sup><sup id="fnref:p188-2"><a class="footnote-ref" href="#fn:p188-2">66</a></sup><sup id="fnref:p188-3"><a class="footnote-ref" href="#fn:p188-3">67</a></sup><sup id="fnref:p188-4"><a class="footnote-ref" href="#fn:p188-4">68</a></sup><sup id="fnref:p188-5"><a class="footnote-ref" href="#fn:p188-5">69</a></sup></p>
+<p>The verandahs were too public; and the Bhikkhus were ashamed to lie down in them to sleep.</p>
+<p>‘I allow you, O Bhikkhus, an arrangement in form of a curtain that can be drawn aside’, or an arrangement in form of a moveable screen *.’</p>
+<p>6. Now at that time the Bhikkhus, when taking their midday meal in the open air, were troubled by cold and heat.</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘T allow you, O Bhikkhus, a Service Hall.’</p>
+<p>The Service Hall had too low a basement (&amp;c., as in V, r1, 6, down to the end).</p>
+<p>Now at that time the Bhikkhus spread their robes out on the ground in the open air, and they became ' dirty.</p>
+<p>‘I allow, O Bhikkhus, bamboos to hang robes on, and strings to hang robes in, in the open‘air.</p>
+<p>7. The water became warm.</p>
+<p>‘ allow, O Bhikkhus, a water-room and a watershed.’</p>
+<p>Ne ee a, Sl The water-room had too low a basement (&amp;c., as in V, 11, 6, down to the end). There were no vessels for the water. ‘I allow, O Bhikkhus, chank shells and saucers for the water.’</p>
+<p>PAI ee 8. Now at that time the Wihdras had no fence round them. ‘TI allow you, O Bhikkhus, to enclose them with osiretva katam Afadana-pamukham (B.). At Gataka III, 446, it is said’ of a dying man ‘ntharitva osfrake nipaggapesum.’<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">70</a></sup><sup id="fnref:p189-2"><a class="footnote-ref" href="#fn:p189-2">71</a></sup> ramparts (Pakara) of three kinds—brick walls, stone walls, and wooden fences.’ There was no store-room }, ‘I allow, O Bhikkhus, a store-room.’ The store-room had too low a basement, and it was flooded with water. ‘I allow you, O Bhikkhus, to make it with a high basement.’ The store-room had no door. ‘I allow, O Bhikkhus, a door; with door-posts and lintel, with hollows like a mortar for the door to revolve in, with projections to revolve in those hollows, with rings on the door for the bolt to work along in, with a block of wood fixed into the edge of the door-post, and containing a cavity for the bolt to go into (called the Monkey’s Head), with a pin to secure the bolt by, with a connecting bolt, with a key-hole, with a hole for a string with which the door may be closed, and with a string for that purpose *.’. Grass and plaster fell from the store-room. ‘I allow you, O Bhikkhus (&amp;c., as in V, 14, 4, down to the end of V, 14, 5, as to roofing, flooring, drains, &amp;c.).’ 9. Now at that time the Bhikkhus made fire-places here and there in the Parivewa, and the © a et ieee ot Parive#fa was covered with the remains of the fires*.<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">72</a></sup><sup id="fnref:p190-2"><a class="footnote-ref" href="#fn:p190-2">73</a></sup><sup id="fnref:p190-3"><a class="footnote-ref" href="#fn:p190-3">74</a></sup> They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to make a separate room for the fire at one side.’ The fire-room had too low a basement (&amp;c., as in V, 11, 6, as to flooring, stairs, and balustrade, followed by the paragraph as to the door, and the facing, as in V, 14, 3, &amp;c.). 10. Now at that time the Ardmas had no fences to them, and goats and cattle injured the plantations’. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to surround them with fencing of three kinds—bamboo fences, thorn fences, and ditches.’ There was no gateway (ko¢/haka), and goats and cattle, even so, injured the plantations. ‘I allow, O Bhikkhus, a gateway, with gates made of stakes interlaced with thorny brakes *, with fences (across the gateway) made of the akka plant®, with ornamental screen-work over the gateway‘, and with bars.’ (Then the paragraphs allowing the roofing, &amp;c., of this ko¢#Aaka as in V, 11, 6, and drains for the Arama, as in V, 14, 3.] 11. Now at that time Seniya Bimbisara, the king of Magadha, wanted to build a p4s4da§ (residence),<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">75</a></sup><sup id="fnref:p191-2"><a class="footnote-ref" href="#fn:p191-2">76</a></sup><sup id="fnref:p191-3"><a class="footnote-ref" href="#fn:p191-3">77</a></sup><sup id="fnref:p191-4"><a class="footnote-ref" href="#fn:p191-4">78</a></sup> covered with cement and clay, for the use of the Samgha. And it occurred to the Bhikkhus, ‘What kind of roof now has been allowed by the Blessed One, and what kind of roof has not been allowed ?’</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow, O Bhikkhus, roofing of five kinds—brick roofing, stone roofing, cement roofing, straw roofing, and roofing of leaves.’</p>
+<p>End of the First Bhawavara (or Portion for</p>
+<p>Recitation).</p>
+<p>1. Now at that time the householder Anatha Pindika was the husband of the sister of the Ragagaha Se¢¢hi. And Andtha Pindika the householder went to Ragagaha on some business or other. Now at that time the Samgha, with the Buddha at its =e os head, had been bidden by the Se¢#​#i of RAagagaha for the morrow’s meal. And the Se#thi of Ragagaha gave command to his slaves and work-people, a eee ee ate 6% te le ee saying, ‘So get up at early morn, my men, and cook congey, and cook rice, and prepare curries, and prepare delicacies *!’ book was written has not yet been precisely ascertained. In later times it meant @ building of several storeys, each successive storey being smaller in superficial area than the one immediately beneath it. Compare the Mah&amp;-loha-p4s&amp;da so ofien mentioned in the Mah4vamsa (pp. 161-257), the stone pillars of the lowest stories of which are still one of the sights of Anurfdhapura.<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">79</a></sup> And it occurred to Anatha Pizdika the householder, ‘Now formerly this householder was wont, when I arrived, to Jay aside all other business, and exchange the greetings of courtesy with me; but now he appears excited, and is giving orders to his slaves and work-people. How can it be? Is he taking in marriage, or is he giving in marriage, or has he set a great sacrifice on foot, or has he invited the MAgadhan Seniya Bimbisara, together with his retinue, for to-morrow’s meal?’</p>
+<p>2. Now when the Se/¢Ai of Ragagaha had given commandment to his slaves and his work-people, he went up to the place where Anatha Pindika the householder was, and exchanged with him the greetings of courtesy, and took his seat on one side. And when he was so seated, Anatha Pindika the householder [told him the thoughts that had passed through his mind].</p>
+<p>‘I am neither taking nor giving in marriage, O ey See as eer householder’ (was the reply), ‘nor have I invited the MAgadhan Seniya Bimbis4ra to to-morrow’s meal, But a great sacrifice I have set on foot, for the Samgha, with the Buddha at its head, has been invited for to-morrow’s meal at my house.’</p>
+<p>‘Did you, O householder, say “the Buddha ?”’<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">80</a></sup> [And thrice the same question was put, and the same reply was given. ] ‘Hard is it, O householder, to meet even with the mere expression in the world—the news, that is, of “a Buddha, a Buddha'.” Would it be possible for us, at this very time, to go and visit that Blessed One, the Arahat, the very Buddha?​??’ ‘It is not now, O householder, the proper time to pay a visit to the Blessed One; but early on the morrow you shall go and visit him.’ Then Andtha Pizdika, pondering of the visit he was about to pay, lay down to sleep with his thoughts so bent upon the Buddha that thrice in the night he arose, thinking the daylight had appeared..</p>
+<p>3. And Anatha Pindika the householder went up to the gate leading to the Sitavana, and celestial beings opened the gate. And as he emerged from the city, the light disappeared and a thick darkness arose, and fear and trembling and consternation sprang up within him, so that a longing came upon him to turn back again from that spot. Bt Stvaka the Yakkha, himself the while invisible, caused a sound to be heard, saying</p>
+<p>‘A hundred elephants, a hundred steeds, a -hundred chariots with mules ®,</p>
+<p>‘A hundred thousand virgins with their jewelled earrings on,—<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">81</a></sup><sup id="fnref:p194-2"><a class="footnote-ref" href="#fn:p194-2">82</a></sup><sup id="fnref:p194-3"><a class="footnote-ref" href="#fn:p194-3">83</a></sup></p>
+<p>‘These are not worth, O householder, the six-teenth portion of one single stride.</p>
+<p>‘Go on, go on, O householder! Advance, and not retreat, shall profit thee.’</p>
+<p>Then the darkness disappeared before Andtha Pindika the householder, and a bright light arose, and the fear and trembling and consternation that had sprung upon within him were appeased. [And a second and a third time the same thing happened, and the same words were heard, and with the same result.] 4. And An&amp;tha Pindika the householder arrived at the Sitavana; and at that time the Blessed One, who had arisen at early dawn, was walking up and down (meditating) in the open air. And the Blessed One saw An&amp;tha Pizdika the householder when he was coming from afar; and the Blessed One left the place where he had been walking up and down, and sat himself down on the seat put out for him. And when he was so seated, he addressed Anatha Pindika the householder, and said: ‘Come hither, Sudatta!’ Then Anatha Pizdika, glad and happy at the thought that the Blessed One had addressed him by his name, went up to the place where the Blessed One was, and bowed down before him, falling at his feet, and said: ‘I trust my lord the Blessed One has slept in peace!’ ‘He ever sleeps in peace, the Arahat who is free},<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">84</a></sup> ‘Who is not touched by lusts, but calm and free from sin’, ‘Has broken all the bars (to freedom of the mind)’, has quenched the anguish in his heart, ‘Has fixed peace in his mind, and peaceful, sleeps in peace ®.’</p>
+<p>54, Then the Blessed One discoursed to Anatha Pindika the householder in due order; that is to say, he spake to him of giving, of righteousness, of heaven, of the danger, the vanity, and the defilement of lusts, and of the advantages of renunciation. And when the Blessed One saw that Anatha Pindika the \~householder had become prepared, softened, unprejudiced, and upraised and believing in heart, then he proclaimed that which is the special doctrine of the Buddhas; that is to say, Suffering, its Origin, its Cessation, and the Path. And just as a clean cloth from which all stain has been washed away will readily take the dye, just even so did Anatha<sup id="fnref:p196-1"><a class="footnote-ref" href="#fn:p196-1">85</a></sup><sup id="fnref:p196-2"><a class="footnote-ref" href="#fn:p196-2">86</a></sup><sup id="fnref:p196-3"><a class="footnote-ref" href="#fn:p196-3">87</a></sup><sup id="fnref:p196-4"><a class="footnote-ref" href="#fn:p196-4">88</a></sup> Pindika the householder obtain, even while sitting there, the pure and spotless Eye of the Truth; (that is to say, the knowledge that) whatsoever has a beginning, in that is inherent also the necessity of dissolution, Thus did Anatha Pindika the householder see, and master, and understand, and penetrate the Truth; and he overcame uncertainty, and dispelled all doubts, and gained full knowledge, becoming dependent upon no one else for his knowledge of the doctrine of the Teacher. And he addressed the Blessed One, and said:</p>
+<p>‘Most excellent, Lord (are the words of thy mouth), most excellent! Just as if a man were to set up that which is thrown down, or were to reveal that which is hidden away, or were to point out the right road to him who has gone astray, or were to bring a light into the darkness so that those who had eyes could see external forms—just even so, Lord, has the Truth been made known to me, in many a figure, by the Blessed One. And I, even I, betake myself, Lord, to the Blessed One as my refuge, to the Truth, and to the Order. May the Blessed One accept me as a disciple, as one who, from this day forth as long as life endures, has taken his refuge in "him, And may the Blessed One consent to accept at my hand the to-morrow’s meal for himself and for his Order of Bhikkhus.’ Then the Blessed One, by silence, granted his consent: And when Anatha Pimdika the householder perceived that his request had been granted, he rose from his seat, and bowed down before the Blessed One, and keeping him on his right hand as ° he passed him, he departed thence. 6. Now the Se/éAi of Ragagaha heard that the Order of Bhikkhus which has the Buddha at its head had been invited by Andtha Pindika the householder for the morrow’s meal. And the Seéhi of RAgagaha said to Anatha Pindika the householder: ‘They say, O householder, that you have. invited the Bhikkhu-samgha, with the Buddha at its head, for the morrow’s meal, and you are but a stranger here. I will provide the means’, O householder, for you to provide the Order of Bhikkhus, which has the Buddha at its head, with food.’</p>
+<p>‘It is not necessary, O householder; I have means sufficient for the purpose.’</p>
+<p>[And the townsman of Ragagaha*, and Seniya Bimbisara the [Raga of Magadha, made the same offer in the same words, and received the same reply. }</p>
+<p>7. Then Anatha Pindika the householder, when the night was far spent, made ready in the house of the Se/thi of RAgagaha sweet food both hard and soft, and had the time announced to the Blessed One, saying, ‘The time, Lord, has come; and the ola meal is ready.’.</p>
+<p>And the Blessed One, when he had dressed hima J “3 self in the early morning, went duly bowled and<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">89</a></sup><sup id="fnref:p198-2"><a class="footnote-ref" href="#fn:p198-2">90</a></sup> robed to the house of the Sefthi of Ragagaha, and sat down there on the seat spread out for him, together with the Order of Bhikkhus. And Anatha Pixdika the householder offered to the Order of Bhikkhys which had the Buddha at its head the sweet food both hard and soft, waiting upon them with his own hand'. And when the Blessed One had finished his meal, and had cleansed his hands and his bowl, Anatha Pindika took his seat on one side ; and, so seated, he said to the Blessed One: ‘May the Blessed One consent to spend the rainy season of Was at Savatthi, together with the Order of Bhikkhus.’ ‘The Tathagatas, O householder, take pleasure in solitude.’ ‘I understand, O Blessed One; I understand, O Happy One’ (was the reply)*. Then the Blessed One, after he had instructed and aroused and incited and gladdened Anatha Pindika the householder with religious discourse, arose from his seat, and departed thence. 8. Now at that time Andtha Pizdika the householder had many friends and large .acquaintance, and his word was held of weight*. When he had<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">91</a></sup><sup id="fnref:p199-2"><a class="footnote-ref" href="#fn:p199-2">92</a></sup><sup id="fnref:p199-3"><a class="footnote-ref" href="#fn:p199-3">93</a></sup> brought the business he had in hand at Ragagaha to its conclusion, he set out towards SAvatthi; and on the way he gave orders to people, saying, ‘ Build dwellings, my good men, and make rest-houses ready, and prepare gifts, A Buddha has appeared in the world, and that Blessed One has been invited by me, and by this road will he come.’ And those people [did all even as they were commanded], And when An&amp;tha Pisdika the householder had arrived at SAvatthi, he examined all the region round about it, saying*, ‘ Where now shall I fix the place for the Blessed One to stay in, not too far from the town and not too near, convenient for going and for coming, easily accessible for all who wish to visit him, by day not too crowded, by night not exposed to too much noise and alarm, protected from the wind?, hidden from men, well fitted for a retired life ?’</p>
+<p>9. And Andtha Pindika the householder saw that the garden of Geta the Kumara had [all these advantages]. And when he saw that, he went to re Sell Geta the Kumara, and’said to him, ‘Sir, let me have your garden to make an Ar4ma on it.’</p>
+<p>‘It is not, Sir, for sale, even for (a sum so great that the pieces of money would be sufficient to cover it if they were) laid side by side.’</p>
+<p>‘I take, Sir, the garden at the price.’<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">94</a></sup><sup id="fnref:p200-2"><a class="footnote-ref" href="#fn:p200-2">95</a></sup><sup id="fnref:p200-3"><a class="footnote-ref" href="#fn:p200-3">96</a></sup> Then they asked the lords of justice whether a bargain of sale had been made or not. And the lords decided thus: ‘The Ardma is taken, Sir, at the price which you fixed,’ And Andatha Pinzdika the householder had gold brought down in carts, and covered the Getavana with (pieces) laid side by side’.</p>
+<p>10. Now the gold that he had brought down the first time did not suffice (after the rest of the garden was covered) to cover one small space close by the gateway. So Anatha Pindika the householder told his servants to go back and fetch more gold, saying he would cover that piece also. Then thought Geta the Kumara, ‘ This can be no ordinary matter *, for which this householder is ready to lavish so much gold!’ And he said to Anatha Pindika the householder, ‘ It is enough, O householder. You need not have that space covered. Let me have that space, and it shall be my gift.’ Then Anatha Pizdika the householder thought’, ‘This Geta the Kumara is a very distinguished-and illustrious person. Great would be the efficacy of the adherence of so well known a man as he to this doctrine and discipline.’ And he gave up that<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">97</a></sup> space to Geta the Kumara, And Geta the Prince erected thereon a gateway, with a room over it. And Anatha Pindika the householder built? dwelling-rooms, and retiring-rooms, and store-rooms (over the gateways), and service halls, arid halls with fire-places in them, and storehouses (outside the Vih4ra) %, and closets, and cloisters, and halls for exercise, and wells, and sheds for the well *, and bath-rooms, and halls attached to the bath-rooms, and ponds, and open-roofed sheds *.</p>
+<p>1. Now when the Blessed One had stayed at Ragagaha as long as he thought fit, he set out towards Vesalt; and journeying straight on he in due course arrived there. And there at Ves§lt the Blessed One stayed in the peak-roofed hall at the Mahavana..</p>
+<p>Now at that time the people wére zealously enapenas gaged in putting up new buildings (for the use of the Order) *, and as zealously provided with the<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">98</a></sup><sup id="fnref:p202-2"><a class="footnote-ref" href="#fn:p202-2">99</a></sup><sup id="fnref:p202-3"><a class="footnote-ref" href="#fn:p202-3">100</a></sup><sup id="fnref:p202-4"><a class="footnote-ref" href="#fn:p202-4">101</a></sup> requisite clothes, and food, and lodging, and medicine for the sick, all such Bhikkhus as superintended their work.</p>
+<p>Now a certain poor tailor thought, ‘This can be no every-day matter on which the people are so zealously engaged. Let me too set to work on a new building.’ And that poor tailor himself kneaded the clay, and laid the bricks, and raised the walls. But by his want of experience the laying was out of line and the wall fell down. And a second and a third time he [repeated his work, and with the same result],</p>
+<p>2. Then that poor tailor murmured, was annoyed, and became indignant, saying, ‘ These Sakyaputtiya Samamas exhort and teach those men who provide them with the requisite clothes, food, lodging, and medicine, and superintend their buildings for them. But I am poor, and no one exhorts or teaches me, or helps me in my building !’</p>
+<p>The Bhikkhus heard him so murmuring, and told the matter to the Blessed One. Then the Blessed One on that occasion and in that connection made a religious discourse, and gave command to the Bhikkhus, saying, ‘I permit you, O Bhikkhus, to give new buildings in course of erection (for the use of the Order) in charge (to a Bhikkhu who shall superintend? the work). And the Bhikkhu who buildings being in accordance with the rules of the Order as to size, form, and object of the various apartments, The buildings referred to in this section are no doubt intended to be the same as those referred to in Kullavagga V, 13, 3. ?Navakammam datum. For the works which ought not to be included, and for those which might be lawfully included in this term, see below, Xullavagga VI, 17. Hence the overseer is called navakammika. is overseer shall zealously exert himself to the end that the work on the Vihara may be brought to a rapid conclusion, and shall afterwards cause repairs to be executed wherever the buildings have become broken or worn out’.</p>
+<p>3. ‘And thus, O Bhikkhus, is the work to be given in charge. In the first place a Bhikkhu is to be asked (whether he will undertake the duty). When he has been asked, some able and discreet Bhikkhu is to lay the matter before the Samgha, saying, “Let the venerable Samgha hear me. If the time seems meet to the Samgha, let the Samgha give in charge to such and such a Bhikkhu the Vihara of such and such a householder as a navakammam. This is the motion (#atti). Let the venerable Samgha hear me. The Samgha hereby gives in charge . . . . (&amp;c., as before), Whosoever of the venerable ones approves thereof, let him keep silence; whosoever approves not thereof, let him speak. The Samgha has given in charge... . (&amp;c., as before). Therefore is it silent. Thus do I understand.”</p>
+<p>1. Now when the Blessed One had stayed as long as he thought fit at Vesali he set .out towards Savatthi.<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">102</a></sup><sup id="fnref:p204-2"><a class="footnote-ref" href="#fn:p204-2">103</a></sup> Now at that time the pupils of the XA/abbaggiya Bhikkhus went on in front of the Bhikkhu-samgha which had the Buddha at its head, and occupied the rooms, and occupied the sleeping-places, saying, ‘This will do for our superiors (upaggdyas), this for our teachers (A4ariyas), this for ourselves.’ And the venerable S4riputta who had followed after the Bhikkhu-samgha which had the Buddha at its head, since all the rooms and all the sleeping-places had been occupied, found no place to sleep in, and took his seat at the foot of a certain tree.</p>
+<p>Now the Blessed One, at early dawn, after he had risen, coughed. The venerable SAriputta coughed also. ‘Who is this ?’ (said the Blessed One.)</p>
+<p>‘It is I, Lord; Sariputta.’ ‘ How do you come to be sitting here, Sariputta ?” Then the venerable S4riputta told the matter</p>
+<p>Ka ky eM te Se Syne a Se ee es ee es to the Blessed One.</p>
+<p>2. Then the Blessed One on that occasion and in that connection convened a meeting of the Bhikkhu-samgha, and asked, ‘Is it true, as I have been told, O Bhikkhus, that the pupils of the A/abbaggiya Bhikkhus have (acted in this way) ?’</p>
+<p>‘It is true, Lord.’ Then the Blessed One rebuked them, saying (as usual, see Kullavagga I, 1, 2, 3), and he said to the Bhikkhus, ‘Who is it, O Bhikkhus, who is worthy of the best seat, and the best water, and the best food?’</p>
+<p>Some of the Bhikkhus said, ‘One who belonged to a Kshatriya family before he entered the Order.’ Others of the Bhikkhus said, ‘One who belonged to a Brahman family before he entered the Order.’ Others again said, ‘One who belonged to a Gahapati? family before he entered the Order—one versed in the Suttas—one versed in the Rules of the Order—an expounder of the Dhamma*—one who has attained the first, second, third, fourth Ghana—one who has entered the first, second, third Path—an Arahat—one who has the threefold&gt; wisdom *—one who has the six powers *.’</p>
+<p>3. Then the Blessed One addressed the Bhikkhus,. and said, ‘ Long ago, O Bhikkhus, there was a great banyan tree on the lower slopes of the Himalaya range; and near it there dwelt three friends—a partridge, a monkey, and an elephant. And they dwelt together without mutual reverence, confidence, and courtesy®. Then, O Bhikkhus, it occurred to those friends, “ Come now, let us find out which of us is the elder by birth; and let us agree to honour and reverence and esteem and support him, and by his counsels let us abide.” So, Bhikkhus, the partridge and the monkey asked the elephant,</p>
+<p>‘« How far back can you, friend, remember ?”</p>
+<p>‘“ Friends! when I was little I used to walk over<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">104</a></sup><sup id="fnref:p206-2"><a class="footnote-ref" href="#fn:p206-2">105</a></sup><sup id="fnref:p206-3"><a class="footnote-ref" href="#fn:p206-3">106</a></sup><sup id="fnref:p206-4"><a class="footnote-ref" href="#fn:p206-4">107</a></sup><sup id="fnref:p206-5"><a class="footnote-ref" href="#fn:p206-5">108</a></sup> this banyan tree, keeping it between my thighs, and its topmost twig brushed against my stomach. So far back, friends, can I remember.”</p>
+<p>‘ Then, O Bhikkhus, the partridge and the elephant asked the monkey [the same question],</p>
+<p>‘“ Friends! when I was little, sitting once on the ground, I gnawed at the then topmost twig of this banyan. So far back can I remember.”</p>
+<p>‘ Then, O Bhikkhus, the monkey and the elephant asked the partridge [the same question],</p>
+<p>‘“Friends! there was formerly a lofty banyan tree in yonder open space. One day after eating one of its fruits, I voided the seed here; and from that this banyan tree grew up. SoI must be older than either &gt;f you.” ‘Thereupon, O Bhikkhus, the elephant and the monkey said to the partridge, “ You, friend, are the oldest of us all, Henceforth we will honour and reverence and -steem and support you, and by your counsels will we abide.” ‘Thencetorth,.O Bhikkhus, the partridge kept the monkey and the elephant in obedience to the Five Precepts, and observed them also himself. And dwelling together in mutual reverence, confidence, and courtesy, at the dissolution of the body after tae he death they were reborn unto a happy state in heaven, And this (perfect life of theirs) became known as “the good life of the partridge +.”</p>
+<p>"Tis those who reverence the old</p>
+<p>That are the men who Dhamma know,<sup id="fnref:p207-1"><a class="footnote-ref" href="#fn:p207-1">109</a></sup></p>
+<p>Worthy of praise while in this life</p>
+<p>And happy in the life to come. 4. ‘So that, O Bhikkhus, since even animals can live together in mutual reverence, confidence, and courtesy, so much more, O Bhikkhus, should you so let your light shine forth’ that you, who have left the world to follow so well taught a doctrine and discipline, may be seen to dwell in like manner together.’ And when he had delivered a religious discourse (as in I, 1, 3), he said to:the Bhikkhus ‘I enjoin upon you, O Bhikkhus, that paying of reverence, rising up in reverence, salutation, proper respect, and apportionment of the best seat and water and food, shall. be according to seniority. But property belonging to the Samgha shall not be exclusively appropriated according to seniority *. Whosoever does so, shall be guilty of a dukka/a.</p>
+<p>5. ‘ These ten, O Bhikkhus, are not to be saluted —a Bhikkhu afterwards admitted unto the higher grade of the Order by one previously admitted—a person not admitted—a senior Bhikkhu when he belongs to a different community, and does not speak according to the Dhamma—a woman*—a eunuch —a Bhikkhu who has been placed under probation*—one who, having been so placed, is cen a ee<sup id="fnref:p208-1"><a class="footnote-ref" href="#fn:p208-1">110</a></sup><sup id="fnref:p208-2"><a class="footnote-ref" href="#fn:p208-2">111</a></sup><sup id="fnref:p208-3"><a class="footnote-ref" href="#fn:p208-3">112</a></sup><sup id="fnref:p208-4"><a class="footnote-ref" href="#fn:p208-4">113</a></sup> liable to be thrown back to the beginning of his probationary term’—one who is liable to have a penance (MAnatta) imposed upon him—one who is undergoing a penance—one who, so, undergoing a penance, is fit to be rehabilitated.</p>
+<p>‘And these three, O Bhikkhus, ought to be saluted—one previously admitted into the higher grade of the Order by one afterwards admittedthe senior in a different community when he speaks according to the Dhamma—and, O Bhikkhus, throughout the worlds of men and gods, of ‘Maras and of Brahmas, by all creatures Samamas and Brahmans, gods and men, the Arahat Sammésambuddha,’</p>
+<p>1, Now at that time people provided arbours (mamdapas), and couches, and room for the use of the Samgha. And the pupils of the habbaggiya Bhikkhus, saying, ‘It has been laid down by the Blessed One that that which. pertains (wholly) to te Samgha shall be used according to seniority, but not that which is given only for the temporary use of the Samgha,’ went on in front of the Samgha and occupied the mazdapas, and occupied the couches, and occupied the room, saying, ‘ This shall be for our superiors, and this for our teachers, and this for ourselves.’ And S4riputta (&amp;c., as in last chapter, §f 1, 2, down to) Then the Blessed One rebuked them, &amp;c,, and said to the Bhikkhus, ‘Even that which has been set aside only for the temporary use of<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">114</a></sup> the Samgha is not, O Bhikkhus, to be reserved for exclusive use according to seniority.’</p>
+<p>1. Now at that time people arranged in the eating-rooms, or in the interior courtyards of their houses, lofty and large couches, such as [here follows the list of things forbidden in Mahavagga V, 10, 4}. The Bhikkhus, fearing to offend, would not sit down upon them. They told this thing to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to sit down on seats arranged by laymen—excepting three, (that is to say) large cushions, divans, mattresses ’—but not to lie down upon them,’</p>
+<p>Now at that time people put in the eating-rooms, or in the courtyards, stuffed couches and ‘stuffed chairs. The Bhikkhus, fearing to offend, would not sit down on them. ‘They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to sit down on any [such] things arranged by laymen, but not to lie down upon them *.’</p>
+<p>1. Now the Blessed One, proceeding on his journey, arrived in due course at Savatthi; and there,<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">115</a></sup><sup id="fnref:p210-2"><a class="footnote-ref" href="#fn:p210-2">116</a></sup> at Savatthi, the Blessed One stayed in the Getavana, the park of Anatha Pizdika. Then Anatha Pindika the householder [invited the Blessed One for the morrow’s meal, and when the meal was over, he said to the Blessed One*].</p>
+<p>‘What, Lord, shall I do with regard to the Getavana ?’</p>
+<p>‘You may dedicate it, O householder, to the use of the Samgha of the four directions* either now here present, or hereafter to arrive.’</p>
+<p>‘Even so, Lord; said Andtha Pindika the householder in assent to the Blessed One, and he did so.</p>
+<p>2. Then the Blessed One gave thanks to Anatha Pindika the householder in these verses. [Here follow the same verses as were used above in VI, I, 5 on the presentation of the Getavana®*,]</p>
+<p>1. Now at that time it had been settled that a certain high official at court, a follower of the Agtvakas, should provide the day's meal for the Samgha. And the venerable Upananda the Sakyan, coming late, but before the meal was over, made the Bhikkhu next (junior to him in seniority‘) get<sup id="fnref:p211-1"><a class="footnote-ref" href="#fn:p211-1">117</a></sup><sup id="fnref:p211-2"><a class="footnote-ref" href="#fn:p211-2">118</a></sup><sup id="fnref:p211-3"><a class="footnote-ref" href="#fn:p211-3">119</a></sup><sup id="fnref:p211-4"><a class="footnote-ref" href="#fn:p211-4">120</a></sup> up out of his seat; and the dining-hall was thrown into confusion. Then that minister became indignant, murmured, and ‘was annoyed: ‘ How can the Sakyaputtiya Samazas behave so! Is it not then lawful for any one, unless he have been seated, to eat as much as he requires ?’ And the Bhikkhus heard him murmuring, &amp;c. And they told the matter to the Blessed One. ‘Is it true as they say, &amp;c. ?’ ‘It is true, Lord’ Then the Blessed One rebuked him, &amp;c., and he said to the Bhikkhus, ‘A Bhikkhu is not, O Bhikkhus, to be made to get up out of his seat before the meal is over. Whosoever does so, shall be guilty of a dukka¢a. And if any one causes another to get up, and be then invited to partake of the meal, he shall be ordered to go and fetch water. If he shall thus receive the place, it is well ;-if not, the other one shall first complete his swallowing of the rice, and shall then give up the place to his senior. But in no case, O Bhikkhus, do I say that a place properly belonging to a senior Bhikkhu is to be taken (by a junior). Whosoever does so, shall be guilty of a dukka/a’.’</p>
+<p>2, Now at that time the KAabbaggiya Bhikkhus made sick Bhikkhus get up (from their seats). The sick men said, ‘We cannot, Sirs, get up; for we are sick,’</p>
+<p>‘We insist upon your getting up,’ said they; and next (to him).’ The text reads anantarikam, which is a misprint. Compare Mahdvagga IX, 4, 8, and KXullavagga VIL, 3, 9, VII, 4, 1.<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">121</a></sup> seizing them, and pulling them up, they let them go as they were standing. The sick men, as soon as they were let go, fell down.</p>
+<p>‘They told this matter to the Blessed One.</p>
+<p>‘A sick man, O Bhikkhus, is not to be made to get up. Whosoever does so, shall be guilty of a dukka/#a,’</p>
+<p>Now at that time the Khabbaggiya Bhikkhus, saying, ‘We are sick; and cannot be turned owt,’ took possession of the best sleeping-places,</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I enjoin, O Bhikkhus, that you allot to sick Bhikkhus suitable sleeping-places.’</p>
+<p>Now at that time the Khabbaggiya Bhikkhus, on pretext of some slight indisposition!, took exclusive possession of sleeping-places.</p>
+<p>They told this matter to the Blessed One.</p>
+<p>“You are not, O Bhikkhus, to do so. Whosoever does so, shall be guilty of a dukka Za.’</p>
+<p>rms,</p>
+<p>1. Now at that time the Sattarasa-vaggiya Bhikkhus made ready a certain large Vihdra in the neighbourhood *, with the intention of dwelling in it And when the Kéabbaggiya Bhikkhus saw what they were doing, they said: ‘These venerable ones, the Sattarasa-vaggiya Bhikkhus, are<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">122</a></sup><sup id="fnref:p213-2"><a class="footnote-ref" href="#fn:p213-2">123</a></sup><sup id="fnref:p213-3"><a class="footnote-ref" href="#fn:p213-3">124</a></sup> getting a Vihdra ready; come, let us turn them out. Some of them said: ‘Let us stay here! whilst they get it ready, and turn them out when it is prepared.’ So the Azabbaggiya Bhikkhus said to the Sattarasa-vaggiyas: ‘Depart, Sirs; the Vihara has fallen unto us.’ ‘Why did you not, Sirs, say so sooner; and we would have got some other one ready ?’ ‘Is not, then, this Vihara the common property of the Samgha ?’ ‘Yes, Sirs; that is so.’ ‘Then depart, Sirs; for the Vihara has fallen unto us.’ ‘It is large, Sirs, this Vihara. You can dwell in it, and we as well.’ Then, full of anger and displeasure, they repeated, ‘Depart, Sirs; this Vihdra has fallen unto us. And seizing them by the throat, they cast them out. And the others, being ejected, wept. The Bhikkhus asked; ‘Why, Sirs, do. you weep?’ Then they told them; and the moderate Bhikkhus murmured, &amp;c., and told the matter to the Blessed One. ‘Is it true, as they say, &amp;c. ?’ ‘It is true, Lord.’ Then he rebuked them; and when he had delivered a religious discourse, he said to the Bhikkhus</p>
+<p>‘A Bhikkhu is not, O Bhikkhus, to be cast out of a Vihara, the common property of the Samgha, in anger and vexation. Whosoever does so, shall<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">125</a></sup> be dealt with according to the law’. I allow you, O Bhikkhus, to allot the lodging-places (common to the Samgha to those who have need of them)*.’</p>
+<p>2. Now the Bhikkhus thought, ‘ How then shall the lodging-places be allotted ?’ They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to appoint as an apportioner of lodging-places a Bhikkhu possessed of these five qualifications—one who does not walk in partiality, who does not walk in malice, who does not walk in stupidity, who does not walk in fear (and so on, as in Khandhaka IV, chapter 10, down to the end of the Kammav4éa).’</p>
+<p>3. Now the apportioners of lodging-places thought, ‘How then ought the lodging-places to be apportioned ?’</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, in the first place to count the Bhikkhus, then to count the sleeping-places, then to apportion accordingly®,’</p>
+<p>When apportioning according to the number. of sleeping-places, some remained unallotted *,<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">126</a></sup><sup id="fnref:p215-2"><a class="footnote-ref" href="#fn:p215-2">127</a></sup><sup id="fnref:p215-3"><a class="footnote-ref" href="#fn:p215-3">128</a></sup><sup id="fnref:p215-4"><a class="footnote-ref" href="#fn:p215-4">129</a></sup> ‘T allow you, O Bhikkhus, to apportion according to the number of apartments (Vih4ras),’ When so apportioning, some apartments(Vih4ras) remained unallotted. ‘T allow you, O Bhikkhus, to apportion according to the number of buildings (Parivevas)*.’ When so apportioning, some buildings (Parivenas) remained unallotted. ‘I allow you, O Bhikkhus, to give a supplementary share to each Bhikkhu *.’ When more than one share had been allotted, another Bhikkhu arrived.</p>
+<p>‘In that case a share need not be allotted to him, if the Bhikkhus do not wish to do so*.’</p>
+<p>Now at that time they allotted sleeping-places to a Bhikkhu who was then staying outside the boundary (of the district in which the building was situate)‘.</p>
+<p>They told this matter to the Blessed One. fai/hinGni atirekAni ahesum. His reading is in a copy of his work in Burmese characters, and is supported, both here and in Patittiya XLVI, 2, where the word recurs, by a Burmese copy of the text. The Sinhalese reading is the correct one, but one may compare the idiom ganam, or parisam, ussfreti at Mabavagga VII, 1, 22, and GAtaka I, 419, 434. So at IX, 1, 3, 4, the reading ussfreti given in the text is corrected at p. 363 into uss&amp;deti, in accordance with the reading of the Sinhalesé MS.<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">130</a></sup><sup id="fnref:p216-2"><a class="footnote-ref" href="#fn:p216-2">131</a></sup><sup id="fnref:p216-3"><a class="footnote-ref" href="#fn:p216-3">132</a></sup><sup id="fnref:p216-4"><a class="footnote-ref" href="#fn:p216-4">133</a></sup> ‘You are not, O Bhikkhus, to [do so]. Whosoever does so, shall be guilty of a dukka/a.’ Now at that time the Bhikkhus, after the lodging-places had been allotted, kept them to the exclusion of others for all time. They told this matter to the Blessed One. ‘You are not, O Bhikkhus, to do so, Whosoever does so, shall be guilty of a dukkaZ¢a. I allow you to retain them for the three months of the rainy, but not for the dry season.’ 4. Then the Bhikkhus thought, ‘ What is (it now that constitutes) an allotment of lodging-places ?’ They told this matter to the Blessed One. ‘There are these three allotments of lodging-places, O Bhikkhus,—the earlier, the later, and the intermediate. The earlier is to be held on the day after the full moon of AsAa/sa (June— July); the later, a month after that full moon’; the intermediate (literally that which involves a giving up during the intervening time) is held on the day after the Pavarawz4 ceremony, with reference to the rainy season of the following year. These, O Bhikkhus, are the three allotments of lodging-places.’</p>
+<p>Here ends the Second Portion for Recitation. 1. Now-the venerable Upananda the Sakyan, after having had a lodging allotted to him in<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">134</a></sup> SAvatthi, went to a certain country-place where a community of the Samgha resided, and there also had a lodging allotted to him. Then the Bhikkhus there thought, ‘Now this brother, Upananda the Sakyan, is a maker of strife, quarrelsome, a maker of disputes, given to idle talk, a raiser of legal questions in the Samgha'. If he should spend the rainy season here, then shall we all dwell in discomfort. Come, let us question him.’ And they asked the venerable Upananda the Sakyan ‘Have not you, friend Upananda, had a lodging allotted to you in Savatthi ?’ ‘ That is so, Sirs.’ ‘What then do you, friend Upananda, being one, yet take exclusive possession of two (lodging-places) ?’</p>
+<p>‘Well, I do now, Sirs, set (the lodging) here free, and take the one there.’</p>
+<p>Those Bhikkhus who were moderate murmured, &amp;c., and they told the matter to the Blessed One.</p>
+<p>Then the Blessed One, on that occasion and in that connection, convened a meeting of the Bhikkhu-samgha, and asked the venerable Upananda the Sakyan</p>
+<p>‘Is it true, Upananda, that you, being one, have taken possession of two places ?’</p>
+<p>‘It is true, Lord.’</p>
+<p>Then the Blessed One rebuked him, saying, ‘How can you, O foolish one, do such a thing? What you took there, O foolish one, has been lost here; what you took here, has been lost there*. Thus, O<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">135</a></sup><sup id="fnref:p218-2"><a class="footnote-ref" href="#fn:p218-2">136</a></sup> foolish one, you are deprived of both.’ And when he had delivered a religious discourse, he said to the Bhikkhus ‘One man is not, O Bhikkhus, to take two lodging-places. Whosoever does so, shall be guilty of a dukka#a’</p>
+<p>1. Now at that time the Blessed One spake in many a figure concerning the Vinaya, speaking in praise of the Vinaya, in praise of learning the Vinaya, and again and again in reference thereto in praisé of the venerable Upali. Then said the Bhikkhus: ‘The Blessed One speaks (&amp;c., down to) Upali. Come, let us learn the Vinaya under the venerable Upali.. And many Bhikkhus, senior and junior, and of ‘medium standing, went to learn the Vinaya under the venerable Upali. The venerable Upali taught them standing, out of reverence for the senior Bhikkhus, and-the senior Bhikkhus heard him standing, out of reverence for the law; and thereby both the senior Bhikkhus grew weary, and the venerable Upali.</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow, O Bhikkhus, a junior Bhikkhu, when of equal height, or lower, out of reverence for the law’</p>
+<p>2. Now at that time a number of Bhikkhus stood around Upili, waiting for seats?; and they grew weary. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to sit down together with brethren entitled to sit on seats of equal height.’ Then the Bhikkhus thought, ‘How many of us are entitled to sit on seats of equal height ?’ They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to sit on the same seat with those who are within three years of one another in seniority.’</p>
+<p>Now at that time a number of Bhikkhus, entitled to sit on the same seat, sat down. on a couch, and broke the couch down; or sat down on a chair, and broke the chair dcwn. ‘I allow, O Bhikkhus, the use of a couch, or a chair, for three persons.’ Even when three sat on thé couch, or chair, it broke.</p>
+<p>‘I allow, O Bhikkhus, two to sit on a couch or a chair,’</p>
+<p>Now at that time Bhikkhus who were not entitled to seats of equal height, were afraid they would offend if they sat together on a long seat. They told this matter-to the Blessed One.<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">137</a></sup> ‘I allow you, O Bhikkhus, to sit together on a long seat with others not entitled to sit on seats of equal height, unless they are women, or eunuchs, or hermaphrodites.’ Then the Bhikkhus thought, ‘What is the limit of length which is included under the term “long seat ?”’</p>
+<p>‘I allow the term “long seat” to be used, O Bhikkhus, of any seat long enough to accommodate three persons.’</p>
+<p>1. Now at that time Visakha the mother of Migara was anxious to have a storeyed building (pasdda), with a verandah (4linda) to it, supported on pillars with capitals of elephant heads?, built for the use of the Samgha, Then the Bhikkhus thought, ‘Of things which appertain to a storeyed building, which has been permitted by the Blessed One, and which not?​??’</p>
+<p>They told this matter to the Blessed One.<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">138</a></sup><sup id="fnref:p221-2"><a class="footnote-ref" href="#fn:p221-2">139</a></sup> ‘I allow, O Bhikkhus, the use of ali appurtenances to a storeyed building.’ Now at that time the grandmother of Pasenadi of Kosala had died, and many unauthorised things had come into the hands of the Samgha, such as couches, divans (&amp;c., as in chapter 8 above, and Mahavagga V, 10, 4). They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to use the stuffed couches (Asandi) after having broken off the legs’, and the divans (pallanka) after having removed the hair, and to comb out the cotton of the mattresses and make pillows of it*, and to use all the rest as floor covering *.’</p>
+<p>1. Now at that time the Bhikkhus who dwelt in a certain country residence, not far from Savatthi, were worried by having constantly to provide sleeping accommodation for travelling Bhikkhus who came in (from country-places). And those Bhikkhus<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">140</a></sup><sup id="fnref:p222-2"><a class="footnote-ref" href="#fn:p222-2">141</a></sup><sup id="fnref:p222-3"><a class="footnote-ref" href="#fn:p222-3">142</a></sup> thought: ‘[This being so,] let us hand over all the sleeping accommodation which is the property of the Samgha to one (of us), and let us use it as belonging to him.’ And they [did so*} Then the incoming Bhikkhus said to them: ‘ Prepare, Sirs, sleeping accommodation for us.’</p>
+<p>‘ There are no beds, Sirs, belonging to the Samgha. We have given them all away to one of us.’ ‘What, Sirs? Have you then made away with property belonging to the Samgha ?’</p>
+<p>‘That is so, Sirs.’ The moderate Bhikkhus murmured, &amp;c., and told this matter to the Blessed One. ‘Is it true, O Bhikkhus, as they say, that Bhikkhus make away with Samgha property?’ ‘It is true, Lord.’</p>
+<p>2. Then the Blessed One rebuked them, &amp;c., and said to the Bhikkhus: ‘These five things, O Bhikkhus, are untransferable; and are not to be disposed of either by the Samgho, or by a company of two or three Bhikkhus (a Gava), or by a single individual. And what are the five? A park (Ardma), _ or the site for a park—this is the first untransferable thjng, that cannot be disposed of by the Samgha, or by a Gama, or by an individual. If it be disposed of, such disposal is void; and whosoever has disposed of it, is guilty of a thulla#​#aya. A Vihara, or the site for a Vihdra—this is the second, &amp;c. (as before). A bed, ora chair, or a bolster, or a pillow—this is the third, &amp;c. A brass vessel, or a brass jar, or a brass pot, or a brass vase, or a razor, or an axe, or a<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">143</a></sup> hatchet, or a hoe, or a spade—this is the fourth, &amp;c. Creepers, or bamboos, or musiga, or babbaga grass, or common grass, or clay, or things made of wood, or crockery—this is the fifth, &amp;c. (as before, down to) thullaskaya.’</p>
+<p>1. Now when the Blessed One had dwelt at S4vatthi as long as he thought fit, he went on on his journey towards the Ki Hill with a great multitude of Bhikkhus—to wit, with about five hundred Bhikkhus, besides Sériputta and Moggallana. Ae FR CORREIA At And the Bhikkhus who were followers of Assagi and Punabbasu! hearing the news, said one to another, ‘Come, Sirs; let us divide ali the sleeping accommodation belonging to the Samgha. Sériputta RD pe On oo and Moggallana are men of sinful desires, and are under the influence’ of sinful desires. We will not provide sleeping-places for them.’ And they did so. Now the Blessed One, proceeding on his journey, arrived at the KifA Hill. And he addressed a number of Bhikkhus, saying, ‘Do you go, O Bhikkhus, to the followers of Assagi and Punabbasu, and say: ‘The Blessed One, Sirs, has arrived with a large number of Bhikkhus- -to wit, with about five hundred Bhikkhus, besides Sariputta and Moggallana. Make ready sleeping-places, Sirs, for the EE LY Blessed One, and for the Bhikkhu-samgha, and for Sériputta and Moggallana.”’<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">144</a></sup> ‘Even so, Lord,’ said those Bhikkhus in assent to the Blessed One; and they did so. ‘There is no sleeping accommodation belonging to the Samgha. We have divided it all’ (was the reply). ‘The Blessed One, Sirs, is welcome; and he may stay in whatever Vihara he chooses. But SAriputta and Moggalldna are men of sinful desires, and under the influence thereof; for them we will provide no sleeping-places.’ 2. ‘What then, Sirs? Have you divided sleeping accommodation that is the property of the Samgha?’</p>
+<p>‘That is so, Sirs.’ The moderate Bhikkhus murmured, &amp;c. (down to) The Blessed One said to the Bhikkhus</p>
+<p>‘These five things, O Bhikkhus, are unapportionable, and are not to be divided either by the Samgha, or by a Gama, or by an individual. If divided, the division is void; and whosoever does so, shall be guilty of a thulla#éaya. And what are the five (&amp;c., asin VI, 15, 2)??’</p>
+<p>1. Now-when the Blessed One had remained at the Ki Hill as long as he thought fit, he proceeded on his journey towards A/avi; and in due course he arrived at A/avi, and there, at Alavi, the Blessed One stayed at the Agg4/ava Shrine.</p>
+<p>Now at that time the Bhikkhus of A/avi? used to<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">145</a></sup><sup id="fnref:p225-2"><a class="footnote-ref" href="#fn:p225-2">146</a></sup> give new building operations in charge (to one or other of their number), such as the following ?*: when some clay or earth had merely to be put aside in heaps, when a wall had merely to be re-plastered, when a door had merely to be made, el when the socket for a bolt had merely to be made, when sonie joinery-work had merely to be done to a window, when some whitewashing merely had to be done, or some black colouring laid on, or some red colouring °, or some roofing-work, or some joinery, or a bar had to be fixed to a door‘, when breaches or decay had merely to be repaired’, or the flooring to be re-plastered*; and they assigned this office to te tl ee tee one another for terms of twenty or thirty years, or with offences in relation to the navakammam. See, for instance, Paragika III, 5, 3°.<sup id="fnref:p226-1"><a class="footnote-ref" href="#fn:p226-1">147</a></sup><sup id="fnref:p226-2"><a class="footnote-ref" href="#fn:p226-2">148</a></sup><sup id="fnref:p226-3"><a class="footnote-ref" href="#fn:p226-3">149</a></sup><sup id="fnref:p226-4"><a class="footnote-ref" href="#fn:p226-4">150</a></sup><sup id="fnref:p226-5"><a class="footnote-ref" href="#fn:p226-5">151</a></sup><sup id="fnref:p226-6"><a class="footnote-ref" href="#fn:p226-6">152</a></sup> for life; or they gave in charge a completely finished Vihara to a Bhikkhu for such time as should elapse till the smoke rose (from the funeral pyre on which his body should be burnt’).</p>
+<p>The moderate Bhikkhus murmured, &amp;c, (as usual, down to) The Blessed One said to the Bhikkhus:</p>
+<p>‘You are not, O Bhikkhus, to confer the office of building overseer when clay has merely to be put aside in heaps. ... (&amp;c., as before, down to) body shall be burnt. Whosoever shall so confer it, shall be guilty of a dukkaZa, I allow you, O Bhikkhus, to give a Vihara not yet begun, or not yet finished?, in charge as a new building. And with reference to the work on a small Vihara, it may be given in charge as a navakamma for a period of five or six years, that on an Addkayoga for a period of seven or eight years, that on a large Vihara or a Pdsdda for ten or twelve years.’ 2, Now at that time the Bhikkhus gave the whole of a Vihara as a navakamma (to one Bhikkhu to superintend)—or two Vihdras to one Bhikkhu—or the Bhikkhu who had taken the work in charge ‘got another (Bhikkhu to live there and take charge for him)—or the Bhikkhu who had taken in charge a eens<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">153</a></sup><sup id="fnref:p227-2"><a class="footnote-ref" href="#fn:p227-2">154</a></sup> building belonging to the Samgha kept exclusive possession of it—or the Bhikkhus gave work in charge to one not at that time within the boundary? —or Bhikkhus who had once taken charge kept exclusive possession for all time. They told [each of] these matters to the Blessed One. ‘You are not, O Bhikkhus, to do [any one of these things]. Whosoever does, he is guilty of a dukka¢éa, And the Bhikkhu in charge may take one good sleeping-place into his exclusive possession for the three months of the rainy, but not during the dry season.’</p>
+<p>3. Now at that time Bhikkhus who had taken charge of building operations left the place [or otherwise became incompetent in one or other of the twenty and three ways set out in the next paragraph *].</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘In case that occurs, O Bhikkhus, as soon.as he has taken charge, or before the building has been completed, let the office be given to another lest there should be loss to the Samgha. In case the building has been completed, O Bhikkhus, if he then leaves the place, it (the office and its privileges) is’ still his—if he then returns to the world, or dies, or admits that he is a sAmavera, or that he has abandoned the precepts, or that he has become guilty of an extreme offence, the Samgha<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">155</a></sup><sup id="fnref:p228-2"><a class="footnote-ref" href="#fn:p228-2">156</a></sup> becomes the owner'—if he then admits that he is med, or that his mind is unhinged, or that he is afflicted with bodily pain, or that he has been suspended for his refusal to acknowledge an offence, or to atone for an offence, or to renounce a sinful doctrine, it (the office and its privileges) is still his—if he then admits that he is a eunuch, or that he has furtively attached himself to the Samgha, or that he has gone over to the Titthiyas, or that he is an animal, or that he has murdered his mother, or his father, or an Arahat, or that he has violated a Bhikkhunt, or that he has caused a schism in the Samgha, or that he has shed (a Buddha’s) blood, or that he is an hermaphrodite, then the Samgha becomes the owner.’</p>
+<p>1. Now at that time the Bhikkhus made use elsewhere of beds which were appurtenances® to the Vihara of a certain lay-disciple (upAsaka). Then that up4saka murmured, &amp;c. They told the matter to the Blessed One. ‘Things appurtenant to one place are not, O Bhikkhus, to be used in another. Whosoever does So, shall be guilty of a dukka/a.’</p>
+<p>Now at that time the Bhikkhus, fearing to offend yr a if they took (things to sit upon) even into the<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">157</a></sup><sup id="fnref:p229-2"><a class="footnote-ref" href="#fn:p229-2">158</a></sup> Uposatha Hall, or the meeting-place, sat on the ground; and their legs and robes got soiled. They told the matter to the Blessed One. ‘I allow you, O Bhikkhus, to take things away for a certain time only*.’ Now at that time a large Vihara belonging to the Samgha went to ruin*. The Bhikkhus, fearing to offend, did not take the bedding in it away. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to take away things in order to save them from destruction.’</p>
+<p>1. Now at that time there was a very valuable rug, and a very valuable piece of cloth, among the bedding furniture belonging to the Samgha. They told this matter to the Blessed One®.</p>
+<p>‘I allow you, O Bhikkhus, to barter either of these things in order to increase the stock of legally permissible furniture 4.</p>
+<p>Now at that time the Samgha had received a<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">159</a></sup><sup id="fnref:p230-2"><a class="footnote-ref" href="#fn:p230-2">160</a></sup><sup id="fnref:p230-3"><a class="footnote-ref" href="#fn:p230-3">161</a></sup><sup id="fnref:p230-4"><a class="footnote-ref" href="#fn:p230-4">162</a></sup> bear-skin, and a #akkali' rug, and a folaka cloth *,</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow you, ‘O Bhikkhus, to ase them as mats to wipe your feet on*’</p>
+<p>1. Now at that time the Bhikkhus walked over the mats used for sleeping upon with unwashen i Oe Pn or wet feet, or with their sandals on; and the matting was soiled. They told these matters to the Blessed One. ‘You are not, O Bhikkhus, to do so. Whosoever does, shall be guilty of a dukkaZa‘,. 2. Now at that time the Bhikkhus spat on the<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">163</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">164</a></sup><sup id="fnref:p231-3"><a class="footnote-ref" href="#fn:p231-3">165</a></sup><sup id="fnref:p231-4"><a class="footnote-ref" href="#fn:p231-4">166</a></sup><sup id="fnref:p231-5"><a class="footnote-ref" href="#fn:p231-5">167</a></sup> They told this matter to the Blessed One. ‘You are not, O Bhikkhus, to do so. Whosoever does, shall be guilty ‘of a dukkafa. I allow, O Bhikkhus, the use of a spittoon.’ Now at that time the legs of the bedsteads and chairs made scratches on the newly prepared floor. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, to cover it up with floor-cloth.’ Now at that time the Bhikkhus leant up against the newly prepared walls*, and the colouring was spoilt. They told this'thing to the Blessed One. ‘You are not, O Bhikkhus, to do so. Whosoever does, shall be guilty of a dukkada._ I allow you, O Bhikkhus, the use of-a board to lean up against?’ The board scratched the floor at the bottom, and ruined the wall at the top. ‘IT allow you, O Bhikkhus, to cover it at the top and bottom with cloth.’ Now at that time, fearing to offend, they would not lie down on places over which it was permissible<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">168</a></sup><sup id="fnref:p232-2"><a class="footnote-ref" href="#fn:p232-2">169</a></sup><sup id="fnref:p232-3"><a class="footnote-ref" href="#fn:p232-3">170</a></sup> They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to lie down in such a place when you have spread something over it.’</p>
+<p>1. Now when the Blessed One had remained at A/avt as long as he thought fit, he set out on his journey towards Ragagaha. And proceeding straight on, he arrived in due course at Ragagaha. And there, at Ragagaha, the Blessed One stayed at the Ve/uvana in the Kalandaka Nivapa.</p>
+<p>Now at that time there was a scarcity of food at Ragagaha?. The people were unable to provide food for the (whole) Samgha; and they were desirous of providing food? (to be sent to the Vihara) for the use of a special Bhikkhu (designated by the donor) *, or for special Bhikkhus invited (by the donor in his own house) *, or for (single Bhikkhus) appointed by ticket (issued by the Samgha)®, or of providing food during a fortnight *, or on Uposatha<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">171</a></sup><sup id="fnref:p233-2"><a class="footnote-ref" href="#fn:p233-2">172</a></sup><sup id="fnref:p233-3"><a class="footnote-ref" href="#fn:p233-3">173</a></sup><sup id="fnref:p233-4"><a class="footnote-ref" href="#fn:p233-4">174</a></sup><sup id="fnref:p233-5"><a class="footnote-ref" href="#fn:p233-5">175</a></sup> days (that is, on the last days of each fortnight) or on the first days of each fortnight. They told this matter to the Blessed One. ‘I allow you, O Bhikkhus, each of three ways of obtaining food.’</p>
+<p>Now at that time the X/abbaggiya Bhikkhus having received good food for themselves, gave over the worse food (which they had also received) to the other Bhikkhus. They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to appoint as apportioner of rations! a Bhikkhu who is possessed of the following five qualifications—(&amp;c., as in IV, 9, down to the end of the Kammavé#a),’</p>
+<p>Now the Bhikkhus who were apportioners of rations, thought : ‘ How then are the rations to be apportioned ?’</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to apportion them by arranging the food in small heaps, and fastening tickets or marks upon them *,’</p>
+<p>2. Now at that time the Samgha had no dis- (‘ Pali Handbook,’ p. 165), in interpreting the passage at Mahavagga I, 30, 4, take this to mean a feast given on the eighth day of the month, But paksha is the half-month. The expression much more probably means, therefore, to provide food either during the whole of a half-month for one or more specially invited Bhikkhus, or for a larger number on any one day of the half-month to be chosen by the Samgha.<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">176</a></sup> tributor of lodging-places—no overseer of storesno receiver of robes—no distributor of robes, of congey, or of fruits—and no distributor of dry foods, and through not being distributed it went bad.</p>
+<p>They told each of these matters! to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to appoint as distributor of lodging-places, &amp;c., a Bhikkhu who has (&amp;c., as in § 1, down to the end of the KammavaAé, inserting throughout the appropriate variations in the fifth qualification).</p>
+<p>3. Now at that time articles of trifling value had accumulated in the storehouse of the Samgha.</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to appoint as disposer of trifles a Bhikkhu who has (&amp;c., as before, down to the end of the Kammavaé#4). Each separate needle, and pair of scissors, and pair of sandals, and girdle, and pair of braces, and filtering cloth, and regulation strainer *, and plait *, and half-plait *, and gusset*, and half-gusset®, and binding‘, and braiding‘, is to be given away. If the Samgha has any ghee, or oil, or honey, or molasses, he is to give it away for personal consumption only, and if it be wanted,<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">177</a></sup><sup id="fnref:p235-2"><a class="footnote-ref" href="#fn:p235-2">178</a></sup><sup id="fnref:p235-3"><a class="footnote-ref" href="#fn:p235-3">179</a></sup><sup id="fnref:p235-4"><a class="footnote-ref" href="#fn:p235-4">180</a></sup></p>
+<p>Now at that time the Samgha had no receiver of under-garments', or of bowls,—no superintendent. of those who kept the grounds in order (the Aramikas), and the Aramikas not being looked after, the necessary work was not done,—no superintendent of simameras, and the simazeras not being looked after did not perform their duties. They told each of these matters to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to appoint as receiver of under-garments, &amp;c., a Bhikkhu who-has (&amp;c., as before, down to the end of the Kammavéaéa).’</p>
+<p>End of the Sixth Khandhaka, on Sleeping</p>
+<p>Arrangements, &amp;c.<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">181</a></sup></p>
+<p><em>Scan pages 170–236 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East_Vol._XX:_Vinaya_Te.../nid=2565614">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p170-1">
+<p>Our readers will have noticed that the phrase at the beginning of each Khandhaka is ‘the Blessed Buddha,’ and not merely ‘ the Blessed One.’ It recurs besides only in the constantly-repeated paragraph ‘The Blessed Buddha rebuked them, saying, &amp;c.’ (see, for instance, Kullavagga L, 1, 2, where the connection is given in full). ‘&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-2">
+<p>Compare the note on Mahfvagga III, 1, 1. - * So also Mahavagga I, 23, 2, and frequently in the Suttas.&#160;<a class="footnote-backref" href="#fnref:p170-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>So also of Bimbisfra in the Gataka Commentary, I, 66.&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-2">
+<p>Buddhaghosa’s note on these pafi#a len&amp;ni has already been given in our note above, Mahfvagga I, 30, 4.&#160;<a class="footnote-backref" href="#fnref:p171-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>See, for instance, Mah&amp;vagga VI, 30, or Xullavagga V, 27. [Skt.]— hay eee&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-2">
+<p>Literally, ‘establish’ [Skt.]&#160;<a class="footnote-backref" href="#fnref:p172-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-3">
+<p>This formula of dedication has been constantly found in rockinscriptions in India and Ceylon over the ancient cave-dwellings of Buddhict hermits. See Rh. D. in the ‘Indian Antiquary’ -for May, 1872. Me&#160;<a class="footnote-backref" href="#fnref:p172-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-4">
+<p>The following verses recur below at VI, 9, 2; and also in that connection in the Gataka Commentary, I, 93.&#160;<a class="footnote-backref" href="#fnref:p172-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>‘This verse forms the subject of one of the ‘Questions of Milinda’ (ed. Trenckner, p. 211).&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-2">
+<p>The above verses may have stood originally in a different context from that in which they have been handed down, as the opening phrase sitam pasihanti would be more intelligible if the word vihfro occurred in the immediately preceding clause.&#160;<a class="footnote-backref" href="#fnref:p173-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-3">
+<p>Kavi/a. This is the special word for door. Dv4ra often roughly translated door, is not really ‘door,’ but * door-’ or ‘ gateway,’ with special reference to the aperture and not to that by which the aperture could be closed. The latter word is also&#160;<a class="footnote-backref" href="#fnref:p173-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>On this and the following details, compare V, 14, 3, and the ie ties notes there. Don,, ? Thaktyanti: literally, ‘covere’, or stopped, up. The same word is used at Kullavagga VIII, r, 5, of closing up the lattices mentioned in the next section (VI, 2, 2). sateen on gy</p>
+<p>{20} M “doUgghasetvé, an expression used in VITI,'1, 1 of undoing the bolt (gha/ik&amp;) just referred to. state,&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>Yantakam sG4ikam, which ig the only expression here used which has uot already occurred above at V, 14,3. Buddhaghosa says, Yantaka-st#ikan ti ettha yam yam ganfti tam tam yantakam! Tassa vivara-stitikam kufitikam katum vashati.&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-2">
+<p>See the note at V, 14, 3. ' }&#160;<a class="footnote-backref" href="#fnref:p175-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-3">
+<p>Wedik&amp;-vatapAnam nfima hetiye vedikA-sadisam (B.). See ‘our note on vedika above, V, 14; 2. . These windows or lattices are mentioned in Xullavagga VIII,*1, 5 ; Mahavagga I, 25, 18.&#160;<a class="footnote-backref" href="#fnref:p175-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-4">
+<p>Gala-vatapinam nima’gilaka-baddhaw (B.). Gélam, _ litesally «net; is given’ as. a word for “window? at” Abhidhdnappadipika, verse 216, The expression probably corresponds to ‘our ‘lattive,? and doesnot mean that an’ actual net was! used.&#160;<a class="footnote-backref" href="#fnref:p175-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-5">
+<p>SalAka-vatepAnay’ data thambhaka-vatdpinam (B.).° Pos-</p>
+<p>th Ton house) 4, sibly this means with slips of wood arranged horizontally as in our venetian blinds.&#160;<a class="footnote-backref" href="#fnref:p175-5" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>Vagguliyo. This habit of the bat and its harmlessness are referred to in Milinda Pawha, p. 404. Compare the Sanskrit valgulf. —&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-2">
+<p>Kakkalikan ti. Ettha Aolaka-pada-puitianam bandhitum anuginamf ti attho (B.). The word éakkali occurs below, VI, 19, probably in the sense here meant. ? Vatap4na-bhist ti vatapana-patnanena bhisim katva bandhitum anugindmf ti attho (B.). Probably like the sand-bags used in England to keep out draughts. On the use of the word in other connections, see our note on Mahfvagga VIII, 13, 1, and the Old Commentary on Paéittiya XIV (where five kinds are named) with the Kankh4-vitaran? on the last passage quoted by Minayeff, p. 86,&#160;<a class="footnote-backref" href="#fnref:p176-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-3">
+<p>Midhim. See the note on V, 9, 4. Native huts in Ceylon always have such solid benches (of brick or mud covered with plaster) built up against the wall under the verandah: and they are commonly used as sleeping-places for the unmarried males&#160;<a class="footnote-backref" href="#fnref:p176-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>Masfrako, on which Buddhaghosa says nothing here; but on the Old Commentary to the r4th P&amp;sittiya, where all the four words in this paragraph also occur, he has the following note (see Minayeff, p. 68): Masdrako ti mafiAa-pAde viggAitva tattha afaniyo pavesetva kato—just the opposite therefore of ahaksapadako below. On a/ani, compare our note to the 87th Pasittiya. The four names recur, of chairs onlj, in the Old Commentary on the 87th and 88th P4éittiyas.</p>
+<p>a er we ee eee.&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-2">
+<p>Buddhaghosa, loc. cit., says, Bundikabaddho ti asanthi mafika-pide damsipetva pallahka-samkhepena kato, The first word, bundika, may mean a small bolt.&#160;<a class="footnote-backref" href="#fnref:p177-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-3">
+<p>Kulfra-padako ti assa-mendidinam pfda-sadischi pidakehi kato: yo va pana koéi vahka-padako ayam kulira-padako (B. loc. cit.) A bedstead or chair with curved or carved legs, especially</p>
+<p>Bod [Skt.] ge. Og ne ae ee eed See when carved to represent animals’ feet. Kulfra is a crab.&#160;<a class="footnote-backref" href="#fnref:p177-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-4">
+<p>Ahaksa-padakoti. Ayam pana Shakka-padako nima majito ange vigghitva kato hotiti evam parato piliyam yeva vutto. Tasma a/aniyo vigghitva tattha pida-sikbam pavesetva upari aim datva kata-mafito Shaska-pidako ti veditabbo (B. loc. cit.). This is in agreement with the Old Commentary on the 18th P4éittiya in which this word already occurs. Compare fhadééa in the Ayaranga Sfya II, 1, 1, 2, II, 1, 10, 6.</p>
+<p>iote&#160;<a class="footnote-backref" href="#fnref:p177-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>Asandiko. Buddhaghosa says, Asandako (sic) ti £aturassapivham vukkati, An dsandi (cushioned chair) is forbidden at Mahavagga V, 10, 4..&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-2">
+<p>Ukkakam pi fsandikan ti Vatanato ekato-bhigena dighapiéram eva hi a/hangula-padakam va//ati (B.).&#160;<a class="footnote-backref" href="#fnref:p178-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-3">
+<p>Sattango n4ma tisu disfisu apassayam katva maftéo (B.). On apassayam, compare note 9.&#160;<a class="footnote-backref" href="#fnref:p178-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-4">
+<p>Ukkako pisattango. Compare note 2.&#160;<a class="footnote-backref" href="#fnref:p178-4" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-5">
+<p>Bhadda-pi/Aan ti velta-mayam pitham vuttati (B.). We follow Bohtlingk-Roth sub voce bhadra- pivha.&#160;<a class="footnote-backref" href="#fnref:p178-5" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-6">
+<p>Ptvhiké ti pilotika-baddham pitham eva (B.). Childers says ‘bench, stool.’ Compare Sanskrit pi/Aaka (in the addenda to the Petersburg Dictionary).&#160;<a class="footnote-backref" href="#fnref:p178-6" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-7">
+<p>E/aka-pidaka-pi/ham nama diru-pa/ikaya upari pdde fhapetv&amp; bhogana-phalakam viya kata-piviam vukékati (B.).&#160;<a class="footnote-backref" href="#fnref:p178-7" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-8">
+<p>Rma/aka-van/ika-pt/sam néma dma/akikdrena yogitam bahu-pida-pt/iam (B.). Compare talavan/a at V, 22, 2, and tila-van/aka at V, 29, 4- *Phalakam. Compare apassena-phalakam at Mahavagga I, 25, 12, and below, Kullavagga VI, 20, 2. [Skt.] Kokkham nama vikamayam va usiramayam vai mufgamayam vi babbagamayam va anto samvethetva. baddham hoti, says the Old Commentary on the r4th Pasittiya. Buddhaghosa gives here the same explanation, omitting vika.&#160;<a class="footnote-backref" href="#fnref:p178-8" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>Compare the 8th X@la Sila (Rh. D.’s ‘Buddhist Suttas,’ p- rgz).&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-2">
+<p>Compare Xullavagga V, 6.&#160;<a class="footnote-backref" href="#fnref:p179-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-3">
+<p>Mafika-pa/ipadakam mentioned in Mahavagga I, 2g, 16.&#160;<a class="footnote-backref" href="#fnref:p179-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-4">
+<p>Pavedhenti. The reading is doubtful, but the suggestion at p. 321 of the 4ext must be withdrawn, still enjoy the pleasures of the world.’&#160;<a class="footnote-backref" href="#fnref:p179-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>Avthapadakam vetum, Buddhaghosa says nothing, either here or at Mahf&amp;vagga VIII, 21, where the word also occurs. Athapada-thapana at Gataka II, 5, 14, is a mode of dressing the hair, probably in broad plaits crossing each other so as to re-semble the squares of a chess F&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-2">
+<p>Or ‘rug!’ KXilimika ti nama parikammakataya bhOmiya Khavi-samrakkhanatthaya attharanam vukkati (B.). It is probably the same word as, or connected with, Aimilik&amp;, used by Buddhaghosa in note 5 on Mahivagga VI, x, 5, and explained by him (in Minayeff, p. 87, line 5) as tala-pannadihi kata. Both words are possibly diminutives of Aola, and it is not im-- probable that the reading should be Ailimik4 in both cases, a8 Buddhaghosa so spells the word again in his note below on VI, 2, 7:&#160;<a class="footnote-backref" href="#fnref:p180-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-3">
+<p>Thlika. This is undoubtedly what is meant to be forbidden in [Skt.] 5 of the Maggéima Sila, although Grimblot, ‘ Sept Suttas Palis,’ p. 9, reads kulikam, See Mahavagga V, 10, 4-&#160;<a class="footnote-backref" href="#fnref:p180-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-4">
+<p>Compare IV, 4, 4 VIII, 1, 3, where such pillows are mentioned among the ordinary belongings of a Vih4ra. The present rule is repeated below in VI, 14..&#160;<a class="footnote-backref" href="#fnref:p180-4" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>Buddhaghosa says here mafi#a-bhisim pt/he samharantt ti mefida-pi/he attharanti attharanatthiya harantt ti yuggati (B.), On this use of samharati compare above, V, ri, y.&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>Khavim; but perhaps not necessarily of leather. See the commencement of this section, *So that the coverings would be useless for other purposes. The P&amp;li word is positum, which Buddhaghosa explains thushesitun ti (so the Berlin MS.) raganena va haliddhfya va upari pusitfini ditum. The word is evidently connected not with the root push, bat with the roots pr/sh and prush, ‘to be- ‘spatter ;’ and is the same as phositun at Mahfvagga VI, 14, 5, which is probably the better reading of the two. ‘Bhatti-kammem. The meaning is doubtful, because the reading isuncertain. Buddhaghosa says, Bhitti-kamman ti (sic) bbisi-AAaviya upari bhitti-kammam. The word is probably ° analogous in formation to our English ‘ patchwork,’ though the ‘patches’ are not of pieces of different coloured stuffs, but of bits of different colour spread over the same stuff, and whatever its meaning, it is probably the same word as bhati-kamma at V, 9; 2.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-2">
+<p>Again both reading and interpretation are open to question. ‘Hattha-bhittin ti pafidahgula-bhittim is all that Buddhaghosa trees) or of paste 4.’ says; and we have followed in our translation the reading of the Sinhalese MS. (see p. 321 of the edition of the text), which brings the word into connection with’ the preceding. phrase.&#160;<a class="footnote-backref" href="#fnref:p182-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>See V, 11, 6, where all these words recur. *Panikfya. Buddhaghosa says nothing.&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-2">
+<p>Ikk4sa, on which we have nothing to add to Buddhaghosa’s ‘note at p. 321 of the edition of the text. It recurs below again in this section,&#160;<a class="footnote-backref" href="#fnref:p183-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-3">
+<p>Pistha-maddan ti pi/tha-khalam (B.). Compare the Sanskrit mrfd.&#160;<a class="footnote-backref" href="#fnref:p183-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>Kundaka-mattikan ti kundaka-missaka-mattikam (B.). Compare kuadaka-ptivam in the Gataka Commentary I, 423 (cakes made of flour mixed with this powder).&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-2">
+<p>Sdsapa-kué/an ti sasapa-pi/fham. The word has occurred already at Mahavagga VI, 14, 5, where the reading is ku//a instead of kudda given in the text here. The latter should be altered in accordance with that passage, and with Buddhaghosa wareryornyra + here.&#160;<a class="footnote-backref" href="#fnref:p184-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-3">
+<p>Sittha-telakan ti vilina-madhu-sitthakam (B.). It is mentioned as used for hair-oil at Xullavagga V, 2, 3.&#160;<a class="footnote-backref" href="#fnref:p184-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-4">
+<p>Adkussannam hott? ti bindum bindum hutv4 ti//Aati, says Buddhaghosa.&#160;<a class="footnote-backref" href="#fnref:p184-4" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-5">
+<p>Kolakena paksuddharitum. Buddhaghosa says paséuttharitun ti mufditum; but compare for the right form V, 17, 'f. ? Gandu-mattikan ti gandupp&amp;da-githa-mattikam (B.).&#160;<a class="footnote-backref" href="#fnref:p184-5" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>Kasfvan ti Amalaka-hari/akinam kasivam (B.). Compare Mahfvagga VI, 4.&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-2">
+<p>Pasibhana-Aittam, The Bhikkhunis were forbidden by the 41st Patittiya of the Bhikkhunf-vibhaiga to go and see such paintings. (Sutta-vibhahga H, 298, where a picture gallery, Xittfig&amp;ra, belonging to King Pasenadi of Kosala, is mentioned.) We, are not quite sure of the connotation of the term, which appears to imply some reproach. Perhaps it means ‘ suggestive.’ Figures as such were not forbidden; and remains of statues and bas reliefs erected in the Vih4ras, illustrative of every-day life, have been found ‘in great numbers. In the introductory story to the 26th Pakittiya it certainly means ‘ indecent.’ bers on an upper [Skt.]&#160;<a class="footnote-backref" href="#fnref:p185-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>All these words occur above at V, II, 6, and V, 14, 4. The meaning of the two last is very doubtful. Perhaps it is intended that these should occupy the space on the walls instead of any ornamentation.&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-2">
+<p>Alakamandé, literally, ‘like Kuvera’s city in heaven.’ Buddhaghosa tells us why. A/akamandé ti ekahgana manussabhikinnt. Akinna-yakkh4, corresponding to this last word, recurs in the standing description of A/akamanda at Mahé-parinibbana citi tis on ta ate ee Me ee es Sutta V, 43 = Maha Sudassana Sutta I, 3. The name of the city is spelt in both those passages with 7 not 1.&#160;<a class="footnote-backref" href="#fnref:p186-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-3">
+<p>Sivika-gabbho ti Aaturassa-gabbho says Buddhaghosa.&#160;<a class="footnote-backref" href="#fnref:p186-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-4">
+<p>N&amp;lika-gabbho ti vitth@rato dviguaa-tigun-Ayamo dighagabbho (B.). That na/ika is used like n&amp;/i for a bushel measure follows from a comparison of GAtaka I, 124, last lines, with I, 126, line 3.&#160;<a class="footnote-backref" href="#fnref:p186-4" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-5">
+<p>Hammiya-gabbho ti akasa-tale kufigira-gabbho mudanda- PS eee ee kkhadana-gabbho va (B.). Compare our note on Mahivagga I, 89, 4.&#160;<a class="footnote-backref" href="#fnref:p186-5" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>There is a similar injunction at V, 14, 3, with respect to fire-places in bath-rooms.&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-2">
+<p>Kulanka-padakam. See Buddhaghosa’s note at p. 321 of the edition of the text. The remedy here is different from that provided in the similar case, at V, 14, 3, with respect to bathhouses,&#160;<a class="footnote-backref" href="#fnref:p187-2" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-3">
+<p>On the use of ovassati compare V, 16, 1, and VIII, 3, 3.&#160;<a class="footnote-backref" href="#fnref:p187-3" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-4">
+<p>Paritténa-ki/ikan ti tassa paritiinattham kiAkam is‘all that Buddhaghosa says, Compare the end of [Skt.] g. °&#160;<a class="footnote-backref" href="#fnref:p187-4" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-5">
+<p>Uddha-sudhan ti vatthaka-gomayena 4a kharikfya ha [Skt.] dhim maddita-mattikam (B.).&#160;<a class="footnote-backref" href="#fnref:p187-5" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-6">
+<p>Vissaram akfsi. See the note on Xullavagga VIII, x, 1, where the whole incident is similar,&#160;<a class="footnote-backref" href="#fnref:p187-6" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>The use of these has been already referred to at V, 9, 5-&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-2">
+<p>These have already been allowed in Xullavagga V, 11, 6, and V, 14,3. The license under the present rule extends only to their usé'‘im Vih4ras.&#160;<a class="footnote-backref" href="#fnref:p188-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-3">
+<p>Apafissarané, which must have some special, technical, *meanipg unknown, to ys, Buddhaghosa says nothing. . ee Rlindo. nama pamukham vuséati (B.). Compare Abhidhanappadipika, verse 218.&#160;<a class="footnote-backref" href="#fnref:p188-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-4">
+<p>Paghanam nama yam) nikkhamanta 4a pavisant&amp; 4a padehi hananti.. Tassa vihfra-dvare ubhato ku/fam (?) niharitva katapadesass’ etam adhivakanam.' Paghanan ti pi vuékati (B.). ‘if Pakuéfan’ ti omagghe-gabbhassa’’samanta pariyagéro vushati. Paku/an ti pi p&amp;sho (B.).&#160;<a class="footnote-backref" href="#fnref:p188-4" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-5">
+<p>Oisarako:ti-angAndake! vibare vamsam datvi tato dandake&#160;<a class="footnote-backref" href="#fnref:p188-5" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>Samsarana-ki/iko nfma fakkala-yutto kifko (B.). Xakkala should be compared with Aakkhalik&amp; at VI, 2, 2, and kakkhali at VI, ro.&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-2">
+<p>Uggh&amp;/ana-kisiko, on which Buddhaghosa says nothing.&#160;<a class="footnote-backref" href="#fnref:p189-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-1">
+<p>Kofs‘haka. See our note above on V, 14, 4, a8 to the various ‘allied meanings of this word. Perhaps ‘gateway’ should be chosen as the rendering here, as it clearly must he in the closely allied passage in the next section but one [Skt.] 10). As the chamber supposed always to be built over the gateway could be used as a store-room, the difference is not very essential.&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-2">
+<p>The whole as above in V, 14, 3, where see the note.;&#160;<a class="footnote-backref" href="#fnref:p190-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-3">
+<p>Uklapo. On this use of the word.compare Xullavagga VIII,1, 3.</p>
+<p>[20] N&#160;<a class="footnote-backref" href="#fnref:p190-3" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>Uparope. Compare Uparopaka at Gataka II, 345.&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-2">
+<p>Apesiyam. See p. 321 of the edition of the text, reading of course kanshaka.&#160;<a class="footnote-backref" href="#fnref:p191-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-3">
+<p>Akkav4/a, on which Buddhaghosa says nothing. A kind of dress made from the stalks of the akka plant is mentioned in Mahfvagga VIII, 28, 2.&#160;<a class="footnote-backref" href="#fnref:p191-3" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-4">
+<p>Tosaza, which is the ornamental erection over a gateway of which such excellent examples in stone have been found at the Sanchi and Bharhut Topes. *»The exact meaning of the word Pas&amp;da at the time when this&#160;<a class="footnote-backref" href="#fnref:p191-4" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>Uttari-bhangam. Childers sub voce uttari is in doubt what the meaning of this phrase is. It is no longer uncertain that the word means ‘delicacy’ of some sort, Whether the term.was more&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>Yes, it was “the Buddha” that I said,’ precise, and denoted some particular delicacy or not, is still doubtful. Compare the passages quoted in our note above on Mahavagga VI, 14, 3 (adding Gataka I, 186, and KXullavagga IV, 4, 5, VIII, 4, 4), which show that it was eaten with boiled rice or cong; &amp; mentioned along with ghee and oil; and could be made from the flesh (or other parts) of a sucking-pig. If it were not for the latter circumstance (Gataka I, 197) it might well be pickles or chutney.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>«Much more so with the reality’ is to be understood. Compare Mah4-parinibbana Sutta VI, 63 (at the end).&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-2">
+<p>On this rendering of Samm4-sambuddham, see Rh. D.’s ‘Hibbert Lectures,’ pp. 145-147-&#160;<a class="footnote-backref" href="#fnref:p194-2" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-3">
+<p>Assatari. Compare vadshatarf at Mahfvagga V, 9, 1, 3- The word recurs below at VII, 2, 5-&#160;<a class="footnote-backref" href="#fnref:p194-3" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>Brahmano parinibbuto, To translate the first of these words by ‘Brahman’ would mislead English readers. It is constantly used in early Buddhist texts for Arahat. On the use of parinibbuto not in the sense of ‘ dead,’ but of a living man in the sense of ‘spiritually free,’ compare Dhammapada, verse 89; Sutta Nipfta Il, 13, 1, 12, Ill, 12, 353 and Mah4-parinibbana Sutta IV, 3.&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-1">
+<p>Nirfipadhi, ie. free from Kama, Kilesa, and Kamma.&#160;<a class="footnote-backref" href="#fnref:p196-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-2">
+<p>Sabb4 Asattiyo Aketva. Having cut or broken all the fsatti’s (from the root safig, to hang), the things which hang on to and burden a man in his spiritual progress. Compare the figure of speech at Gataka I, 5 (asattam kunapam khaddetva). Buddhaghosa says sabba Asattiyo khetva ti .... hadaye daratham . fitte kilesa-daratham ginetva.&#160;<a class="footnote-backref" href="#fnref:p196-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-3">
+<p>Vineyya and appuya are no doubt gerunds. In a cogresponding passage of the Anguttara Nikaya the Phayre MS. reads appeyya, which smoothes over @ difficulty at the expense of the better reading.&#160;<a class="footnote-backref" href="#fnref:p196-3" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-4">
+<p>The following section is in identical terms with Mah4vagga I, 4, 5» 10, V, 1, 9, 10, VI, 26, 8. 9.&#160;<a class="footnote-backref" href="#fnref:p196-4" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>Veyydyikam formed from vyaya, expenditure. Veyy4yikan ti vayakaranam votéati (B.).&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-2">
+<p>Ragagahako negamo. This person has been already mentioned, and there also in intimate connection with the Sesthi of Ragagaha, in the Mahfvagga VIII, 1, 2, 16, It is tolerably clear from the connection that this is no ordinary citizen, but one holding a distinct and semi-official position. In this respect the word is an exact parallel to its neighbour the Se//i. For instances of the word in its more general sense, see Kattayana (ed. Senart), p. 219, and Dassivamsa III, 3.&#160;<a class="footnote-backref" href="#fnref:p198-2" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>Compare the note on Mahfvagga I, 8, 4.&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-2">
+<p>Afifiatam bhagavé afifiatam sugata ti. The first word is the standing expression used when the Buddha or a Thera has signified a request, not in so many words, but in some phrase from which the request may be implied, and the person addressed desires to express that he has perceived the intended implication. yom: Dipavamsa XIV, 65, XV, 5.&#160;<a class="footnote-backref" href="#fnref:p199-2" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-3">
+<p>Adeyyavaso ti tassa vatanam babugana manetabbam majifiantt ti attho (B.). In Puggala III, 11, we have the phrase tassa vakanam &amp;dheyyam gakkhati, which the commentary explains by hadaye &amp;dhatabbam /hapitabbam.&#160;<a class="footnote-backref" href="#fnref:p199-3" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>No, O householder, there was no bargain meant *’&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-2">
+<p>The following speech is identical with that put into Bimbiséra’s mouth on choosing the Ve/uvana, above Mah&amp;vagga I, 22, 16, 17. ? Viganavatam, of which neither the reading nor the meaning is certain. See the various forms given from the commentaries in the notes on the text of the passage in the Mah&amp;vagga, loc. cit.&#160;<a class="footnote-backref" href="#fnref:p200-2" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-3">
+<p>Na gahito: literally, ‘it is not taken.’ ee ? It is evident from the illustration of this story on a bas relief at the Bharhut Tope that these pieces of money were supposed to be square, not round. See Cunningham’s ‘The StQpa of Bharhut,’ Plate No. LVII and pp. 84-86. ? Na orakam bhavissati. Compare Mahivagga I, 9, 1, and the commencement of our next chapter below. The idiom recurs in VII, 3; 3-&#160;<a class="footnote-backref" href="#fnref:p200-3" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>The following phrase is identical with that put into the mouth of Ananda, at Mahavagga VI, 36, 3, with respect to Roga the Malla, In the text here there is a slight misprint; the full-stop after #&amp;tamanusso should be struck out.&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-1">
+<p>With the following list should be compared the list of things that laymen build for themselves given in Mahivagga III, 5, 7-&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-2">
+<p>Kappiya-kusiyo. See Mahavagga VI, 33- . Udapana-silayo. See above, V, 16, 2.&#160;<a class="footnote-backref" href="#fnref:p202-2" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-3">
+<p>Mandape. See Mahavagga VIII, 7, 1; and above, Xullavagga VI, 3, 7-&#160;<a class="footnote-backref" href="#fnref:p202-3" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-4">
+<p>Navakammam karonti. This idiom always connotes printer ae NOE eee buildings for the use of the Order. See the passages quoted in our note on Xullavagga I, 18, 1. If the buildings were for the Bhikkhus, then a Bhikkhu, if for the Bhikkhunts, then a Bhikkhunf, was appointed to superintend the works in order to ensure the&#160;<a class="footnote-backref" href="#fnref:p202-4" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>Khandan ti bhinnokdso: phullan ti phalitokaso (B.). The expression recurs below at VI, 17, 1.&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-2">
+<p>The incident related in the following chapter is identical with the 37th GAtaka (including the Introductory Story there given) already translated by Rh. D. in the ‘Buddhist Birth Stories,” Pp. 310-314.&#160;<a class="footnote-backref" href="#fnref:p204-2" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>On this mention of gahapati as the name of a caste or rank, compare the passage in the Tevigga Sutta I, 47 = SAmajifiaphala Sutta, p. 133 (translated by Rh. D. in ‘Buddhist Suttas from the Pali,’ S. B. E. vol. xi, p. 187), where the word is opposed to afifiatarasmim kule passagito.&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-2">
+<p>Dhamma is here possibly already used in the special sense to which the term Abhidhamma was afterwards applied. So Punna, who in the Anguttara Nikaya I, 14, is called the chief of the expounders of the Dhamma (compare Dipavamsa IV, 4), says of himself in the Apadana abhidhammanayafifio ‘ham.&#160;<a class="footnote-backref" href="#fnref:p206-2" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-3">
+<p>Teviggo. See Rh. D.’s remarks in ‘Buddhist Suttas,’ pp. 161, 162,&#160;<a class="footnote-backref" href="#fnref:p206-3" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-4">
+<p>This list contains one or two terms which are omitted in the Gitaka introduction.&#160;<a class="footnote-backref" href="#fnref:p206-4" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-5">
+<p>These terms recur at Mahivagga I, 25, 6.</p>
+<p>Taq] O° . a? a) ee&#160;<a class="footnote-backref" href="#fnref:p206-5" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p207-1">
+<p>Tittiriyam brahmatariyam. It is quite possible that a</p>
+<p>Oe it ee covert sarcasm is here intended to be understood against the Taittirlya Brahmans,&#160;<a class="footnote-backref" href="#fnref:p207-1" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-1">
+<p>Tam sobhetha yam.... On this idiom compare Mahivagga X, 2, 20.</p>
+<p>Compare chapter 7 and also chapter 12. It would seem from these passages that the prohibition to reserve exclusively according to seniority the use of prdperty belonging to the whole Samgha was held to imply that the temporary use of it was to go accord- — a ee ing to seniority. Compare X, 18.&#160;<a class="footnote-backref" href="#fnref:p208-1" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-2">
+<p>See Kullavagga X, 3.&#160;<a class="footnote-backref" href="#fnref:p208-2" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-3">
+<p>Compare Mahivagga I, 61, 2.&#160;<a class="footnote-backref" href="#fnref:p208-3" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-4">
+<p>See Xullavagga LI, 1, 2.&#160;<a class="footnote-backref" href="#fnref:p208-4" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>See Xullavagga III, 14,</p>
+<p>eet&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p210-1">
+<p>These are Nos. 1, 2, and 7 in the list just referred to, and may be kept if treated in the way laid down in VI, 14, 2 below.&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 115 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p210-2">
+<p>This rule has already occurred in identical terms at Mahavagga V, 11. Probably both here and there the word such, which we have here added in brackets, is to be understood.&#160;<a class="footnote-backref" href="#fnref:p210-2" title="Jump back to footnote 116 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-1">
+<p>The usual terms are here followed throughout: see, for instance, above, VI, 4, 6, 7.&#160;<a class="footnote-backref" href="#fnref:p211-1" title="Jump back to footnote 117 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-2">
+<p>That is ‘of all the world.’ See our note above on Mahavagga VIII, 27, 5, where the phrase has already occurred.&#160;<a class="footnote-backref" href="#fnref:p211-2" title="Jump back to footnote 118 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-3">
+<p>The verses are quoted in the account of An&amp;tha Pindika’s gift given in the Gitaka commentary (Fausbéll I, 93; Rh. D,’s ‘ Bud-- dhist Birth Stories,’ I, 131).&#160;<a class="footnote-backref" href="#fnref:p211-3" title="Jump back to footnote 119 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-4">
+<p>Anantarikam; perhaps ‘the Bhikkhu (who happened to be)&#160;<a class="footnote-backref" href="#fnref:p211-4" title="Jump back to footnote 120 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>Compare the rule for Bhikkhunis at X, 18.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 121 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>Lesakappeng ti appakena sts4bAdh4ditnattena (B.).&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 122 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-2">
+<p>The story in this section forms also the introductory story to the 17th P&amp;éittiya.&#160;<a class="footnote-backref" href="#fnref:p213-2" title="Jump back to footnote 123 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-3">
+<p>Pakkantimam; perhaps ‘in the border-country.’ Compare paskantam nagaram, a frontier fort at Dhammapada, p. 56.&#160;<a class="footnote-backref" href="#fnref:p213-3" title="Jump back to footnote 124 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>Agametha yava, Compare the introductory story to the 46th P&amp;tittiya.&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 125 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>That is, under the r7th P4tittiya.&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 126 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-2">
+<p>Senfsanam gahetum. Buddhaghosa has nothing on this idiom, but its meaning is sufficiently clear from the connection.&#160;<a class="footnote-backref" href="#fnref:p215-2" title="Jump back to footnote 127 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-3">
+<p>Seyyaggena gahetum. Buddhaghosa has no special explanation of agga here, but in his explanation of the passage says that this is to be so done that each Bhikkhu receives room for a couch (mafikas‘hanam), Agga must here be agra, to which Bdhtlingk-Roth give, from Indian lexicographers, the subsidiary meaning of ‘ multitude.’ So below in XII, 1, 1, the Vaggiputtakas divide money amongst themselves bhikkhu-aggena, ‘according to the- number of the Bhikkhus.’' Seyy4 is here used in the same meaning as that in which senfsana is used throughout the rest of this chapter and the next, See VIII, 1, 4.&#160;<a class="footnote-backref" href="#fnref:p215-3" title="Jump back to footnote 128 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-4">
+<p>Ussdiyimsu. Buddhaghosa says ussdrayimsi ti. maé-&#160;<a class="footnote-backref" href="#fnref:p215-4" title="Jump back to footnote 129 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>The relation of the Vihara to the Pariveva is here curious. In the later language parivena means ‘cells.’ Here it evidently includes several viharas,&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 130 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-2">
+<p>Anubh4gan ti puna aparam pi bhigam datum (B.).&#160;<a class="footnote-backref" href="#fnref:p216-2" title="Jump back to footnote 131 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-3">
+<p>Na ak4mé is used here in a sense precisely parallel to that in which it occurs at Mahavagga VII, 24, 4. See the passages</p>
+<p>in our note there.&#160;<a class="footnote-backref" href="#fnref:p216-3" title="Jump back to footnote 132 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-4">
+<p>Nisstme fAitassa. See on this phrase above, Mahavagga VII, 1, 5, and VIII, 2, 3. It is repeated below, VI,.17, 2&#160;<a class="footnote-backref" href="#fnref:p216-4" title="Jump back to footnote 133 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-1">
+<p>These first two dates are the days on which the earlier and the later Vassa begins. See Mah4vagga III, z.&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 134 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>These are the acts which render a Bhikkhu liable to the Tagganiya Kamma. See Xullavagga I, 1, 1.&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 135 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-2">
+<p>That is, by taking a lodging here you ipso facto renounced giving instruction, to sit on a seat of equal height, or higher, out of reverence for the law; and a senior Bhikkhu, when receiving instruction, to sit on a seat your right to a lodging there, and by taking one there you ipso facto renounced your right to get one here.&#160;<a class="footnote-backref" href="#fnref:p218-2" title="Jump back to footnote 136 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-1">
+<p>Compare the fifteen rules of a similar character, Sekhiyas 57- 42, and especially No. 69. [Skt.] Onlookers apparently, not strictly learners. On the force of pafimfneti, compare the Bhikkhunf-vibhahga, Paragika I, 1, and GAtaka II, 423.&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 137 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-1">
+<p>Hatthi-nakhakam, ‘supported on the frontal globes (kumbhe) of elephants,’ says Buddhaghosa.&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 138 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-2">
+<p>On the meaning of paribhoga here compare VI, 18, 1. The doubt here expressed is curious, as a storeyed building (pasdda) is one of the five kinds of abodes (lenfni) specially sanctioned by Mahfvagga I, 30, 4, and Kullavagga VI, 1,2; and a verandah (alinda) has been also authorised by Kullavagga VI, 3, [Skt.] No doubt the special point here is as to the carved pillars but, even so,'that this rule should be thus separated from the other rules as to buildings, in the commencement of this book (VI, 1-4), is a proof of the unsystematic way in which the Khandhakas have been put together. Even the final redaction which we have nowbefore us contains much sin ar evidence of the gradual growth of these rules. See note 3 on the next paragraph.&#160;<a class="footnote-backref" href="#fnref:p221-2" title="Jump back to footnote 139 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>Compare the 87th Pésittiya.&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 140 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-2">
+<p>This rule has already been given in VI, 2, 6.&#160;<a class="footnote-backref" href="#fnref:p222-2" title="Jump back to footnote 141 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-3">
+<p>It is distinctly laid down without any reservation in Mahavagga V, 10, 5 (in the paragraph erroneously numbered V, 10, 4 in vol. ii, p. 28, of the present work), that the use of any of these things is a dukkaéa offence. That this relaxation of that rule should be inserted only heré, looks very much like an after-thought, even though the former passage merely refers to the use of these things as seats. This is more especially noteworthy from the fact mentioned in the last note. The rules as to new rugs or mats to be used for sitting upon, are contained in the xrth to the rgth Nissaggiya PAtittiyas.</p>
+<p>[20] P&#160;<a class="footnote-backref" href="#fnref:p222-3" title="Jump back to footnote 142 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>This is a direct infringement of the 8and P4sittiya, which forbids property dedicated to the Samgha being diverted to the use of any individual.&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 143 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>On these Bhikkhus and their relations with Sériputta and Moggallina, see above, Xullavagga I, 13-16&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 144 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-1">
+<p>These expressions ‘untransferable’ (avissaggiy4ni) and ‘unapportionable’ (avebhangiy4ni) have already occurred above at, Mabavagga VIII, 27, 5.&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 145 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-2">
+<p>The Bhikkbus of A/avi are frequently mentioned in connection&#160;<a class="footnote-backref" href="#fnref:p225-2" title="Jump back to footnote 146 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-1">
+<p>For the rule authorising such giving in charge in general cases, see above, VI, 5-&#160;<a class="footnote-backref" href="#fnref:p226-1" title="Jump back to footnote 147 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-2">
+<p>For most of the following technical terms in building, see our notes above on Xullavagga V, 11, and V, 1, 2.&#160;<a class="footnote-backref" href="#fnref:p226-2" title="Jump back to footnote 148 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-3">
+<p>See our note on this phrase above, V, rt, 6,&#160;<a class="footnote-backref" href="#fnref:p226-3" title="Jump back to footnote 149 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-4">
+<p>Gandikadhana-mattena ti dvara-bahinam upari-kapofagandika-yogana-mattena (B.). Gandi is used in this sense at Gataka I, 237. Compare the use of [Skt.] ‘block of execution,’ at Gataka I, 150, Il, 124. The word gandika occurs also at Gataka I, 474 (last line), in the sense of ‘ bunch:’ but it is there probably a misprint; for Oldenberg, in the parallel passage at Bhikkhunf-vibhanga, PAéittiya 1, 1, reads bhandike. That the two words are easily confused in Burmese writing is shown by the fact that the Berlin (Burmese) copy of Buddhaghosa reads here also bhandikadh4na-mattena ti, &amp;c., and again ewe ee afterwards bhandika.&#160;<a class="footnote-backref" href="#fnref:p226-4" title="Jump back to footnote 150 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-5">
+<p>See our note on this phrase above, VI, 5; 2.&#160;<a class="footnote-backref" href="#fnref:p226-5" title="Jump back to footnote 151 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-6">
+<p>Paribhanda-karana-mattend ti gomaya-paribhanda-kas4vaparikarana-mattena (B.). The very same expression is used in a wholly doubtful sense, and of some process of tailoring, in Mah&amp;- vagga VII, 1, 5.&#160;<a class="footnote-backref" href="#fnref:p226-6" title="Jump back to footnote 152 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>Dhdmak4likan ti idam yav’ assa Aitaka-dhQmo na pafifiayatiti tava ayam vihfro etass’ eva ti evam dhiima-kale apaloketva kata-pariyositam viharam denti (B.). The word recurs below, applied to sikkh&amp;padam, in XI, 1, 9.&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 153 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-2">
+<p>Vippakatan ti ettha vippakato nama yfva gopfnasiyo na frohanti. Gop4nastsu pana 4ru/hasu bahukato nama hoti: tasm4 tato paé/hdya na databbo (B.). The vse of bahukato is noteworthy, for in the only other passage where we have found the word (Mah4vagga VI, 36, 2), it has a totally different application, There is possibly a misreading in the one MS, available, (? pakato.)&#160;<a class="footnote-backref" href="#fnref:p227-2" title="Jump back to footnote 154 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>See above, VI, 11, 3.&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 155 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-2">
+<p>See Mah&amp;vagga II, 22, 3, and II, 36, 1-3. In the latter of these two passages the three cases are omitted. In Mahivagga IX, 4, 2, and 8, the whole 23 are given.&#160;<a class="footnote-backref" href="#fnref:p228-2" title="Jump back to footnote 156 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>That is, the navakammiko loses his privileges (his lien on the best sleeping-place, &amp;c.).&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 157 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-2">
+<p>Vih&amp;ra-paribhogam, ‘Meant for use only in that Vihara,’ Compare above, VI, 14, #. ? Tavakflikam. The word occurs in Gitaka I, raz, 393 (on which see Rh. D. in ‘Buddhist Birth Stories,’ p. 170, and&#160;<a class="footnote-backref" href="#fnref:p229-2" title="Jump back to footnote 158 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-1">
+<p>Buddhist Suttas,’ p. 241), in Buddhaghosa’s notes on Mahavagga VI, gs, 1 (above, Il, 154, note 7), in the Bhikkhunf-vibhahga, P4kittiya XXV, 2, and in Xullavagga X, 16, 1.&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 159 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-2">
+<p>Samghassa vihéro udriyati. The whole phrase has already occurred at Mabavagga III, 8,&#160;<a class="footnote-backref" href="#fnref:p230-2" title="Jump back to footnote 160 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-3">
+<p>Because such things were forbidden by Mah4vagga V, ro, 4, though kambala is not there specially mentioned.&#160;<a class="footnote-backref" href="#fnref:p230-3" title="Jump back to footnote 161 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-4">
+<p>Phétikammatth4ya ti vaddhikammatth4ya ti. Vaddbikammatthaya phatikammam 4’ ettha samakam va atirekam va agghanakam mafita-pi/Aadi-senisanam eva vas/ati (B.). newly prepared [Skt.] and the colour was spoilt.&#160;<a class="footnote-backref" href="#fnref:p230-4" title="Jump back to footnote 162 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>According to VI, 2, 2, and VI, 3,5, this could also be used as a screen or curtain over the space in a wall left for a window.</p>
+<p>i oe eed ae ee&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 163 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>According to Mahavagga VIII, 18, this might be used to wipe faces with; and according to Xullavagga V, 9, 4, VI, 19, to place crockery or furniture on, The word ola means simply cotton cloth, but it is clear from these passages that solaka has some special connotation.&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 164 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-3">
+<p>Not to sit upon.&#160;<a class="footnote-backref" href="#fnref:p231-3" title="Jump back to footnote 165 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-4">
+<p>With this should be compared the other rule in Mahfvagga V, 6, 1, according to which the Bhikkhus were to wear sandals when getting upon bedsteads or chairs, lest these should become soiled. The two passages are parallel in wording throughout,&#160;<a class="footnote-backref" href="#fnref:p231-4" title="Jump back to footnote 166 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-5">
+<p>Parikammakat&amp;ya. The floors were of earth, not of wood, and were restored from time to time by fresh clay or dry cowdung being laid down, and then covered with a whitewash, in which sometimes black or red (geruka) was mixed. See above, V, 11,6; VI, 3,1; 17,1; 27. From the parallel passage at Mahavagga I, 25, 15, and Xullavagga VIII, 3, 2, it would seem that the red colouring was used rather for walls, and the black one for floors.; to walk with washen feet °.&#160;<a class="footnote-backref" href="#fnref:p231-5" title="Jump back to footnote 167 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>The walls were no doubt usually made with ‘ wattle and daub ;’ that is, sticks with clay between the interstices. This was treated from time to time like the flooring (see last note).&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 168 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-2">
+<p>Apassena-phalakam, This article of furniture is mentioned, with the spittoon, in Mahfvagga I, 25, 15, 16, and in the parallel passage at Xullavagga VIII, 1, 3. We have rendered it in the Mahfvagga by ‘board to recline on.’ Compare the use of apassayam in Buddhaghosa’s note on Xullavagga VI, 2, 4 (above, P- 153, note 3) of an arm-chair or sofa.&#160;<a class="footnote-backref" href="#fnref:p232-2" title="Jump back to footnote 169 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-3">
+<p>Dhotapadak4 ti dhotapfdak4 hutva dhotehi padehi akkamitabbashane nipaggitum kukkuééfyanti. Dhotapfadake ti pi p4/ho. Dhotehi padehi akkamitabba//hanass’ eva etam adhivatanam (B.).&#160;<a class="footnote-backref" href="#fnref:p232-3" title="Jump back to footnote 170 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>Other special rules for times of scarcity will be found at Mahévagga VI, 17, 7; 18, 43 19, 2; 20,4 (repealed for times of plenty in VI, 32). Compare also Parfgika IV, 1, 1.&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 171 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-2">
+<p>The above modes of receiving food (instead of collecting in a bowl morsels of food given in alms) are the dispensations allowed by Mah&amp;vagga I, 30, 4.&#160;<a class="footnote-backref" href="#fnref:p233-2" title="Jump back to footnote 172 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-3">
+<p>Uddesa-bhattam Aatum. Compare the story of Upananda at Mahavagga VI, ro, r.&#160;<a class="footnote-backref" href="#fnref:p233-3" title="Jump back to footnote 173 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-4">
+<p>Nimantanam katum. The word is only used in this special technical sense. Compare the whole story of Xulla-panthaka at Gataka I, 116, and especially the last line. *Salaka-bhattam Aatum. See especially above, Xullavagga IV, 9; IV, to,&#160;<a class="footnote-backref" href="#fnref:p233-4" title="Jump back to footnote 174 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-5">
+<p>Pakkhikam k&amp;tum. Both Childers sub voce and Frankfurter&#160;<a class="footnote-backref" href="#fnref:p233-5" title="Jump back to footnote 175 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>Compare above, Kullavagga IV, 4, t. ? Buddhaghosa says, Salakaya va pasikaya va upanibandh- - itva opuf#AAitva uddisitun ti vatanato rukkhas@ramayfya salakaya v4 veluvilivatalapannddinayaya pafkiya va asukassa ndma salakabhattan ti evam akkharani upanibandhitva pakkhiyam va Hvarabhoge va katva sabi salakdyo omufiAAitva [sic] punappunam he#fhi-vasena @loletva . . . databba. he is to give it a second and a third [Skt.] ? There is another officer (€4sana-paaif#iipaka) mentioned at ullavagga XII, 2, 7, whose omission from the list here is worthy of notice.&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 176 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>Dhamma-karako. See V, 13, 1.&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 177 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-2">
+<p>On these words, see MahAvagga VIII, 12, 2,&#160;<a class="footnote-backref" href="#fnref:p235-2" title="Jump back to footnote 178 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-3">
+<p>On these two words, see Mah4vagga VIII, 1, 5.&#160;<a class="footnote-backref" href="#fnref:p235-3" title="Jump back to footnote 179 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-4">
+<p>These things were to be used only as medicines, according to Mah4vagga VI, 1, 1-5, where butter is also added. That would be under the charge of the distributor of dry foods [Skt.] 2), as if kept it would go bad. According to VI, 15, 10, none of these five kinds of medicine were to be kept for a period exceeding seven days, but that was a rule that was not very probable to be strictly followed.&#160;<a class="footnote-backref" href="#fnref:p235-4" title="Jump back to footnote 180 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>SA/iya; no doubt the same as is spelt elsewhere s4/ik4 or sf/ak4, and is used for such purposes as bathing in.&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 181 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="kullavagga-vi-1.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. KULLAVAGGA. VI, 1">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. KULLAVAGGA. VI, 1
+</div>
+</div>
+</a>
+<a href="seventh-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. SEVENTH KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

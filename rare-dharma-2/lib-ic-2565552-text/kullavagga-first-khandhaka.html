@@ -1,0 +1,882 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565552-text/kullavagga-first-khandhaka.html">
+<link rel="prev" href="tenth-khandhaka.html">
+<link rel="next" href="second-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. KULLAVAGGA. FIRST KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-kullavagga-first-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vinaya Texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-the-new-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THE NEW EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publisher-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MAHAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="kullavagga-first-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-kullavagga-first-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 KULLAVAGGA. FIRST KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="second-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECOND KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-abhihatthum.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON ABHIHATTHUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-kullavagga-first-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 KULLAVAGGA. FIRST KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-kullavagga-first-khandhaka">Chapter 7: KULLAVAGGA. FIRST KHANDHAKA<a class="headerlink" href="#chapter-7-kullavagga-first-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="71-kullavagga-first-khandhaka">7.1 KULLAVAGGA. FIRST KHANDHAKA<a class="headerlink" href="#71-kullavagga-first-khandhaka" title="Permanent link">&para;</a></h2>
+<p>THE MINOR DISCIPLINARY PROCEEDINGS.</p>
+<p>I, Tue Tacoantya Kamma (Act or Repuxe).</p>
+<p>1. At that time the Blessed One was staying at Getavana, in the grove of Anatha-pizdika.</p>
+<p>Now at that time the Bhikkhus who were followers of Pazduka and of Lohitaka’—who themselves were makers of strife, quarrelsome’*, makers of disputes’, given to idle talk, and raisers of legal questions in the Samgha‘—used to go up to such other Bhikkhus as were the same, and say, ‘Do not allow such a one, venerable Sirs, to turn you back. Discuss loud and long. You are indeed cleverer,<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">1</a></sup><sup id="fnref:p342-2"><a class="footnote-ref" href="#fn:p342-2">2</a></sup><sup id="fnref:p342-3"><a class="footnote-ref" href="#fn:p342-3">3</a></sup><sup id="fnref:p342-4"><a class="footnote-ref" href="#fn:p342-4">4</a></sup><sup id="fnref:p342-5"><a class="footnote-ref" href="#fn:p342-5">5</a></sup> your adversaries are) and do not you be afraid of them. We too will be on your side.’ Thereby both disputes arose which had not arisen before; and disputes which had arisen grew hotter.</p>
+<p>2. Those Bhikkhus who were modest were annoyed, murmured, and became indignant, saying, ‘How can the Bhikkhus who are followers of Pazduka -and of Lohitaka act thus.’ And those Bhikkhus told the matter to the Blessed One.</p>
+<p>Then the Blessed One on that occasion, and in that connection, convened an assembly of the Order of Bhikkhus, and inquired of the Bhikkhus: ‘Is it true, as they say, Bhikkhus, that those Bhikkhus who are followers of Pazduka and Lohitaka,—who themselves (&amp;c., as in § 1, down to the end) ?’</p>
+<p>It is true, Lord!’</p>
+<p>The Blessed Buddha’rebuked them, saying, ‘This is improper, O Bhikkhus, for those foolish persons, not according to rule, unsuitable, unworthy of a Samama, unbecoming, and ought not to be done. How can these foolish persons, O Bhikkhus, who themselves (&amp;c., as in § 1, down to the end). This will not conduce,O Bhikkhus, either to the conversion of the unconverted, or to the increase of the converted; but rather to those who have not been converted being not converted, and to the turning back of those who have been converted.’</p>
+<p>3. And when the Blessed One had rebuked those Bhikkhus in various ways,—speaking of the evils of being hard to satisfy in the matter of support or nourishment, of wishing for much, of discontent, of love of society, and of sloth; and speaking in praise of being easy to satisfy in the matter of support and nourishment, of wishing for little, of the contented man who has eradicated (evils from his mind), has quelled his passions’, and is full of faith, of reverence, and of the exercise of zeal,—when he had thus held a religious discourse to the Bhikkhus as to what was fit and suitable in that respect, he addressed the Bhikkhus, and said : ‘ Let the Samgha, therefore, O Bhikkhus, carry out the Tagganiyakamma (Act of Rebuke) against those Bhikkhus.</p>
+<p>4. ‘Now thus, O Bhikkhus, should it be carried out. In the first place the Bhikkhus who are followers of Pavduka and Lohitaka ought to be warned ; when they have been warned, they ought to be reminded (of the Rule in the Patimokkha against which they have offended); when they have been reminded, they ought to be charged with the (particular) offence ; when they have been charged with the offence, some discreet and able Bhikkhu ought to lay the matter before the Sazyha, saying, ‘“Let the venerable Samgha hear me. These Bhikkhus who are followers of Pavduka and Lohitaka, who themselves (&amp;c., as in § 1, down to the end). If the time is fit for the Sasgha (to do so) let the Samgha carry out the Tagganiya-kamma against the Bhikkhus who are followers of Panduka and Lohitaka. ‘Such is the motion (atti). ‘“Let the venerable Samgha hear me. The Bhikkhus who are followers of Pazduka and Lohitaka,<sup id="fnref:p344-1"><a class="footnote-ref" href="#fn:p344-1">6</a></sup> The Samgha hereby carries out the Tagganiyakamma against them. Whosoever of the venerable ones approves of the carrying out of the Tagganiyakamma against the Bhikkhus who are followers of Panduka,and Lohitaka, let him remain silent. Whosoever approves not thereof, let him speak.</p>
+<p>‘“ A second time I say the same thing. Let the venerable Samgha (&amp;c., as before). &lt;A third time I say the same thing. Let the venerable Samgha (&amp;c., as before’).</p>
+<p>‘“The Tagganiya-kamma against the Bhikkhus who are followers of Pavduka and Lohitaka has been carried by the Samgha. The Samgha approves (the motion), Therefore is it silent. Thus do I understand.”’</p>
+<p>1, ‘There are three things, O Bhikkhus, by which, when 2 Tagganiya-kamma is characterised, it is against the Dhamma, and against the Vinaya, and difficult to be settled; (that is to say), when it has not been carried out in a full assembly of properly qualified persons, according to law and justice, and in the presence of the litigant parties *— when it has been carried out without the accused person having been heard—when it has been carried out without the accused person having confessed himself guilty. A Tagganiya-kamma, O Bhikkhus, charac-<sup id="fnref:p345-1"><a class="footnote-ref" href="#fn:p345-1">7</a></sup><sup id="fnref:p345-2"><a class="footnote-ref" href="#fn:p345-2">8</a></sup> terised by these three things is against the Dhamma, and against the Vinaya, and difficult to be settled.</p>
+<p>‘There are other three things, O Bhikkhus, by which, when a Tagganiya-kamma has been characterised, it is against the Dhamma, and against the Vinaya, and difficult to be settled; (that is to say), when it-has been carried out though no fault has been committed—when it has been carried out for a Paragika or a Samghddisesa offence '—when it has been carried out though the fault has been confessed. A Tagganiya-kamma, O Bhikkhus, characterised (&amp;c., as before, down to) settled.</p>
+<p>‘There are other three- things, O Bhikkhus, by which, when a Tagganiya-kamma has been characterised, it is against the Dhamma, and against the Vinaya, and difficult to be settled; (that is to say), when it has been carried out without the accused person having been warned—when it has been carried out without the accused person having been called upon to remember (whether he has or has not committed the offence)—when it has been carried out without the accused person having been convicted. A Tagganiya-kamma, O Bhikkhus, characterised (&amp;c., as before, down to) settled. ‘There are other three things, O Bhikkhus, by which, when a Tagganiya-kamma has been characterised, it is against the Dhamma, and against the Vinaya, and difficult to be settled ; (that is to say), when it has not been carried out in a properly constituted meeting properly conducted *—when it has<sup id="fnref:p346-1"><a class="footnote-ref" href="#fn:p346-1">9</a></sup><sup id="fnref:p346-2"><a class="footnote-ref" href="#fn:p346-2">10</a></sup> been carried out without justice '—when it has been carried out without the presence and approval of all the Bhikkhus belonging to the particular circuit, A Tagganiya-kamma, O Bhikkhus, characterised by these three things is (&amp;c., as before, down to) settled.</p>
+<p>‘There dre other three things, O Bhikkhus, by which, when a Tagganiya-kamma has been characterised, it is against the Dhamma, and against the Vinaya, and difficult to be settled; (that is to say), when it has been carried out without the accused person having been heard—when it has been carried out without justice—when it has been carried out without the presence and approval of all the Bhikkhus belonging to the circuit. A Tagganiya-kamma, O Bhikkhus, characterised by these three things is (&amp;c., as before, down to) settled.</p>
+<p>‘There are other three things (&amp;c., as before, down to) that is to say, when it has been carried out without the accused person having been convicted—when it has been carried out without justice—when it has been carried out without the presence and approval of all the Bhikkhus belonging to the circuit.’ [And in a similar way each of the three things in paragraphs 2 and 3 of.this section are united with the two things just repeated in each of paragraphs 4, 5, and 6, to make six further cases in which a Tagganiya-kamma is declared to be against the Dhamma, and against the Vinaya, and difficult to be revoked.] Here end the twelve cases of a proceeding (Kamma)</p>
+<p>which is against the law.<sup id="fnref:p347-1"><a class="footnote-ref" href="#fn:p347-1">11</a></sup><sup id="fnref:p347-2"><a class="footnote-ref" href="#fn:p347-2">12</a></sup></p>
+<p>1. ‘There are ‘three things, O Bhikkhus, by which, when a Tagganiya-kamma is characterised, it is a proceeding in accordance with the Dhamma, a proceeding in accordance with the Vinaya, and is easy to be settled; (that is to say), when it has been carried out in a full assembly of qualified persons, according to law, and in the presence of the litigant parties—when it has been carried out after the accused person has been heard—when. it has been carried out after the accused person has confessed himself guilty. A Tagganiya-kamma, O Bhikkhus, characterised by these three things is in accordance with the Dhamma, and: in accordance with the Vinaya, and is easy to be settled,’</p>
+<p>[And in a similar way the opposite of each of the twelve propositions in the last section is here laid down.] Here end the twelve cases of a proceeding (Kamma)</p>
+<p>which is according to law.</p>
+<p>1. ‘ There are three things,O Bhikkhus, which, when they characterise a Bhikkhu, the Samgha, if it likes, should carry out the Tagganiya-kamma againsi him; (that is to say), when he is a maker of strite, quarrelsome, a maker of disputes, given to idle talk, and a raiser of legal questions in the Samgha*— when he is dull, stupid, full of faults, and devoid of merit—when he is living in lay society, in unlawful<sup id="fnref:p348-1"><a class="footnote-ref" href="#fn:p348-1">13</a></sup> association with the world. There are three things, O Bhikkhus, which, when the Samgha suspects (&amp;c., as before, down to) against him.</p>
+<p>‘There are other three things, O Bhikkhus, (&amp;c., as before, down to) against him; (that is to say), when he has failed in morality as regards moral things—when he has failed in conduct as regards transgression—when he has failed in opinion as regards the principal matters of opinion’. There are three things, O Bhikkhus, (&amp;c., as before, down to) against him.</p>
+<p>‘There are other three things, O Bhikkhus, (&amp;c., as before, down to) against him; (that is to say), when he speaks in dispraise of the Buddha—when he speaks i in dispraise of the Dhamma—when he speaks in dispraise of the Samgha. These are three things, O Bhikkhus, (&amp;c., as before, down to) against him. 2. ‘There are three kinds of Bhikkhus, O Bhikkhus, against whom, if the Samgha likes, it should carry out the Tagganiya-kamma; (that is to say), one who is a maker of strife (&amp;c., as in § 1, down to) a raiser of legal questions in the Samgha—one who is dull, stupid, full of faults, and devoid of merit—and one who is living im lay society, in unlawful association with the world. These are three kinds of Bhikkhus, O Bhikkhus, (&amp;c., as before, down to) the Tagganiya-kamma. ‘There are other three kinds of Bhikkhus, O Bhikkhus, against whom, if the Samgha likes, it should carry out the Tagganiya-kamma; (that is to say), one who has failed in morality in regard to moral matters—one who has failed in conduct<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">14</a></sup> as regards transgression—one who has failed in opinion as regards the principal matters of opinion. These are three kinds of Bhikkhus, O Bhikkhus (&amp;c., as before, down to) the Tagganiya-kamma. ‘There are other three kinds of Bhikkhus, O Bhikkhus, against whom, if the Sasgha likes, it should carry out the Tagganiya-kamma; (that is to say), one who speaks in dispraise of the Buddha—one who speaks in dispraise of the Dhamma—one who speaks in dispraise of the Samgha. These are three kinds of Bhikkhus, O Bhikkhus (&amp;c., as before, down to) the Tagganiyakamma, Here end the six permissive cases of Tagganiyakamma. 1. ‘A Bhikkhu against whom the Tagganiyakamma has been carried out ought to conduct himself aright. And herein this is the right conduct ?: he ought not to confer the upasampada—he ought not to give a nissaya*—he ought not to provide<sup id="fnref:p350-1"><a class="footnote-ref" href="#fn:p350-1">15</a></sup><sup id="fnref:p350-2"><a class="footnote-ref" href="#fn:p350-2">16</a></sup><sup id="fnref:p350-3"><a class="footnote-ref" href="#fn:p350-3">17</a></sup> himself with a simazera'—he ought not to accept the office of giving exhortation to the nuns*—and if he has accepted the office, he ought not to exhort the nuns*— he ought not to commit the offence for which the Tagganiya-kamma has been carried out by the Samgha against him—nor any offence of a similar kind—nor any worse offence—he ought not to find fault with the proceeding (that has been carried out against him)—nor with (the Bhikkhus) who have carried it out—he ought not to raise objection against a regular* Bhikkhu’s taking part in the U posatha ceremony‘*—or in the Pavarawa ceremony*—he ought not to issue commands (to a junior inhibiting him from going beyond the bounds*, or summoning him to come before the elders)—he ought not to set on foot a censure against any other Bhikkhu’—he ought not to ask another Bhikkhu to give him leave (to rebuke that Bhikkhu *)—he ought not to warn (another Bhikkhu * whom he supposes to be offending)—he ought<sup id="fnref:p351-1"><a class="footnote-ref" href="#fn:p351-1">18</a></sup><sup id="fnref:p351-2"><a class="footnote-ref" href="#fn:p351-2">19</a></sup><sup id="fnref:p351-3"><a class="footnote-ref" href="#fn:p351-3">20</a></sup><sup id="fnref:p351-4"><a class="footnote-ref" href="#fn:p351-4">21</a></sup><sup id="fnref:p351-5"><a class="footnote-ref" href="#fn:p351-5">22</a></sup><sup id="fnref:p351-6"><a class="footnote-ref" href="#fn:p351-6">23</a></sup><sup id="fnref:p351-7"><a class="footnote-ref" href="#fn:p351-7">24</a></sup> not to call upon another Bhikkhu to remember (whether he has or has not committed an offence}— and he ought not to associate with the Bhikkhus.’ Here end the eighteen duties which follow on a</p>
+<p>Tagganiya-kamma.</p>
+<p>1. So the Samgha carried out the Tagganiyakamma against the Bhikkhus who were followers of Pamduka and Lohitaka. And when they had been subjected by the Samgha to the Tagganiyakamma and were conducting themselves aright in accordance thereto, they became subdued ?, and they sought for release*; and going up to the Bhikkhus they spake as ‘ollows: ‘We, Sirs, have been subjected by the Samgha to the Tagganiya-kamma (&amp;c., down to) release. What now should we do?’ They told this thing to the Blessed One. ‘Then, O Bhikkhus, let the Samgha revoke ‘the Tagganiya-kamma carried out against the followers of Paduka and Lohitaka. 2. ‘There are five things, O Bhikkhus, by which,<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">25</a></sup><sup id="fnref:p352-2"><a class="footnote-ref" href="#fn:p352-2">26</a></sup><sup id="fnref:p352-3"><a class="footnote-ref" href="#fn:p352-3">27</a></sup><sup id="fnref:p352-4"><a class="footnote-ref" href="#fn:p352-4">28</a></sup> ‘when a Bhikkhu is characterised, a Tagganiyakamma ought not to be revoked for him; (that is to say), when he confers the upasampad&amp;4—when he gives a nissaya—when he provides himself with a sAmamcra—when he accepts the office of giving exhortation to the nuns—and when, having accepted that office, he exhorts the nuns. These are the five things, O Bhikkhus (&amp;c., as before, down to) revoked for him.</p>
+<p>‘There are other five things, O Bhikkhus, by which, when a Bhikkhu is characterised, a Tagganiya-kamma ought not to be revoked for him; (that is to say), when he commits the offence for which the Tagganiya-kamma has been carried out by the Samgha against him—or any other offence of a similar kind—or any worse offencewhen ‘he finds fault with the proceeding that has been carried out against him—or with the Bhikkhus who have carried it out. These are five things, O Bhikkhus (&amp;c., as before, down to) revoked for him. ‘There are eight things, O Bhikkhus, by which, when a Bhikkhu is characterised, a Tagganiyakamma ought not to be revoked for him; (that is to say), when he raises objections against a regular! Bhikkhu’s taking part in the Uposatha ceremony—or in the Pavarawz4 ceremony—when he inhibits a junior from going beyond the boundswhen he sets on foot a censure against any other Bhikkhu—when he asks another Bhikkhu to give<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">29</a></sup> him leave to rebuke that Bhikkhu—when he warns another Bhikkhu whom he supposes to be offending—when he reminds another Bhikkhu of a rule against which he supposes that Bhikkhu to be offending—when he associates with the Bhikkhus. These are the eight things, O Bhikkhus (&amp;c., as before, down to) revoked for him.’ Here end the eighteen cases in which there ought to be no revocation (of the Tagganiya-kamma). [This chapter is exactly the converse of the last.] Here end the eighteen cases in which there ought to be a revocation (of the Tagganiya-kamma).</p>
+<p>1. ‘Now, thus, O Bhikkhus, should the revocation be carried out. Those Bhikkhus who are followers of Pamduka and Lohitaka should go before the Samgha, with their upper robe arranged over one shoulder, and should bow down at the feet of the elder Bhikkhus, and squatting down, and raising their hands with the palms joined together, should speak as follows: “We, Sirs, have been subjected by the Samgha to the Tagganiya-kamma, and are conducting ourselves aright in accordance thereto; and we have become subdued, and we seek for release, and beg for a revocation of the Tagganiya-<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">30</a></sup> kamma.” And a second time they should beg [in the same words]. And a third time they should beg [in the same words]. Then a discreet and able Bhikkhu should lay the matter before the Samgha:</p>
+<p>2.,‘“ Let the venerable Samgha hear me. These Bhikkhus who are followers of Pawduka and Lohitaka have been subjected (&amp;c., as before), and they are conducting themselves (&amp;c., as before), and they beg (&amp;c., 2s before).</p>
+<p>‘“ This is the motion (zatti).</p>
+<p>‘“Let the venerable Samgha hear me. These Bhikkhus (&amp;c., as before, down to) and they beg for a revocation of the Tagganiya-kamma. The Samgha revokes the Tagganiya-kamma for the Bhikkhus who are followers of Pazduka and Lohitaka. Whosoever of the venerable ones approves of the revocation of the Tagganiya-kamma for the Bhikkhus who are followers of Pazduka and Lohitaka, let him hold his peace. Whosoever approves not thereof, let him speak. ‘“And a second time I say the same thing. Let the venerable Samgha (&amp;c., as before, down to) let him speak. ‘“And a third time I say the same thing. Let the venerable Samgha (&amp;c., as before, down to) let him speak. ‘« The revocation of the Tagganiya-kamma for the Bhikkhus who are followers of Panduka and Lohitaka has been carried by the Samgha. The Samgha approves; therefore is it silent. Thus do I understand.”’</p>
+<p>Here ends the first (Kamma), the</p>
+<p>Tagganiya-kamma. II. Tue Nissaya-KamMa (Act oF SuBoRDINATION).</p>
+<p>1. Now at that time the venerable Seyyasaka was stupid, ‘and indiscreet, and full of faults, and devoid of merit, and was living in lay society in unlawful association with the world’. So much so that the Bhikkhus were worn out? with placing him on probation*, and with throwing him back to the beginning (of his probationary term)‘, and with sub-jecting him to the mAnatta discipline*, and with rehabilitating him*. The moderate Bhikkhus were annoyed, and murmured, and became indignant<sup id="fnref:p356-1"><a class="footnote-ref" href="#fn:p356-1">31</a></sup><sup id="fnref:p356-2"><a class="footnote-ref" href="#fn:p356-2">32</a></sup><sup id="fnref:p356-3"><a class="footnote-ref" href="#fn:p356-3">33</a></sup><sup id="fnref:p356-4"><a class="footnote-ref" href="#fn:p356-4">34</a></sup><sup id="fnref:p356-5"><a class="footnote-ref" href="#fn:p356-5">35</a></sup><sup id="fnref:p356-6"><a class="footnote-ref" href="#fn:p356-6">36</a></sup> (saying), ‘How can the venerable Seyyasaka ve so stupid (&amp;c., as before), that the Bhikkhus are worn out (&amp;c., as before)?”</p>
+<p>Then those Bhikkhus told that matter to the Blessed One.</p>
+<p>And the Blessed One on that occasion, and in that connection, convened a meeting of the Bhikkhu-samgha, and asked the Bhikkhus, ‘Is it true, O Bhikkhus, as they say, that the venerable Seyyasaka is stupid (&amp;-. as before, down to) with rehabilitating him ?”</p>
+<p>‘It is true, Lord!’ The Blessed Buddha rebuked him (saying), ‘This is improper’ (&amp;c., as usual, compare I, 2, 3, down to), and addressed the Bhikkhus, and said, ‘ Let the Samgha therefore, O Bhikkhus, carry out the Nissaya-kamma (Act of Subordination) against the venerable Seyyasaka: “Thou must remain under the superintendence cf others',” 2. ‘Now thus, O Bhikkhus, should it be carried out. In the first place the Bhikkhu Seyyasaka ought to be warned; when he has been warned, he ought to be reminded*; when he has been reminded, he ought to be charged with the offence*; when he has been charged with the offence, some discreet and able Bhikkhu ought to lay the matter before the Samgha (saying), ‘“Let the venerable Samgha hear me (&amp;c., as<sup id="fnref:p357-1"><a class="footnote-ref" href="#fn:p357-1">37</a></sup><sup id="fnref:p357-2"><a class="footnote-ref" href="#fn:p357-2">38</a></sup></p>
+<p>[Chapters 2~5 are here repeated at length, Nissaya-kamma being substituted throughout for Tagganiya-kamma.]</p>
+<p>1, So the Samgha carried out the Nissayakamma against the Bhikkhu Seyyasaka (saying), ‘Thou must remain under the superintendence of others.’</p>
+<p>And he, when subjected by the Samgha to the Nissaya-kamma, by resorting to and cultivating the acquaintance of good companions’, associating with them, getting them to declare to him (the Dhamma), and asking them questions, became wise in the traditions; a man to whom the Nikayas had been handed down; a reciter of the Dhamma, of the Vinaya, and of the MAtikas; clever, discreet, wise, modest, full of remorse, and docile; he conducted himself aright, he became subdued, he sought for release, and going up to the Bhikkhus, he spake as follows ‘I, Sirs, after having been subjected by the Samgha to the Nissaya-kamma, am conducting myself aright, and have become subdued, and I seek for release. What now should I do?’ They told this thing to the Blessed One. ‘Then, O Bhikkhus, let the Samgha revoke the Nissaya-kamma for the Bhikkhu Seyyasaka.<sup id="fnref:p358-1"><a class="footnote-ref" href="#fn:p358-1">39</a></sup><sup id="fnref:p358-2"><a class="footnote-ref" href="#fn:p358-2">40</a></sup></p>
+<p>2. ‘There are five things, O Bhikkhus (&amp;c., as in chap. 6. 2, down to the end of chap. 7, reading throughout Nissaya-kamma for Tagganiyakamma).’ [This chapter sets out the mode of revocation by a kamma-v4éaé precisely as above in chapter 8,] Here ends the second (Kamma), the Nissayakamma, III. Tz PapsA@anrya-Kamma (Act oF BANISHMENT).</p>
+<p>1. Now at that time the Bhikkhus who were followers of Assagi and Punabbasu were dwelling on the KisA Hill, wicked Bhikkhus, and shameless. Such as these were the evil practices they followed they used to plant cuttings of flowers, and have them planted; they used to water flowers, and have them watered; they used to gather them, and have them gathered; they used to make them up into nosegays, and have them so made up; they used to make them up, and to have them made up, ‘ into wreaths, of the kind with the stalks together, and of the kind with the stalks separate’, of the kind called ma#garika*, of the kind called vidhutika‘, of the kind called va¢amsaka', of the kind<sup id="fnref:p360-1"><a class="footnote-ref" href="#fn:p360-1">41</a></sup><sup id="fnref:p360-2"><a class="footnote-ref" href="#fn:p360-2">42</a></sup><sup id="fnref:p360-3"><a class="footnote-ref" href="#fn:p360-3">43</a></sup><sup id="fnref:p360-4"><a class="footnote-ref" href="#fn:p360-4">44</a></sup><sup id="fnref:p360-5"><a class="footnote-ref" href="#fn:p360-5">45</a></sup> called Ave/a}, of the kind called uraséhada?;— and they then used to take or send wreaths of each of these various kinds to the wives and daughters and young women and sisters-in-law and female slaves in respectable families;—and they used to eat out of one dish, to drink out of one vessel, to sit on one seat, to lie on one bed, one mat, one coverlet, with the wives and daughters and young women and sisters-in-law and female slaves in respectable families ;—and they used to eat food at the wrong time, and to drink strong drink, and to make use of garlands, and scents, and unguents;—and they used to dance, and sing, and play music, and wanton, and all these together in every combination. 2. And they used to amuse themselves at games® with eight pieces and ten pieces, and with tossing up, hopping over diagrams formed on the ground, and removing substances from a heap without shaking the remainder; and with games at dice, and trap-ball; and with sketching rude figures, tossing balls, blowing trumpets, having matches at ploughing with mimic ploughs, tumbling, forming mimic wind-mills, guessing at measures, having<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">46</a></sup><sup id="fnref:p361-2"><a class="footnote-ref" href="#fn:p361-2">47</a></sup><sup id="fnref:p361-3"><a class="footnote-ref" href="#fn:p361-3">48</a></sup> chariot races, and archery matches, shooting marbles with the fingers, guessing other people’s thoughts, and mimicking other people’s acts ;—and they used to practise elephant riding, and horse riding, and carriage driving, and archery, and swordsmanship ;— and they used to run to and fro in front of elephants, and in front of horses, and in front of carriages ;— and they used to exhibit signs of anger’, and to wring their hands*, and to wrestle*, and to box with their fists;—and spreading their robes out as a stage they used to invite dancing girls, saying, ‘Here you may dance, sister!’ and greet her with applause*. Thus manifold were the evil lives which they practised.</p>
+<p>3. Now at that time a certain Bhikkhu who had spent the rainy season in the country of Kasi, and was on his way to visit the Blessed One, arrived at the KisA Hill. And that Bhikkhu in the early thorning put on his under garment, and went, duly bowled and robed, to the KifA Hill for alms. And he was perfect in dignity, with his eyes cast down, and pleasing in appearance, whether in going in or<sup id="fnref:p362-1"><a class="footnote-ref" href="#fn:p362-1">49</a></sup><sup id="fnref:p362-2"><a class="footnote-ref" href="#fn:p362-2">50</a></sup><sup id="fnref:p362-3"><a class="footnote-ref" href="#fn:p362-3">51</a></sup><sup id="fnref:p362-4"><a class="footnote-ref" href="#fn:p362-4">52</a></sup> in coming out, in looking or in watching, in bending in his arm or in stretching it forth’.</p>
+<p>Then the people on beholding that Bhikkhu, said, ‘Who is this fellow like a fool of fools, or like an idiot of idiots, or like a simpleton of simpletons?? Who would give an alms when this fellow comes near! Now our own masters, the followers of Assagi and Punabbasu, are gentle, friendly, pleasant in speech, radiant with smiles, by no means fools, but open in countenance, and the first to speak, To such now it is fit to give an alms!’</p>
+<p>And a certain lay-disciple saw that Bhikkhu as he was going along the Ki/4 Hill for alms. And on seeing him, he went up to the place where he was; and on coming there he said to that Bhikkhu:</p>
+<p>‘Has your reverence received an alms ?’</p>
+<p>‘No, my friend, I have received no alms!’</p>
+<p>‘Come, your reverence! Let us go to my house!’ 4. So the lay-disciple took the Bhikkhu to his house, and gave him to eat, and asked him: ‘Whither then is your reverence going ?’ ‘I am on my way to Savatthi, my friend, to visit the Blessed One.’ ‘Then let your reverence bow down at the feet of the Blessed One in my name, and say, “The residence on the Ki/4 Hill, Lord, has been spoiled. The Bhikkhus who are followers of Assagi and Punabbasu are dwelling on the Kia Hill, wicked Bhikkhus, and shameless. Such as these are the<sup id="fnref:p363-1"><a class="footnote-ref" href="#fn:p363-1">53</a></sup> evil practices they follow (&amp;c., as in §§ 1, 2, down to the end). And people, Lord, who were formerly believers and full of faith, are now become non-believers and void of faith; the opportunities of alms that were formerly open to the Samgha are now destroyed; worthy Bhikkhus forsake, and wicked Bhikkhus dwell in the place, Let, Lord, the Blessed One be pleased to send (other) Bhikkhus to the Kif4 Hill in order that the residence there may be re-established.”’ 5. ‘Very well, my friend,’ said the Bhikkhu, in assent, to that lay-disciple. And rising from his seat, he set out for Sdvatthi, and went straight on to Andtha-pimdika’s grove, to the Getavana in SAvatthi, to the place where the Blessed One was staying. And on arriving there he saluted the Blessed One, and took his seat on one side.</p>
+<p>Now it is the custom for the Blessed Buddhas to exchange words of greeting with in-coming Bhikkhus. And the Blessed One said to that Bhikkhu, ‘Do things go well with you,O Bhikkhu? Have you enough for your support? Have you accomplished your journey without too much fatigue ? And whence, O Bhikkhu, have you come ?’ ‘Things go well with me, Lord. I have enough for my support. And I have accomplished my journey without too much fatigue. I have spent the rainy season, Lord, in the land of Kasi; and on my way to Savatthi to visit the Blessed One I arrived at the Ki/4 Hill. And after having dressed early in the morning, I went, Lord, duly bowled and robed, on to the Ki/4 Hill for alms. Anda certain lay-disciple saw me (&amp;c., as above, down to the end of § 4, with the alterations necessary to the narrative form of speech). Thence, Lord, am I come.’</p>
+<p>6. Then the Blessed One on that occasion, and in that connection, convened a meeting of the Bhikkhu-Samgha, and asked the Bhikkhus ‘Is it true,O Bhikkhus, as they say, that those Bhikkhus who are followers of Assagi and Punabbasu, and are dwelling on the Ki Hill, are wicked Bhikkhus, and shameless; and that such are the evil practices they follow (&amp;c.,as in § 4, down to the end) ?’</p>
+<p>‘It is true, Lord,’ The Blessed Buddha rebuked them, saying, ‘ How can they, O Bhikkhus, foolish persons that they are, follow such practices as these (&amp;c., as in §f 1, 2, down to the end)? This will not conduce, O Bhikkhus, to the conversion of the unconverted (&amp;c., as usual, Compare chap. 1, § 2, down to the end),’ And when the Blessed Buddha had rebuked them, and had delivered a religious discourse, he addressed the venerable Sariputta and Moggallana, and said, ‘Go now, Sariputta and Moggallana?, to the Ki/a Hill. And on arriving there carry out the Pabbaganiya-kamma (Act of Banishment?) against those Bhikkhus who are followers of Assagi and Punabbasu, to the effect that they may become your Saddhi-viharikas*’<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">54</a></sup><sup id="fnref:p365-2"><a class="footnote-ref" href="#fn:p365-2">55</a></sup><sup id="fnref:p365-3"><a class="footnote-ref" href="#fn:p365-3">56</a></sup><sup id="fnref:p365-4"><a class="footnote-ref" href="#fn:p365-4">57</a></sup></p>
+<p>‘How, Lord, can we carry out the Pabbaganiyakamma against those Bhikkhus who are followers of Assagi and Punabbasu; for they are passionate men and violent ?’</p>
+<p>‘Then do you go, S4riputta and Moggallana, together with a number of Bhikkhus.’</p>
+<p>‘So be it, Lord!’ said Sariputta and Moggallana, in assent, to the Blessed One.</p>
+<p>7%. ‘Now thus, O Bhikkhus, should it be carried out. In the first place the. Bhikkhus who are followers of Assagi and Punabbasu ought to be warned: when they have been warned, they ought to be reminded (of the Rule in the P&amp;atimokkha against which they have offended); when they have been reminded they ought to be charged with the offence ; when they have been charged some discreet and able Bhikkhu ought to lay the matter before the Samgha, saying,</p>
+<p>‘“Let the venerable Samgha hear me. These Bhikkhus who are followers of Assagi and Punabbasu are wicked Bhikkhus and shameless. Their evil practices are both seen and heard, and also that respectable families have been led astray by them is seen, too, and heard*, If the time is fit for the Samgha to do so, let the Samgha carry out the Pabbaganiya-kamma against those Bhikkhus who are followers of Assagi and Punabbasu, to the effect that the Bhikkhus who are followers<sup id="fnref:p366-1"><a class="footnote-ref" href="#fn:p366-1">58</a></sup><sup id="fnref:p366-2"><a class="footnote-ref" href="#fn:p366-2">59</a></sup> of Assagi and Punabbasu are not to dwell on the Kié Hill’.</p>
+<p>‘« This is the motion (#atti).</p>
+<p>‘“Let the venerable Samgha hear me. These Bhikkhus who are followers of Assagi and Punabbasu are wicked Bhikkhus and shameless. Their evil practices (&amp;c., as before, down to) is seen, too, and heard. The Samgha hereby carries out the Pabbaganiya-kamma against them, to the effect that the Bhikkhus who are followers of Assagi and Punabbasu are not to dwell on the Kié&amp;d Hill*. Whosoever of the venerable ones approves of the carrying out of the Pabbaganiya-kamma against the followers (&amp;c., as before) to the effect (&amp;c., as before *) let him remain silent. Whosoever approves not thereof, let him speak.</p>
+<p>‘“A second time I say the same thing. Let the venerable Samgha (&amp;c., as before), A third time I say the same thing. Let the venerable Samgha (&amp;c., as before). ‘“The Pabbaganiya-kamma has been carried out by the Samgha against those Bh- khus who are followers of Assagi and Punabbasu to the effect that those Bhikkhus who are followers of Assagi and Punabbasu are not to dwell on the KifA Hill+ The Samgha approves of it. Therefore is it silent. Thus do I understand.”’</p>
+<p>1. [Here follow the twelve cases in which a Pabbaganiya-kamma is declared to be against<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">60</a></sup> the law, and according to law respectively, in the precise wording of chapters 2 and 3, reading Pabbaganiya for Tagganiya. Then follow the six cases of permissive suspension in the precise wording of chapter 4, but in addition to the cases there given for the Tagganiya-kamma, §§ 1 and 2 of this chapter are respectively added at the end of §§ 1 and 2 of that chapter.]</p>
+<p>1. ‘There are three things, O Bhikkhus, which when they characterise a Bhikkhu, the Samgha, if it likes, should carry out the Pabbaganiyakamma against him; (that is to say), when he is characterised by frivolity of action—when he is characterised by frivolity of speech—when he is characterised by frivolity both of action and of speech. These are the three things,O Bhikkhus (&amp;c., as before, down to) against him. ‘There are other three things, O Bhikkhus, which when they characterise a Bhikkhu, the Samgha, if it likes, should carry out the Pabbaganiyakamma against him; (that is to say), when he is characterised by absence of right-doing in actionwhen he is characterised by absence of right-doing in speech~when he is characterised by absence of right-doing both in action and in speech. These are the other three things, O Bhikkhus (&amp;c., as before, down to) against him. ‘There are other three things (&amp;c., as in each of the last paragraphs; the three things here being injury? done by him to others in action, in speech, and both in action and in speech, owing to his own<sup id="fnref:p368-1"><a class="footnote-ref" href="#fn:p368-1">61</a></sup> want of training in the precepts and practices of the order).</p>
+<p>‘There are other three things (&amp;c., as in each of the Inst paragraphs, the three things here being evilness of life in action, in speech, and both in action and in speech).</p>
+<p>2. ‘There are three kinds of Bhikkhus, O Bhikkhus, against whom, when the Samgha likes (to do so), it should carry out the Pabbiganiyakamma; (that is to say), one who is frivolous in action—one who is frivolous in speech—one who is frivotous both in action and in speech. These are the three kinds of Bhikkhus (&amp;c., as above, down to) the Pabbaganiya-kamma. ‘There are other three kinds of Bhikkhus (&amp;c., as in the last paragraph, substituting first, absence of right-doing—secondly, injury to others—and thirdly, evilness of life respectively in action, in speech, and both in action and in speech).’ {This chapter is identical with chapter 5, reading Pabbaganiya for Tagganiya.] 1. So the Bhikkhu-Samgha, with Sariputta and Moggallarta at their head, proceeded to the Kia Hill, and there carried out the Pabbaganiyakamma against those Bhikkhus who were followers</p>
+<p>Corresponding to chapters 6 and 11 above. of Assagi and Punabbasu, to the intent that those Bhikkhus should no longer dwell on the Kidd Hill. And they, when subjected by the Samgha to the Pabbaganiya-kamma, did not conduct themselves aright, they did not become subdued, they did not seek for release, they did not ask the Bhikkhus for forgiveness, they reviled them, they found fault with them', saying that they were offending by acting in partiality, in ill-feeling, in folly, and in fear*; and they not only departed from the place, but also left the Order °,</p>
+<p>Those Bhikkhus who were moderate were offended, murmured, and became indignant, saying, ‘How can those Bhikkhus who are followers of Assagi and Punabbasu, after having been subjected by the Samgha to the Pabbaganiya-kamma, refuse to conduct themselves aright (&amp;c., as before, down to) leave the Order?’ And those Bhikkhus told the matter to the Blessed One. Then the Blessed One on that occasion, and in that connection, convened a meeting of the Bhikkhu-samgha, and asked the Bhikkhus: ‘Is it true, O Bhikkhus, as they say, that those Bhikkhus who are followers of Assagi and Punabbasu, after having been subjected by the Samgha to the Pabbaganiya-kamma, refuse (&amp;c., as before, down to) leave the Order?’<sup id="fnref:p370-1"><a class="footnote-ref" href="#fn:p370-1">62</a></sup><sup id="fnref:p370-2"><a class="footnote-ref" href="#fn:p370-2">63</a></sup><sup id="fnref:p370-3"><a class="footnote-ref" href="#fn:p370-3">64</a></sup><sup id="fnref:p370-4"><a class="footnote-ref" href="#fn:p370-4">65</a></sup> ‘How can those Bhikkhus who (&amp;c., as before, down to) leave the Order? This will not conduce, O Bhikkhus, either to the conversion of the "nconverted, or to the increase of the converted; but rather to the unconverted being not converted, and to the turning back of those which have been converted,’ And when the Blessed One had rebuked those Bhikkhus in various ways, and had delivered a religious discourse, he addressed the Bhikkhus, and said:</p>
+<p>‘Then, O Bhikkhus, let not the Samgha revoke the Pabbaganiya-kamma. There are five things, O Bhikkhus (&amp;c., as before, from chapter 6, § 2, down to the end of chapter 7, reading Pabbaganiya for Tagganiya).</p>
+<p>Here end the eighteen cases in which there ought to be a revocation (of the</p>
+<p>Pabbaganiya-kammia),</p>
+<p>1. ‘ Now thus, O Bhikkhus, should the revocation be carried out. The Bhikkhu, who has been subjected to the Pabbaganiya-kamma, should go before the Samgha (&amp;c., as before in chapter 8, §} 1, 2, down to the end)’</p>
+<p>Here ends the third (Kamma), the</p>
+<p>Pabbaganiya-kamma,<sup id="fnref:p371-1"><a class="footnote-ref" href="#fn:p371-1">66</a></sup> a. mes Tue ParisARANIYA-KAMMA (AcT OF RECONCILIATION).</p>
+<p>1. Now at that time the venerable Sudhamma was residing at MakéhikAsanda in dependence upon Xitta the householder, superintending * the new buildings he erected*, and being constantly supplied by him with food. And whenever Xitta the householder wished to give an invitation to the Samgha, or to four or five Bhikkhus‘, or to a single one, he used not to invite them without making special mention of the venerable Sudhamma.</p>
+<p>Now at that time a number of the Thera Bhikkhus, including the venerable Saripatta, and the venerable Maha Moggallana, and the venerable Maha Ka#/ana, and the venerable Maha KoéfAita, and the venerable Maha Kappina, and the venerable Maha Aunda, and<sup id="fnref:p372-1"><a class="footnote-ref" href="#fn:p372-1">67</a></sup><sup id="fnref:p372-2"><a class="footnote-ref" href="#fn:p372-2">68</a></sup><sup id="fnref:p372-3"><a class="footnote-ref" href="#fn:p372-3">69</a></sup><sup id="fnref:p372-4"><a class="footnote-ref" href="#fn:p372-4">70</a></sup> the venerable Anuruddha, and the venerable Revata, and the venerable Upali, and the venerable Ananda, and the venerable Rahula, as they were journeying through the country of KAsi, arrived at Ma&amp;é/ikasanda. And Xitta the householder heard the news that the Thera Bhikkhus had arrived at Makéhikasanda,</p>
+<p>Then Xitta the householder went up to the place where the Thera Bhikkhus were, and on arriving there, he saluted the Thera Bhikkhus, and took his seat on one side. And when he was so seated the venerable Sdriputta taught Xitta the householder, and incited him, and roused him, and gladdened him with religious discourse. And Xitta the householder, having been thus taught, and incited, and roused, and gladdened with religious discourse, said to the Thera Bhikkhus, ‘May the venerable Theras consent to take their to-morrow’s meal, as incoming Bhikkhus, at my house.’ And the Thera Bhikkhus signified, by silence, their consent.</p>
+<p>2. Then perceiving that the Thera Bhikkhus had given their consent, Kitta the householder rose from his seat, and bowed down before the Thera Bhikkhus, and keeping them on his right hand as he passed them, went on to the place where the venerable Sudhamma was. And on arriving there, he saluted the venerable Sudhamma, and stood by on one side. And so standing, Xitta the householder said to the venerable Sudhamma : ‘ May the venerable Sudhamma consent to take his to-morrow’s meal at my house with the Theras.’</p>
+<p>But the venerable Sudhamma, thinking, ‘ Formerly indeed this Kitta the householder, whenever he wished to give an invitation to the Samgha, or to four or five Bhikkhus, or to a single one, used not to invite them without making special mention of me; but now he has invited the Thera Bhikkhus without regarding me. This Xitta the householder is now incensed against me, unfavourable to me, takes pleasure in me no longer.’ And so thinking he refused, saying, ‘It is enough, O householder.’</p>
+<p>And a second time Aitta the householder said to the venerable Sudhamma (&amp;c., as before, with the same result), And a third time (&amp;c., as before, with the same result).</p>
+<p>Then Xitta the householder, thinking, ‘ What can the venerable Sudhamma do against me, whether he consents, or whether he does not consent,’ saluted the venerable Sudhamma, and keeping him on his right hand as he passed him, departed thence.</p>
+<p>3. And at the end of the night Xitta the householder made ready sweet food, both hard and soft, for the Thera Bhikkhus. And the venerable Sudhamma, thinking, ‘I may as well go and see what Xitta the householder has made ready for the Thera Bhikkhus,’ robed himself early in the morning, and went, duly bowled and robed, to the place where Kitta-the householder dwelt; and, on arriving there, he took his seat on a mat spread out for him.</p>
+<p>Then Xitta the householder went up to the place where the venerable Sudhamma was; and after he had come there, he saluted the venerable Sudhamma, and took his seat on one side. And when he was so seated the venerable Sudhamma addressed Xitta the householder, and said: ‘Though this great store of sweet food, both hard and soft, has been made ready by you, O householder, there is one thing yet wanting, that is to say, tila seed cake,’ ‘Though then, Sir, there is so much treasure in the ward of the Buddhas, yet there is but one thing of which the venerable Sudhamma makes mention, and that is tila seed cake. Long ago, Sir, certain merchants of Dakkhiz4patha went, for the sake of their traffic, to the country of the East, and thence they brought back a hen. Now, Sir, that hen made acquaintance with a crow, and gave birth to a chicken. And, Sir, whenever that chicken tried to utter the cry of a cock it gave vent to a “caw,” and whenever it tried to utter the cry of a crow, it gave vent toa “ cock-a-doodle-do®.” Just even so, Sir, though there is much treasure in the ward of the Buddhas, whenever the venerable Sudhamma speaks, the sound is “tila seed cake.”’</p>
+<p>4. ‘You are abusing me, householder. You are finding fault with me, householder. This place, householder, is yours. I must go away from it,’ said the venerable Sudhamma.</p>
+<p>‘I do not intend, Sir, to abuse the venerable Sudhamma, nor to find fault with him. Let, Sir, the venerable Sudhamma still dwell at Matéhikasanda. Pleasant is this grove of plum trees, and I shall take good care to. provide the venerable Sudhamma with those things a recluse requires—to wit, with robes and food and lodging and medicine when he is sick.’</p>
+<p>And a second time the venerable Sudhamma said: ‘You are abusing me (&amp;c., as before, with the same reply). Anda third time the venerable Sudhamma said: ‘ You are abusing me (&amp;c., as before, down to) I must go away from it.’ : -<sup id="fnref:p375-1"><a class="footnote-ref" href="#fn:p375-1">71</a></sup></p>
+<p>‘Whither then, Sir, will the venerable Sudhamma</p>
+<p>‘I shall go to Savatthi, O householder, to visit the Blessed One.’</p>
+<p>‘Then, Sir, let the Blessed One know all, both what you yourself have said, and what I have said. And I should not, Sir, be surprised if the venerable Sudhamma were to return again even to MaksAikasanda.’</p>
+<p>5. So the venerable Sudhamma gathered together his sleeping mat, and set out, with his bowl and his robe, for Savatthi. And he journeyed straight on to Savatthi, to the Getavana, Anathapindika’s Grove, to the place where the Blessed One was; and on arriving there he bowed down before the Blessed One, and took his seat on one side. And when he was thus seated the venerable Sudhamma informed the Blessed One of all, both that he himself had said, and that Xitta the householder had said. The Blessed Buddha rebuked him, saying, ‘ This was improper, O foolish one, not according to rule, unsuitable, unworthy of a Samama, and ought not to have been done. How is it that you, O foolish one, could put down’ and could lower by your censure* Xitta the householder, he being a man of faith, a believing disciple, and a donor, a provider, and a supporter of the Samgha ?’ This will not conduce, O foolish one, either to. the conversion of the unconverted, or to the increase of the converted; but rather to the unconverted not being converted, and to the turning back of those who have been<sup id="fnref:p376-1"><a class="footnote-ref" href="#fn:p376-1">72</a></sup><sup id="fnref:p376-2"><a class="footnote-ref" href="#fn:p376-2">73</a></sup> converted.’ And after he had rebuked him, and had delivered a religious discourse, he addressed the Bhikkhus, and said: ‘ Let therefore the Samyha, O Bhikkhus, carry out the Pa/isdraxiya-kamma (Act of Reconciliation)' against the Bhikkhu Sudhamma, saying, “ You are to ask and obtain pardon of Xitta the householder.”’</p>
+<p>6. ‘Now thus, O Bhikkhus, should it be carried out. In the first place the Bhikkhu Sudhamma ought to be warned: when he has been warned, he ought to be reminded (of the Rule in the Patimokkha against which he has offended); when he has been reminded, he ought to be charged with the offence ; when he has been charged with the offence, some discreet and able Bhikkhu ought to lay the matter before the Samgha, saying,</p>
+<p>‘“Let the venerable Samgha hear me. This Bhikkhu Sudhamma has put down, and has lowered by censure Xitta the householder, a man of faith, a believing disciple, a donor, provider and supporter of the Samgha. If the time is fit for the Samgha to do so, let the Samgha carry out the Pa¢isdramiya-kamma against the Bhikkhu Sudhamma. ‘“ This is the motion (atti).<sup id="fnref:p377-1"><a class="footnote-ref" href="#fn:p377-1">74</a></sup></p>
+<p>‘“Let the venerable Samgha hear me. This Bhikkhu (&amp;c., as before, down to) supporter of the ‘Samgha. The Samgha hereby carries out the Pa/isdramziya-kamma against the Bhikkhu Sudhamma with the words, ‘You are to ask and obtain pardon of Xitta the householder.’ Whosoever of the venerable ones approves of the carrying out of the Pa/isdranxiya-kamma against Sudhamma the Bhikkhu, let him remain silent. Whosoever approves not thereof, let him speak.</p>
+<p>‘“ A second time I say the same thing. Let the venerable, Samgha (&amp;c., as before). A third time I say the same thing.” Let the venerable Samgha (&amp;c., as before).</p>
+<p>‘«The Pa¢isiraxiya-kamma has been carried out against the Bhikkhu Sudhamma with the words, ‘You are to ask and obtain pardon of Xitta the householder” The Samgha approves the motion, Therefore is it silent. Thus do I understand.”’ [Here the twelve cases of a proceeding against, and the twelve cases of a proceeding according to law are repeated of the Pa¢isdramiya-kamma in the words of chapters 2 and 3 of the Tagganiyakamma.]</p>
+<p>201,</p>
+<p>1. ‘There are five things, O Bhikkhus, which when they characterise a Bhikkhu, the Samgha, if it likes, should carry out the Pa¢isAramiya-kamma against him; (that is to say), when he goes about to bring<sup id="fnref:p378-1"><a class="footnote-ref" href="#fn:p378-1">75</a></sup> loss on the laity—when he goes about to do harm to the laity—when he goes about to deprive the laity of their dwellings—when he reviles and finds fault with the laity—when he brings about division between the laity. These are the five things, O Bhikkhus, which (&amp;c., as above, down to) against him. ‘There are other five things, O Bhikkhus, which when they characterise a Bhikkhu, the Samgha, if it likes, should carry out the Pa/isaraniyakamma against him; (that is to say), when he speaks to the laity in dispraise of the Buddha—when he speaks to the laity in dispraise of the Dhammawhen he speaks to the laity in dispraise of the Samgha—when he puts laymen down, and lowers them by censure—when he does not fulfil a promise made in accordance with the Rules to the laity. These are the other five things, O Bhikkhus, which (&amp;c., as before, down to) against him. ‘ There are five kinds of Bhikkhus, O Bhikkhus, against whom the Samgha, if it likes, should carry out the Pa/isAramziya-kamma; (that is to say), one who goes about to bring loss on the laity (&amp;c., as in the last paragraph, down to the end),’ Here end the four times five cases of suspicion. [Chapter 5, as to the right conduct of a Bhikkhu subjected to the Tagganiya-kamma, is repeated, reading Pa/isdraniya for Tagganiya.] Here end the eighteen duties which follow on a</p>
+<p>Padisdraniya-kamma.</p>
+<p>1. So the Samgha carried out the Pasisdraniyakamma against Sudhamma the Bhikkhu, saying, ‘You are to ask and obtain pardon of Xitta the householder. And after he had been subjected by the Samgha to the Pad¢is4raziya-kamma, though he went to Ma#&amp;hikasanda, he was unable, being greatly troubled in his mind, to ask and obtain pardon of Xitta the householder, but returned again even to Savatthi.</p>
+<p>Then the Bhikkhus asked him, ‘Has Xitta the householder been induced by you to give you his pardon ?’</p>
+<p>‘Indeed, though I went to Makshikasanda, I was unable, being greatly troubled in my mind, to ask and obtain pardon of Xitta the householder.’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>2. ‘Let, then,-the Samgha, O Bhikkhus, appoint a companion messenger to Sudhamma the Bhikkhu, to ask and obtain pardon of Aitta the householder.</p>
+<p>‘Now thus, O Bhikkhu, should the companion: messenger be appointed. In the first place the Bhikkhu (who is to be sent) is to be asked (whether he. is willing to go). After he has been asked, let some discreet and able Bhikkhu lay the matter before the Samgha, as follows:</p>
+<p>‘“Let the venerable Samgha hear me, If the time seems meet to the venerable Samgha, let the Samgha appoint such and such a. Bhikkhu as a companion messenger to Sudhamma the Bhikkhu, to ask and obtain pardon of Xitta the householder.<sup id="fnref:p380-1"><a class="footnote-ref" href="#fn:p380-1">76</a></sup> ‘“Let the venerable Samgha hear me. The Samgha hereby appoints such and such a Bhikkhu as a companion messenger to Sudhamma_ the Bhikkhu, to ask and obtain pardon of Xitta the householder. Whosoever of the venerable ones approves of such and such a Bhikkhu being appointed as a companion messenger to Sudhamma the Bhikkhu, let him remain silent. Whosocver approves not thereof, let him speak.</p>
+<p>‘“Sych and such a Bhikkhu has been appointed by the Samgha (&amp;c., as before). The Samgha approves thereof. Therefore is it silent. Thus do I understand.”</p>
+<p>3. ‘ Then, O Bhikkhus, let Sudhamma the Bhikkhu go, together with the Bhikkhu who is the companion messenger, to Matshikdsanda, and ask pardon of Kitta the householder, saying, “ Pardon me, O householder; I desire to gain once more thy good pleasure.” If, when he thus speaks, he pardons him, it is well. If he pardon him not, the Bhikkhu who is the companion messenger should say, “ Pardon him, O householder; he desires to gain once more thy good pleasure.” If, when he thus speaks, he pardon him, it is well. If he pardon him not, the Bhikkhu who is the companion messenger should say, “ Pardon him, O householder; I desire to gain thy good pleasure.” If, when he thus speaks, he pardon him, it is well. If he pardon him not, the Bhikkhu who is the companion messenger should say, “ Grant pardon,-O householder, to this Bhikkhu, in the name of the Samgha (I ask it).” If (&amp;c., as before, down to). If he pardon him not, the Bhikkhu who is the companion messenger—without going out of sight, and without going out of hearing, of Xitta the householder—should make Sudhamma the Bhikkhu arrange his robe on one shoulder, and squat down on his heels, and stretch forth his two hands with the palms together, and so confess his fault.’</p>
+<p>238,</p>
+<p>1. So the venerable Sudhamma went, with another Bhikkhu as companion messenger, to Mak#​#​#ikAsanaa, and obtained pardon of Xitta the householder. And he conducted himself aright, and he became subdued, and he sought for release (&amp;c., as above, in chapters 6, 7, down to the end). Here end the eighteen cases in which there ought to be a revocation of the Pasis4ramiya-kamma. [In this chapter the Kammava4a of the revocation of the Pasisdramiya-kamma is given in words precisely similar to those of chapters 8 and 12.]</p>
+<p>Here ends the fourth (Kamma), the</p>
+<p>Patisdramiya-kamma.</p>
+<p>[x7] Bb V. Tue UKKHEPANIYA-KAMMAS (AcTs OF SUSPENSION)</p>
+<p>for not acknowledging, and for not atoning for, an offence’. x. Now at that time the Blessed Buddha was dwelling at Kosambi, in the Ghosita Arama. And at that time the venerable AAanna*, when he had committed a fault, was not willing to acknowledge the fault. Those Bhikkhus who were moderate were annoyed, murmured, and became indignant, saying, ‘How can the venerable A/anna act so?’ And those Bhikkhus told the matter to the Blessed One. Then the Blessed One on that occasion, and in that connection, after he had convened a meeting of the Bhikkhu-samgha, asked the Bhikkhus ‘Is it true, O Bhikkhus, as they say, that X/anna<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">77</a></sup><sup id="fnref:p383-2"><a class="footnote-ref" href="#fn:p383-2">78</a></sup> when he has committed a fault, is not willing to acknowledge the fault ?’</p>
+<p>‘It is true, Lord!’</p>
+<p>The Blessed Buddha rebuked him, saying, ‘ How, O Bhikkhus, can that foolish one act so? This will not conduce either to the conversion of the unconverted, or to the increase of the converted; but rather to those who have not been converted being not converted, and to the turning back of those who have been converted.’</p>
+<p>And when the Blessed One had so rebuked him, and had delivered a religious discourse, he addressed the Bhikkhus and said: ‘ Let therefore the Samgha, O Bhikkhus, carry out against A/anna the Bhikkhu the A4pattiy4 adassane Ukkhepaniya-kamma (the Act of Suspension which follows on not acknowledging a fault) to the intent that he shall not eat or dwell together with the Samgha’.</p>
+<p>‘ Now thus, O Bhikkhus, should it be carried out.’ [Here follow the formal words of the Kammava&amp;é as in chapter 1. 4, with the necessary alterations owing to the difference of the fault and of the Kamma following on it. And at the end of the Kammavaéa (after the words ‘Thus I understand’) the following sentence is added.] ‘And send a proclamation, O Bhikkhus, from residence to residence*; saying, “anna the Bhikkhu has been subjected by the Samgha to the Ukkhepaniya-kamma for not acknowledging a fault.”’<sup id="fnref:p384-1"><a class="footnote-ref" href="#fn:p384-1">79</a></sup><sup id="fnref:p384-2"><a class="footnote-ref" href="#fn:p384-2">80</a></sup> [Here follow the twelve cases in which a Kamma is against the law, and the twelve in which it is according to law; and also the six permissive cases in which it may be carried out, if the Samgha likes, precisely as in chapters 2, 3, and 4.]</p>
+<p>1, ‘A Bhikkhu against whom the Ukkhepaniyakamma that follows on not acknowledging a fault has been carried out ought to conduct himself aright. And herein this is the right conduct: he ought not to confer the upasampad4—he ought not to give a nissaya*—he ought not to provide himself with a simazera*—he ought not to accept the office of giving exhortation to the nuns *—if he have accepted that office, he ought not to exhort the nuns*—he ought not to commit the offence for which the Ukkhepaniya-kamma that follows on not acknowledging a fault has been carried out against him—nor any offence of a similar kind—nor any worse offencehe ought not to find fault with the proceeding (that has been carried out against him)—nor with (the Bhikkhus) who have carried it out—*he ought not to accept from a regular Bhikkhu reverence, or<sup id="fnref:p385-1"><a class="footnote-ref" href="#fn:p385-1">81</a></sup><sup id="fnref:p385-2"><a class="footnote-ref" href="#fn:p385-2">82</a></sup> service, or salutation, or respect, nor allow him to provide a seat, or a sleeping-place, or water for the feet, or a foot-stool*, or a foot-towel® for him, nor to carry his bowl or his robe, nor to shampoo him’— he ought not to harass a regular Bhikkhu with a complaint that he has failed in morality, or in conduct, or in doctrine, or in the mode of obtaining a livelihood—he ought not to cause division between a Bhikkhu and the Bhikkhus—he ought not to wear the outwar signs of being a layman, or of being a follower of some other doctrine°—he ought not to follow the professors of other doctrines—he ought to follow the Bhikkhus—he ought to train himself in the training of the Bhikkhus—he ought not to dwell under one and the same roof with.a regular Bhikkhu, whether in a place formally declared to be a residence, or to be not a residence, or in a place which is neither the one nor the other,—on seeing a regular Bhikkhu he ought to rise from his seat—he ought not to touch’ a regular Bhikkhu, either inside or outside (of the residence)—he ought not to raise objections against a regular Bhikkhu’s taking part in the Uposatha ceremony *—or in the Pavarana<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">83</a></sup><sup id="fnref:p386-2"><a class="footnote-ref" href="#fn:p386-2">84</a></sup><sup id="fnref:p386-3"><a class="footnote-ref" href="#fn:p386-3">85</a></sup><sup id="fnref:p386-4"><a class="footnote-ref" href="#fn:p386-4">86</a></sup><sup id="fnref:p386-5"><a class="footnote-ref" href="#fn:p386-5">87</a></sup> ceremony—he ought not to issue command (to a junior, inhibiting him from going beyond the bounds, or summoning him to appear before the elders)—he ought not to set on foot a censure against any other Bhikkhu—he ought not to ask another Bhikkhu to give him leave (to rebuke that Bhikkhu)—he ought not to warn (another Bhikkhu whom he supposes to be offending)—he ought not to remind (another Bhikkhu of a law against which he supposes that Bhikkhu to be offending)—and he ought not to associate with the Bhikkhus,’ Here end the forty-three duties which follow on an Ukkhepaniya-kamma for not acknowledging a fault.</p>
+<p>1. So the Samgha carried out against A/anna the Bhikkhu the Ukkhepaniya-kamma for not acknowledging a fault to the effect that he should not eat or dwell together with the Samgha. And after he had been subjected by the Samgha to the Ukkhepaniya-kamma for not acknowledging his fault he went from that residence to another residence. And the Bhikkhus there did no reverence to him, rose not from their seats to welcome him, rendered him not service, offered him not salutation, paid not respect to him, offered him not hospitality, nor esteemed him, nor honoured him, nor supported him. And when he received from the Bhikkhus neither hospitality, nor welcome, nor esteem, nor honour, nor support, he went from that residence to another residence. Aud the Bhikkhus there did no reverence to him, rose not from their seats to welcome him, rendéred him not service (&amp;c., as before, down to:) he went from that residence to another residence. And when he received no hospitality he returned back again even to Kosambt. Then he conducted himself aright, and he became subdued, and he sought for release, and going up to the Bhikkhus he spake as follows: ‘I, Sirs, having been subjected by the Samgha to the Ukkhepaniyakamma am conducting myself aright in accordance thereto, and I am become subdued, and I seek for release. What now should I do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Then, O Bhikkhus, let the Samgha revoke the Ukkhepaniya-kamma for not acknowledging his fault carried out against AAanna the Bhikkhu. 2. ‘There are five things, O Bhikkhus, [&amp;c., the rest of this section bearing the same relation to the last, which chapter 6, § 2, does to chapter 5.]’</p>
+<p>Here end the forty-three cases [in which an Ukkhepaniya-kamma for not acknowledging a fault is not to be revoked]. ‘There are five things, O Bhikkhus, [&amp;c., as in chapter 7. This chapter being the exact opposite of chapter 28.]</p>
+<p>Here end the forty-three cases [in which an Ukkhepaniya-kamma for not acknowledging a fault ought to be revoked].</p>
+<p>‘And thus, O Bhikkhus, should the revocation be carried out [&amp;c., as before, in chapters 8, 12, &amp;c.]’</p>
+<p>Here ends the fifth Kamma, namely, the Ukkhepaniya-kamma for not acknowledging a fault.</p>
+<p>Now at that time the Blessed Buddha was dwelling at Kosambi, in the Ghosita Ardma. And at that time the venerable X/anna, when he had committed a fault, was not willing to atone for that fault [&amp;c., the proceeding in this case being the same, and laid down in the same words as the proceeding<sup id="fnref:p389-1"><a class="footnote-ref" href="#fn:p389-1">88</a></sup> VI. Tue Uxxnepantya-kamma for not renouncing a sinful doctrine.</p>
+<p>1. Now at that time the Blessed Buddha was staying at SAvatthi, in the Getavana, the grove of Anathapizdika. And at that time a certain Bhikkhu by name Ari¢tha, who had formerly been a vulture tormentor!, had fallen into a sinful belief of this kind; (that is to say), ‘In this wise do I understand the Dhamma preached by the Blessed One, that to him who practises those things which have been declared by the Blessed One to be impediments’,<sup id="fnref:p390-1"><a class="footnote-ref" href="#fn:p390-1">89</a></sup><sup id="fnref:p390-2"><a class="footnote-ref" href="#fn:p390-2">90</a></sup> there will arise no impediment sufficient (to prevent his acquiring spiritual gifts) *,’</p>
+<p>Now many Bhikkhus heard that Ari/tha, who had formerly (&amp;c., as before, down to:) to be impediments. And those Bhikkhus went up to the place where Ari¢tha the Bhikkhu, who had formerly been a vulture tormentor, was; and on arriving there they asked Ariééia the Bhikkhu, who had formerly been a vulture tormentor, ‘Is it true, friend Ari¢‘ha, as they say, that you have fallen into a sinful belief (&amp;c., as above, down to) spiritual gifts ?’</p>
+<p>‘Certainly?! I do so understand the Dhamma preached by the Blessed One (&amp;c., as before),</p>
+<p>2 ‘Say. not so, friend Arié#ha. Bear not false-witness against the Blessed One. For neither is it seemly to bring a false accusation against the Blessed One, nor could the Blessed One have spoken so, By many a figure, friend Arit#ha, have the things which are impediments been declared to be impediments by the Blessed One, and also to be sufficient to prevent him who cultivates them (from attaining to spiritual gifts)*. Lusts have been declared by the Blessed One to be of short taste‘, full of pain, and full of despair, things wherein the danger is great. Lusts have been declared by the Blessed One to be like the bones of a skeleton, full of pain, and full of despair, things wherein the danger is<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">91</a></sup><sup id="fnref:p391-2"><a class="footnote-ref" href="#fn:p391-2">92</a></sup><sup id="fnref:p391-3"><a class="footnote-ref" href="#fn:p391-3">93</a></sup><sup id="fnref:p391-4"><a class="footnote-ref" href="#fn:p391-4">94</a></sup> great. Lusts have been declared by the Blessed One to be like lumps of raw meat, full (&amp;c., as before, down to:) is great. Lusts have been declared by the Blessed One to be like torches made of a wisp of hay...., like a pit full of live coals!...., like the visions of a dream...., like a beggar’s portion...., like the fruits of trees. ..., like the sword and the slaughter-house...., like darts and clubs ...., like snakes and creeping things, full of pain, and full of despair, things wherein the danger is great,’ Yet notwithstanding that Bhikkhu Ari¢éha, who had formerly been a vulture tormentor, when thus being addressed by the Bhikkhus, remained steadfastly adhering, in the very same way, and with violence, to that sinful doctrine, declaring, ‘ Verily I do so understand the Dhamma preached by the Blessed One (&amp;c., as before, in § 1).’ 3. Then since those Bhikkhus were unable to’ move Arittha the Bhikkhu, who had formerly been a vulture tormentor, from that sinful doctrine, they went up to the place where the Blessed One was; and when they had come there, they told this thing to the Blessed One. And the Blessed One on that occasion, and in that connection, convened a meeting of the Bhikkhu-samgha, and asked Ariéfha the Bhikkhu, who had formerly been a vulture tormentor, ‘Is it true, as<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">95</a></sup></p>
+<p>‘How can you, O foolish one, so understand the Dhamma preached by me? Have I not, by many a figure, O foolish one, declared the things which are impediments to be impediments, and sufficient to prevent him who cultivates them (from attaining to spiritual gifts)? Have not lusts been by me declared to be of short taste (&amp;c., as above, down to:) like snakes and creeping things, full of danger, full of despair, things wherein the danger is great? Yet now you, O foolish one, by your having grasped that doctrine wrongly’, are not only bearing false-witness against us, but you are also rooting yourself up, and are giving rise to much demerit, the which will be to you for a long time for an evil and a woe. This will not conduce, O foolish one, either to the conversion of the unconverted, or to the increase of the converted; but rather to those who are unconverted not being converted, and to the turning back of those who have been converted 2,’ When he had thus rebuked him, and had delivered a religious discourse, he addressed the Bhikkhus, and said: ‘Let therefore the Samgha, O Bhikkhus, carry out against Ari¢éia the Bhikkhu, who was formerly a vulture tormentor, the Ukkhepaniyakamma for not renouncing a sinful doctrine, to the intent that he shall not eat or‘ dwell together with the Samgha.’ 4. ‘Now thus, O Bhikkhus, should it be carried out. In the first place the Bhikkhu Ari¢éAa ought<sup id="fnref:p393-1"><a class="footnote-ref" href="#fn:p393-1">96</a></sup><sup id="fnref:p393-2"><a class="footnote-ref" href="#fn:p393-2">97</a></sup> to be warned [&amp;c., as in chapter 25, down to the end of the Kammavaéa, including the supplementary sentence as to the proclamation].’ [Here follow the twelve cases in which the Kamma is against the law, the twelve cases in which it is according to law, the six permissive cases in which it can be carried out if the Samgha likes, and the eighteen divisions of the right conduct for the convicted Bhikkhu to pursue, precisely as in chapters 2, 3, 4, and 5, reading ‘Ukkhepaniya-kamma for not renouncing a sinful doctrine,’ instead of ‘Tagganiya-kamma.]</p>
+<p>1. So the Samgha carried ont against Ari#éha the Bhikkhu, who had formerly been a vulture tormentor, the Ukkhepaniya-kamma for not renouncing a sinful doctrine, to the intent that he should not eat nor dwell with the Samgha, And when he had been thus subjected by the Samgha to the Ukkhepaniya-kamma for not renouncing a sinful doctrine, - he left the Order.</p>
+<p>Those Bhikkhus who were moderate were annoyed, murmured, and became indignant, saying, ‘ How can Arittha the Bhikkhu, having been subjected by the Samgha to the Ukkhepaniya-kamma for not renouncing a sinful doctrine, leave the Order?’ And those Bhikkhus told the matter to the Blessed One.</p>
+<p>Then the Blessed One on that occasion, and in that connection, convened a meeting of the Bhikkhu-samgha, and asked the Bhikkhus, ‘Is it true, O Bhikkhus, as they say, that Ari¢/ha the Bhikkhu, having been subjected (&amp;c., as before, down to) left the Order ?’</p>
+<p>‘It is true, Lord.’</p>
+<p>The Blessed Buddha rebuked him, saying, ‘ How can Ari¢éha the Bhikkhu (&amp;c., as before, down to) leave the Order? This will not conduce either to the conversion of the unconverted, nor to the increase of the converted; but rather to those who have not been converted not being converted, and to the turning back of those who have been converted.’ And when he had rebuked him, and delivered a religious discourse, the Blessed One addressed the Bhikkhus, and said: ‘Let then the Samgha, O Bhikkhus, revoke the Ukkhepaniya-kamma for not renouncing a sinful doctrine, which has been carried out against Ari¢éha the Bhikkhu. ‘There are five things, O Bhikkhus, [&amp;c., as before, in chapters 6 and 7, down to the end.]’ Here end the eighteen cases in which a revocation of the Ukkhepaniya-kamma on not renouncing a sinful doctrine should be carried out. ‘ Now thus, O Bhikkhus, should it be carried out,’ &amp;c. [Here follows the Kammava44é for the revocation of a Kamma precisely as in chapter 8, with the necessary alterations.] Here ends the seventh (Kamma), the Ukkhepaniyakamma on not renouncing a sinful doctrine. Here ends the First Khandhaka, the Khandhaka on the Kammas.</p>
+<p><em>Scan pages 342–396 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vinaya_Texts:_The_Mahâvagga,_V-X._The_Kullavagg.../nid=2565552">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p342-1">
+<p>more wise, more well informed, more able at that (than&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-2">
+<p>These were two out of the six notorious KAabbaggiya Bhikkhus, who are so frequently mentioned elsewhere. Buddhaghosa says, tesam nissitaké pi Pandukalohitaké tv’ eva pafifidyanti.&#160;<a class="footnote-backref" href="#fnref:p342-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-3">
+<p>In addition to the passages referred to in the two following notes, compare the closing words of the Patimokkha, and the 2nd, 3rd, rath, 13th, 17th, 54th, 74th, and 75th Paéittiyas.&#160;<a class="footnote-backref" href="#fnref:p342-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-4">
+<p>Such persons were formerly dealt with according to the roth, tith, and rath SamghAdisesas.&#160;<a class="footnote-backref" href="#fnref:p342-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-5">
+<p>Such persons were formerly dealt with according to the 8th ‘and goth Samghfdisesas and the 76th P&amp;tittiya. Compare also below, IV, 14, and the 63rd and 79th PAtittiyas.&#160;<a class="footnote-backref" href="#fnref:p342-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-1">
+<p>We have here the substance of that ‘religious discourse’ (dhammim katham) which the Buddha is so frequently stated to have held before he laid down the rule for the guidance of the Bhikkhus in the particular matter which had been brought before him. It recursin the Mahavagga (I, 25, 6), and is constantly to be supplied both there and below,&#160;<a class="footnote-backref" href="#fnref:p344-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-1">
+<p>The motion just proposed is repeated down to the end. ? Repeated below, chapters ro, 14, and ro.&#160;<a class="footnote-backref" href="#fnref:p345-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-2">
+<p>All these details are involved in the meaning of the technical term asammukhati, which is fully explained in Xullavagga IV, 14, 16, and following.&#160;<a class="footnote-backref" href="#fnref:p345-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-1">
+<p>Buddhaghosa says, Adesanagiminiyé ti Parigikapattiya va Samghédisesfpattiya va,&#160;<a class="footnote-backref" href="#fnref:p346-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-2">
+<p>As in the first paragraph of this section more fully described. The word here used is the same.&#160;<a class="footnote-backref" href="#fnref:p346-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-1">
+<p>Adhammena; perhaps ‘contrary to the Rules.’&#160;<a class="footnote-backref" href="#fnref:p347-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-2">
+<p>Vaggena for vi+aggena, the opposite of samaggena. See our note on the arst Patittiya, and Mahfvagga IX, 3, 5.&#160;<a class="footnote-backref" href="#fnref:p347-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-1">
+<p>This refers to the Introductory Story, I, 1, 1.&#160;<a class="footnote-backref" href="#fnref:p348-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>Compare Mahfvagga I, 36, 8, and our note there.&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-1">
+<p>This chapter is repeated below for the Nissaya-, Pabbaganiya-, and Pa/isaraniya-kammas (chapters 10, 15, and 21). The corresponding rule for the first twa Ukkhepaniya-kammas is different, and much more stringent (chapter 27, repeated in chapter 31); but that for the third (chapter 33) is again the same as the rule laid down in this chapter. In the second Khandhaka (r, 2) the list of restrictions is again longer.&#160;<a class="footnote-backref" href="#fnref:p350-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-2">
+<p>Sammavattan4. See Mahfvagga I, 26, 1; 27,1; 33, [Skt.] 34,7.&#160;<a class="footnote-backref" href="#fnref:p350-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-3">
+<p>Buddhaghosa says, 4gantuk&amp;nam nissayo na da&amp;tabbo. The relation of a junior. Bhikkhu either to his upagg/4ya or to his fikariya is alike called nissaya (Mahivagga I, 36,1); but, the term is more especially applied to the latter (MahbAvagga I, 3, 2. whereas in the corresponding formula for the upagg/aéya, Maha-</p>
+<p>(17) 2 vagga I, 25, 7, the word nissaya does not occur), In other words, nissaya means all that is included in the phrase ‘nissfya te vatthabbam’ (Xullavagga I, 9, 2).&#160;<a class="footnote-backref" href="#fnref:p350-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-1">
+<p>Compare Mahivagga I, 36, 37.&#160;<a class="footnote-backref" href="#fnref:p351-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-2">
+<p>See below, Kullavagga X, 9, 4, and also the arst PAtittiya.&#160;<a class="footnote-backref" href="#fnref:p351-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-3">
+<p>Compare Minayeff, Patimokkha, p. 63.&#160;<a class="footnote-backref" href="#fnref:p351-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-4">
+<p>Compare Patimokkham shapetum at Xullavagga IX, 2.&#160;<a class="footnote-backref" href="#fnref:p351-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-5">
+<p>Compare Mahavagga IV, 16, 2.&#160;<a class="footnote-backref" href="#fnref:p351-5" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-6">
+<p>as, for example, under the rule at Mahfvagga I, 27, 2. Buddhaghosa says, Na savakaniyam k&amp;tabban ti aham 4yasmantam asmim vatthusmim vakaniyam karomi imamhé&amp; dvasi param pi m4 pakkami yava na tam adhikaranam vipasantam hotiti. He also gives a longer note, partly to the same effect, on the corresponding passage in II, 1, 2, which will be found in our note there, and from which we have taken the second clause in the parentheses.</p>
+<p>See the note on this word in the next chapter.&#160;<a class="footnote-backref" href="#fnref:p351-6" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-7">
+<p>Compare Mahfvagga Il,16,1. * Compare Xullavagga IX, 5.&#160;<a class="footnote-backref" href="#fnref:p351-7" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-1">
+<p>Compare below, chapters 11, 16, 23, 28, 34.&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-2">
+<p>Lomam p4tenti. See the commentary as given by H. Oldenberg at p. 309 of his edition of the text. That our translation is correct is evident from the use of panna-lomo (at Hullavagga VII, 1, 6), that being simply the opposite of ha//Aa-lomo, which signifies ‘ having the hair of the body erect in consequence of the excitement produced by fear, joy, or amazement ;’ and hence simply&#160;<a class="footnote-backref" href="#fnref:p352-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-3">
+<p>troubled, excited.’ The opposite of this is ‘pacified, subdued.’&#160;<a class="footnote-backref" href="#fnref:p352-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-4">
+<p>Netthéram vattanti, See the commentary in the edition of the text loco citato,&#160;<a class="footnote-backref" href="#fnref:p352-4" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-1">
+<p>Pakatattassa, that is a Bhikkhu who has not made himself liable to any disciplinary proceeding, has committed no irregularity. It is one of the expressions unknown to the P4timokkha, - but occurs in the much later Introduction to that work (Dickson, p- 1). See below, II, r, x.&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>Compare below, chapters 12 and 17.&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-1">
+<p>? There is no rule in the Patimokkha in which any of these things are declared to be an offence. The 31st and 85th PAtittiyas only refer to a Bhikkhu’s staying an unreasonable time in a public rest-house, and to his frequenting a village beyond the ordinary occasions. Stupidity, and keeping low company, are not mentioned. Why then should Seyyasaka have been placed upon probation? We think the answer -will appear from our note r on IIs, 1.&#160;<a class="footnote-backref" href="#fnref:p356-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-2">
+<p>Pakat4, ‘done up,’ explained by vavast. See Oldenberg’s. quotation from Buddhaghosa ac yp. 310 of his edition of the text.&#160;<a class="footnote-backref" href="#fnref:p356-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-3">
+<p>Compare Mahdvagga I, 38, 1; Mah4-parinibbéna Sutta V, 64, 65; and Xullavagga III, 3. On the distinction between these kinds of probation, see also our note below on II, 1, r.&#160;<a class="footnote-backref" href="#fnref:p356-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-4">
+<p>See below, II, 2,1. Compare also Subhfiti’s explanation in Childers, and the passages quoted in the index to Oldenberg’s edition of the text, p. 348, sub voce, especially saiiienls Ill, 7.&#160;<a class="footnote-backref" href="#fnref:p356-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-5">
+<p>See below, Xullavagga III, 1; HI74.&#160;<a class="footnote-backref" href="#fnref:p356-5" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-6">
+<p>See below, Xullavagga III, 2; Il, 5. usual; see above, chapters 1. 4 and 8, 2).”’&#160;<a class="footnote-backref" href="#fnref:p356-6" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p357-1">
+<p>These are the distinctive and technical words of the Nissayakamma, just as the corresponding clause in chap. 13, [Skt.] 7 contains thie technical words of the Pabbaganiya-kamma.&#160;<a class="footnote-backref" href="#fnref:p357-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p357-2">
+<p>As explained above, chap. 1. 4.&#160;<a class="footnote-backref" href="#fnref:p357-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-1">
+<p>Compare above, chapter 6.&#160;<a class="footnote-backref" href="#fnref:p358-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-2">
+<p>Compare Dhammapada, ver. 357.&#160;<a class="footnote-backref" href="#fnref:p358-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-1">
+<p>The whole of this chapter recurs in the Sutta Vibhahga on the 13th Samghfdisesa. The proceeding here laid down is really only a later method of acting under the circumstances similar to those for which that rule had previously been the authorised dealing.&#160;<a class="footnote-backref" href="#fnref:p360-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-2">
+<p>The Samanta Pas4dik&amp; says, Ekatovan/sikan ti pupphanam vanie ekato katva kata-mflam. Ubhatovan/ikan ti ubhohi passehi puppha-van/e katva kata-mflam.&#160;<a class="footnote-backref" href="#fnref:p360-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-3">
+<p>Perhaps ‘like an anklet.’ The Sam. P&amp;s, says, Mafigart viya kat@ puppha-vikati mafigariké ti.&#160;<a class="footnote-backref" href="#fnref:p360-3" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-4">
+<p>Perhaps ‘like a fan.’ The Sam. Pads, says, Vidhutik4 ti stitiya va salakdya va sinduvara-pupphadini vigghitva katé (mélé).&#160;<a class="footnote-backref" href="#fnref:p360-4" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-5">
+<p>Perhaps ‘like a crest.’ The Sam, Pas. says, vafamsako ti avatamsako, Compare the close of Rh. D,’s note on vegha for avegha, ‘ Buddhist Suttas,’ p. 37.&#160;<a class="footnote-backref" href="#fnref:p360-5" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>Perhaps ‘like an earring.’ The Sam. Pas. says, a#elo (sic) ti kanniki. Compare Sanskrit fipida, and GAtaka, vol. i, pp. 12, 95; 269.&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-2">
+<p>The Sam, Pas. says, UraééAado ti h&amp;ra-sadisam ure-/hapanakapuppha damam. ‘Like mail-armour.”&#160;<a class="footnote-backref" href="#fnref:p361-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-3">
+<p>All these games are forbidden seriatim in paragraph 4 of the MaggAima Sila, and the whole list of offences recurs in the Suttavibhanga, Samgh4disesa XIII, 1, 2. See Rh. D., ‘ Buddhist Suttas from the P4li,’ p. 193. We adhere to the translations there given and based on the Sumangala Vilasinf.&#160;<a class="footnote-backref" href="#fnref:p361-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p362-1">
+<p>Usse/henti. We are quite uncertain how to render this word.. One might be tempted to think that a denominative verb from usso/Ai may have acquired a technical sense appropriate to this passage. But we do not favour any such conjectural alteration of the clear reading of the [Skt.] at all events at present.&#160;<a class="footnote-backref" href="#fnref:p362-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p362-2">
+<p>Appo/shenti. See Buddhaghosa’s note quoted by Rh, D. in his note on the Book of the Great Decease, II, 19.&#160;<a class="footnote-backref" href="#fnref:p362-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p362-3">
+<p>Nibbugg/anti, which Buddhaghosa explains by malla-yuddham karonti. Compare ubbuggéAati at Xullavagga VIII, ro, and Sutta-vibhanga, Paragika I, ro, 26.&#160;<a class="footnote-backref" href="#fnref:p362-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p362-4">
+<p>The Sam. Pas, says, Nala/ikam pi denti sfadhu s&amp;dhu bhaginiti attano nali/e ahgulim /hapetva tass4 nalf/e /hapenti.&#160;<a class="footnote-backref" href="#fnref:p362-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-1">
+<p>Compare Mah4-parinibbina Sutta II, 15. _? The Sam. Pas. says, SamkuAta-mukhataya bhakufka-bhékufka viya.&#160;<a class="footnote-backref" href="#fnref:p363-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>On this meaning of Sériputta, see the note on Mah&amp;vagga&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-2">
+<p>4, 3-&#160;<a class="footnote-backref" href="#fnref:p365-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-3">
+<p>That is, out of the particular place where they have caused the scandal, not of the Order. When they in anger left the Order, their conduct in doing so is blamed. See chap. 16, [Skt.] 1.&#160;<a class="footnote-backref" href="#fnref:p365-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-4">
+<p>See Mahfvagga I, 2g, 6, and following, and Xullavagga VIII, 11, 12, and compare above, 9. 1.&#160;<a class="footnote-backref" href="#fnref:p365-4" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-1">
+<p>On this section compare chap. 1, [Skt.] 4, chap. 9, [Skt.] 2.&#160;<a class="footnote-backref" href="#fnref:p366-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-2">
+<p>Buddhaghosa points out that whereas the Tagganiya-kamma is directed against quarrelsomeness, and the nissaya-kamma against foolishness, it is scandal to the community against which the Pabbaganiya-kamma is directed.</p>
+<p>(r7] Aa&#160;<a class="footnote-backref" href="#fnref:p366-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-1">
+<p>The corresponding clause to the words ‘to the effect,’ &amp;c., is wanting in chap. 1, [Skt.] 4, but occurs in chap. 9, [Skt.] 2. ? The Sam. Ps. says, Kayiko davo nfima kéya-ki/a vuddati.&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-1">
+<p>The Sam. Pas. says, Kayikam upagh&amp;titam nima kfya-dvare pafifiatti-sikkh4padassa asikkhana-bhévena upahananam vusdati.</p>
+<p>Aa2&#160;<a class="footnote-backref" href="#fnref:p368-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-1">
+<p>‘It is true, Lord!’&#160;<a class="footnote-backref" href="#fnref:p370-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-2">
+<p>Compare Samghidisesa 13.&#160;<a class="footnote-backref" href="#fnref:p370-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-3">
+<p>These are the four so-called Agatis, usually occurring as the faults of a judge (Rh. D., ‘ Buddhist Birth Stories,’ p. xxii, and Dasaratha Gataka, p. 1), but compare Sigdlovada Sutta, ed. Grimbolt, p. 299. -&#160;<a class="footnote-backref" href="#fnref:p370-3" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-4">
+<p>Compare Gataka 1,117, and Mah4vagga I, 39, 5.&#160;<a class="footnote-backref" href="#fnref:p370-4" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-1">
+<p>Compare chapters 8 and 12.&#160;<a class="footnote-backref" href="#fnref:p371-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p372-1">
+<p>The whole of this story of Xitta and Sudhamma recurs in the Dhammapada commentary, pp. 262-264. There is no Rule in the Patimokkha by which giving offence to a layman, the cause of the proceeding described’ in the following chapters, is considered worthy of censure.&#160;<a class="footnote-backref" href="#fnref:p372-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p372-2">
+<p>Navakammiko, not ‘newly appointed to an office,’ as Dr. Rudolf Hoernle translates in the Indian Antiquary, XI, 29, in ‘dealing with one of the Bharhut Inscriptions. See Gataka I, 92, and below, V, 13, 3, VI, 5; 2, VI, 17, t, X, 24 This duty of superintending a new building was even filled by Bhikkhunis; see the Bhikkhunf-vibhaga, Paragika I, where the details of the duty are incidentally mentioned..&#160;<a class="footnote-backref" href="#fnref:p372-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p372-3">
+<p>Compare below, Xullavagga VI, [Skt.] 2, and Gataka I, 92, 22.&#160;<a class="footnote-backref" href="#fnref:p372-3" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p372-4">
+<p>This clause, both here and below, is omitted in the Sinhalese MS.&#160;<a class="footnote-backref" href="#fnref:p372-4" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p375-1">
+<p>Compare Gataka I, 432; Il, 307.&#160;<a class="footnote-backref" href="#fnref:p375-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-1">
+<p>Compare Dhammapada, p. 263, and GAtaka I, ror.&#160;<a class="footnote-backref" href="#fnref:p376-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-2">
+<p>Compare Gataka I, 191, 356, 359, and Sutta Nip4ta, verse 905.&#160;<a class="footnote-backref" href="#fnref:p376-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-1">
+<p>Childers proposes doubtingly to derive the word Pa/isfraniya from the root smar; but that that is impossible is probably sufficiently evident from the meaning of the word, which is quite clear from the context of this, and from the following chapters. Now ‘at p. 530 of the Lalita Vistara the common Pali phrase sammo- ‘dantyam katham sairantyam vitisdretva is represented by the Sanskrit sammodanié samrafigantA katha4 kritva. It is by no means impossible that this parallel may offer the true solution of the etymology of the Pali words in question; (compare Sfriga as equal to samriga, sératta to samrakta, &amp;c, &amp;c.) Pasisdraniya would then be equal to pratisamrafiganiya. See Senart, Mahavagga, p. 599-&#160;<a class="footnote-backref" href="#fnref:p377-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p378-1">
+<p>See above, chapter 4.&#160;<a class="footnote-backref" href="#fnref:p378-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p380-1">
+<p>This is the motion (#atti).&#160;<a class="footnote-backref" href="#fnref:p380-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-1">
+<p>There is no mention in the P&amp;timokkha of any such proceeding. At the close of each of the four P&amp;sidesaniya Rules there is a form of confession to be observed. It would seem from the following chapters, which are nowhere expressly confined to these four cases, that a similar confession was expected after the commission of an offence against any of the Patimokkha Rules. In the closing words of the Samghfdisesa Rules, an older proceeding is mentioned, under which an offending Bhikkhu who has not confessed any breach of either of those thirteen Rules is to remain on probation for as many days as he has allowed to go by qithout confessing.&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-2">
+<p>On Xhanna’s character, see also below, IV, 14, 1, XI, 1, 12-14, and Mah4-parinibbana Sutta VI, 4.&#160;<a class="footnote-backref" href="#fnref:p383-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-1">
+<p>Compare Mahfvagga I, 79 generally, and [Skt.] 2 of that chapter on the last clause (asambhogam samghena)..&#160;<a class="footnote-backref" href="#fnref:p384-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-2">
+<p>On this phrase the Samanta Pisidika says, Avasa-paramparafi 4a bhikkhave samsath4 ti sabb@v4sesu 4rofetha,</p>
+<p>Bb2 ? As this chapter, containing the samm4-vattané or right conduct, differs from the corresponding chapters of the preceding Kammas (chapters [Skt.] 10, 15, and 21), it is here set out in full.&#160;<a class="footnote-backref" href="#fnref:p384-2" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p385-1">
+<p>See the passages quoted above (chapter 5).&#160;<a class="footnote-backref" href="#fnref:p385-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p385-2">
+<p>The passage between these two figures recurs at II, x, r.&#160;<a class="footnote-backref" href="#fnref:p385-2" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>AtII,x,1. Buddhaghosa explains this word as confined to a stool on which to place feet that have been washed (dhota-p&amp;dathapanakam).&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-2">
+<p>Buddhaghosa says on the same expression in II, 1,1, padakathaliyan (sic) ti adhota-pada-/hapanakam pfda-ghamsanam va.&#160;<a class="footnote-backref" href="#fnref:p386-2" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-3">
+<p>The Samanta Pasédik&amp; says, Na titthiya-dhago ti kusaéiradim na dharetabbam. Compare the use of arahad-dhagam at GAtaka I, 65.&#160;<a class="footnote-backref" href="#fnref:p386-3" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-4">
+<p>The Samanta P&amp;sédik&amp; says, Na &amp;sadetabbo ti na pasédetabbo (compare the use of Asadesi, Gataka I, 481). Anto va bahi v4 ti vih&amp;rassa anto. v4 bahi va.&#160;<a class="footnote-backref" href="#fnref:p386-4" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-5">
+<p>On this and the following sentences compare the passages quoted above, chapter 5.&#160;<a class="footnote-backref" href="#fnref:p386-5" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p389-1">
+<p>in the last case, chapters 25-30].</p>
+<p>Here ends the sixth Kamma; namely, the Ukkhepaniya-kamma on not atoning for a fault '. ? It will be seen from the above chapters, and especially from chapter 27, that the Ukkhepaniya-kamma is an Act, not of expulsion, but only of suspension. The ten cases in which a member. of the Order could he expelled are those given above in Mahfvagga I, 60; and the technical word for ‘expel’ is n&amp;seti.&#160;<a class="footnote-backref" href="#fnref:p389-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-1">
+<p>In his commentary on the Patittiya, quoted by Oldenberg in his note on this passage, Buddhaghosa explains this expression to mean ‘born in a family of vulture slayers.’ This does not, help us much, vulture slaying as a regular occupation being somewhat incomprehensible, and not referred to elsewhere. Whatever its meaning, the occupation referred to is perhaps the origin of, or should at least be compared with, the statement of Ktesias (circa B.c. 400) in his ‘Indika’ (ed. C. Miller, Fragment xiii), that the Indians used not dogs but vultures, which they trained for that purpose, in hunting hares and foxes. Lassen in his ‘ Indische Alterthumskunde,’ II, 638, 639, thinks this statement not incredible, very fairly comparing the use of falcons in Europe in the Middle Ages. It is not impossible that the correct rendering here should be ‘vulture-catcher,’ or ‘vulture-trainer ;’ but we prefer to be literal.&#160;<a class="footnote-backref" href="#fnref:p390-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-2">
+<p>The only one of such things (Dhamm4) known to us elsewhere in the Vinaya Pifaka itself is deliberate falsehood. This is stated in Mahavagga II, 3, 3 to be an impediment, which is explained by the Old Commentator, at Mahfvagga II, 3, 7, to mean an impediment to the attainment of the GA&amp;nas, and other things of similar nature.&#160;<a class="footnote-backref" href="#fnref:p390-2" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>This is word for word the same speech as that which is condemned in the 68th and 7oth P&amp;tittiyas,&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-2">
+<p>By4 is only known to us as an intensive particle occurring in passages like the present one,&#160;<a class="footnote-backref" href="#fnref:p391-2" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-3">
+<p>So far this section is word for word the same as the 68th and the yoth P&amp;sittiyas.&#160;<a class="footnote-backref" href="#fnref:p391-3" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-4">
+<p>Quoted at Dhammapada, ver. 186. they say, [Skt.] that you have fallen into a sinful doctrine of such a kind (&amp;c., as before, in [Skt.] 1) ?’ ‘Certainly, Lord! I do so understand (&amp;c., as before, in [Skt.] 1).&#160;<a class="footnote-backref" href="#fnref:p391-4" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>Compare Gataka I, 231, 232.&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-1">
+<p>Compare Mahé4-parinibbana Sutta IV, 8-11.&#160;<a class="footnote-backref" href="#fnref:p393-1" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-2">
+<p>Up to this point the whole chapter recurs as the Introductory Story in the Sutta-vibhahga on the 68th P4tittiya.&#160;<a class="footnote-backref" href="#fnref:p393-2" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="tenth-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. TENTH KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. TENTH KHANDHAKA
+</div>
+</div>
+</a>
+<a href="second-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. SECOND KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. SECOND KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,575 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565607-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="patimokkha.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vinaya Texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="patimokkha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PATIMOKKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAHAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECOND KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THIRD KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>VINAVA TEXTS FROM THE PALI. IN the present MSS. the Vinaya Pifaka is divided into the following books 1. Paragika, .; 2. Pakittiya, } called collectively the Sutta-vibhaiga. 3 wanevags® } called collectively the Khandhakas. 4. Kullavagga, 5. Parivara-patha,<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup> inserted in its entirety into the first part of the</p>
+<p>The Patimokkha—the meaning of the name will be discussed later on—seems to have owed its existence to the ancient Indian custom of holding sacred two periods in each month, the times of the Full Moon and of the New Moon.</p>
+<p>The Vedic ceremonies of the Darsapirvzamasa sacrifice, and of the feast or sacred day (Upavasatha) connected with it, are known to have been very old, and the custom of celebrating these days would naturally be handed on’ from the Brahmans to the different Samavas, and be modified and simplified (though, as it seems, sometimes increased in number) by them, in accordance with their ‘creeds and their views of religious duty. According to Buddhist tradition*—and we see no sufficient reason for doubting the correctness of the account—the monks of other, that is, of non-Buddhistic sects, used to meet together at the middle and at the close of every half-month, and ‘were accustomed then to proclaim their new teaching in public. At such times the people would crowd together; and the different sects found an opportunity of increasing their numbers and their influence.</p>
+<p>The Buddhists also adopted the custom of these periodical meetings, but confined themselves to meeting twice in each month®. And the peculiarity which gave to these meetings among the Buddhists their distinguishing character seems to have been borrowed by them neither from the Brahmans nor from other dissenters, but to have been an original invention of the Buddhists themselves. The Brethren and Sisters made use of these half-monthly gatherings to confess to the assembled Order the sins and faults which each of them had committed ; and to take upon himself, or herself, the penance which the transgressor had thereby incurred. It would be unnecessary to dwell here. upon the details of these penitential meetings, as we can<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">2</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">3</a></sup> refer the reader to the second book of the Mahavagga, where he will find them fully set out.</p>
+<p>It was for use at such penitential gatherings that the text, now known as the Patintokkha, was composed. A list was drawn up—which of course it would be necessary from time to time to complete, and rectify—of those offences which ought to be confessed and atoned for; this list was read out in the half-monthly meetings of the Order; and the Brethren and Sisters who were present were asked if they were innocent of each one of the offences therein mentioned. The use of such a list must have already begun in very early times. Tradition even ascribes the first laying down of each clause to the Buddha himself. This tradition is of course very far from being conclusive; but neither should we hold it impossible that the Patimokkha, either in its present shape, or at least in its most essential parts, can reach back to the Buddha’s own time, or to that of -his personal disciples. It is no doubt natural, through the influence of the history of carly Christianity, or perhaps of the school of Socrates, to imagine that early Buddhism was far removed from all fixed and absolute forms, either of creed or of’ liturgy; and to represent the intercourse of Gotama and his disciples as purely and simply an_ interchange of spiritual edification, where the spirit was all in all, and the letter was nothing. But it should be remembered that Gotama continued to live for many years, almost for two generations, after he had formulated the essential points of his system, and after he had founded the brotherhood of his Order. And at that time the stream of scholastic and legal ideas which emanated from the earlier Brahmanism was flowing in full force through the religious circles of India. A rich phraseology of sacred and ecclesiastical expressions, an armoury of technical terms in philosophy and in theology (still preserved in the Brahmawas and Upanishads), had been developed and made ready for the use of the Buddhists, and Gainas, and other reforming schools. And earlier speculation had raised a whole series of problems, and long-continued custom had elaborated a multifarious system of ecclesiastical observances, which the newly risen sects, orthodox or heretical, could grapple with, or could adopt, It seems to us that Gotama’s disciples, from the very beginning, were much more than a free and unformal union of men held together merely through their common reverence for their Master, and through a common spiritual aim, They formed rather, and from the first, an organised Brotherhood. But if we look upon the Sakyaputtiya Samanasfor that is:the name which the people in the earliest times gave to the community—as from the first an organised body, it is highly probable that the earliest formularies, both of their creeds and of their liturgies, arose in a time, if not during the life of Gotama, yet at most not long after his decease. Now among the oldest expressions of belief we may with certainty rank the four sentences known as the Four Noble Truths and the summary of the so-called Noble Eightfold Path : and the oldest liturgical formularies preserved to us are, without any doubt, the Patimokkha and the various Kammavazas. It is true that these liturgical formularies, being so much more extensive, may possibly have been modified or added to before they reached the form in which we now possess them; but there is ‘not the slightest trace of any other liturgies having ever been in use in the Buddhist fraternity. It is of course impossible to attempt to draw a line -between the part which Gotama himself may have had in the settlement of the list of offences contained in the Patimokkha, and the part that may have been taken by his disciples. Nor indeed, considering the limited character of our knowledge, is that a point of much importance. But it should perhaps be noticed in this connection that Buddhist tradition does ascribe to one among Gotama’s disciples—to Upali—an especial connection with the Vinaya. This tradition reaches back at least as far as the time when the existing recension of the Pali Pitakas was made, for we find it both in the Sutta- and in the Vinaya-Pifakas. Thus in the Xullavagga (VI, 13, 1) we find the passage— ‘At that time the Blessed One proclaimed the Vinaya in many a way to the Bhikkhus, exalted the Vinaya, exalted the learning of the Vinaya, exalted again and again the venerable Upali. Then thought the Bhikkhus, *The Blessed One hath proclaimed the Vinaya in many a. way, hath exalted the Vinaya, hath exalted the learning of the Vinaya, hath exalted again and again the venerable Upali. Come now let us learn the Vinaya from the venerable Upali.” And so many Bhikkhus, old and middle-aged and young, learnt the Vinaya from the venerable Upaili.’ And again in a Sutta of the Afguttara Nikaya}, where those Bhikkhus are enumerated who, in any particular respect, are the first and foremost in the Brother- -hood, Upali is mentioned as the first among the custodians of the Vinaya (the Vinaya-dhar4), And further, as is well known, it is Upali who, according to the tradition, plays, at the First Council, the same part of propounder with regard to the Vinaya Texts which Ananda does with — regard to the Dhamma Texts?, There may well be some truth in this very ancient tradition that Updli was specially conversant with the Rules of the Order; but it would be hazardous on that account to ascribe to Upalia share, not only in the handing down of existing Rules, but in the composition of the Patimokkha itself *. As regards the order in which the various offences are arranged in the Patimokkha, the principal division corresponds to the division of the Order into Brethren and Sisters: there is a Bhikkhu-patimokkha and a Bhikkhuni-patimokkha. In each of these two chief divisions the offences are divided into various classes, beginning with the heaviest — with those, that is. that result in the éxclu-<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">4</a></sup> sion of the offender from the Order. Inside each class the sequence of the clauses follows no invariable rule. Sometimes offences of a related character are placed together in groups', but sometimes those which would naturally come together are found scattered in quite different parts of the same class*. It is perhaps worthy of notice that there sometimes seems, as in the two cases first mentioned in th: last note, to be an effort to arrange the offences in groups (vagga) of ten: and in three cases we find regulations formulated with the utmost brevity (the offences being merely expressed by a locative case dependent upon pAsittiyam) at the commencement of such a vagga. It seems to us, at least in the present state of our knowledge, quite impossible to draw any conclusions from such peculiarities as to the comparative age of any different parts of the Patimokkha. The irregularities in arrangement may very well be due to want of literary clearness in the compilers of the present Form of Confession, and it would be hazardous to attempt to trace in it any historical argument. The various points in regard to the Patimokkha dealt with in the fcregoing paragraphs do not of themselves show that it was at all older than the rest of the Vinaya Pitaka; and indeed the work, as a separate work, is not considered among Buddhists to belong to the Pitakas at all, and is therefore not included in the list of works of which the Pisakas consist. But every single Rule or Clause in the Patimokkha is in fact found word for word in the Sutta-vibhatiga, the quotations being so complete that the Patimokkha might be entirely put together again by piecing together extracts from the Vinaya Pifaka. And it is not possible that the Patimokkha originated merely by such a process of dovetailing; for the quotations in the Vinaya Pitaka, though not actually called quotations, bear the unmistakable stamp of being taken from some pre-existing work. The cause which led to the Patimokkha, and the<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">5</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">6</a></sup> Upasampada-kammav4ka, being separately preserved at all, is the same as the cause which led to their exclusion from the lists of the Pitaka texts—the fact, that is, of their being liturgical compositions. We turn now to the consideration of the question how a series of further literary productions were gradually developed out of, or added to the Patimokkha+. Whoever reads through the-Mah4vagga will at once be struck by one section of it which differs completely both in contents and in form from the rest of the work. This is the section in the Second Book, Chapter III, paragraphs 4-8. This passage is preceded by the opening words of the Patimokkha; and in the passage itself those words are separately paraphrased or explained. But the explanation does not appear to be put into the mouth of the Buddha; it bears rather, without any historical or conversational form, the impersonal shape of a simple commentary: and it only differs from the later commentaries by peculiar solemn diffuseness and rhetorical tautology. If we were to consider the Mahavagga only, the sudden and unexplained appearance in this connection, and in this connection only, of an isolated passage.of this kind, would have to remain an insoluble puzzle. But when we look further into the other parts of the Vinaya Pifaka, an answer immediately suggests itself. In the portion of that Pisaka which is better called the: Sutta-vibhaiga, but is divided in the MSS. into two divisions, under the somewhat misleading titles of Paragika and Pasittiya, we find, at regularly recurring intervals, passages of an exactly similar character, and without any doubt of the same ti as the isolated passage in the Mah4vagga.. The Sutta-vibhafiga is occupied with laying down. and explaining all the Rules which are contained in the Patimokkha. Now, immediately after the text of each of these Riles, there is found a word for word commentary upon<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">7</a></sup> them—precisely as a word for word commentary follows, in the passage above cited in the Mahavagga, upon the quoted words of the Introductory Formular of the Patimokkha service. Here then lies the explanation. This. Introductory Formular is the only passage contained in the ‘Patimokkha which is not found also in the Sutta-vibhaiga. And with the explanation of the curiously isolated passage in the Mahavagga we have also a new fact of very great importance. Not only does the Vinaya Pifaka contain, word for word, the whole of the Patimokkha, but it contains also,and again word for word, the whole of an ancient Commentary on the Patimokkha.</p>
+<p>This commentary no longer exists as a separate work, and it would indeed be strange if it did. It was not required in the simple liturgical services of Ordination and. Confession in use in the Order: and if any one wished to refer ‘to it, in order to refresh his memory as to the ex-: planation of any passage in the Patimokkha, he had only to repeat, or to get repeated over to him, the corresponding . passage from the Sutta-vibhaiga. There he would find the Old Commentary (as we shall hereafter call it) word for word, together with the additional commentary by which it had been supplemented in later times, A question may tiren possibly occur to the reader whether we can be really sure that the Old Commentary has been preserved complete, or whether what we have is a fragment only. We think there can be but little doubt as to the right answer. The Patimokkha, which the Old Commentary deals with word by word, has been separately preserved to us, and we know that no one phrase of. it remains uncommented upon. And further it is clear from . several passages that the words of the old commentator were considered so sacred or authoritative that they have been kept intact even in. cases where they are in contradiction to the later parts of the Vinaya Pifaka’. It should however be noted that this Old Commentary is philological<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">8</a></sup> and exegetical throughout, containing .nothing of a legendary or quasi-historical nature. It is just possible to suggest that it may have originally contained not only such an explanation of the meaning of each Rule, but an account also of the occasion on which the Rule was laid down. But it is difficult to see why greater sacredness should have been attached to one part of the work than to another; or to explain how it was that, if any part was changed, the contradictory passages above referred to were not also altered. Every probability therefore points to the conclusion that we have the complete work still before us, and not fragments of it only. It seems to us to have been precisely the absence of any such historical account in the older Commentary which probably led to the formation of what was practically the new edition of the Patimokkha which now lies before us in the first part of the Vinaya Pitaka, In the earliest books of the Sutta Pifaka, which contains the statement of Buddhist belief, we find—just as in the Gospels and in the Socratic dialogues—that that belief is not stated directly. The books profess to give, not simply the belief itself, but the belief as the Buddha uttered it, with an account of the time when, and the place at which, he uttered it, The Buddha’s new method of salvation, his new-doctrine of what salvation was, did not present itself to the consciousness of the early Buddhist community as an idea, a doctrine, standing alone, and merely on its own merits, In their minds it was indissolubly bound up with the memory of the revered and striking personality of him who had proclaimed it. So in the Sutta Pisaka the actor and speaker is almost throughout the-Buddha himself : (occasionally, but very seldom, one of his disciples.) Introduc-. tions—often indeed short. and tending in later times to. disappear—give a- full account of -where, and when, he spoke; what was the occasion which led to his uttering. that particular speech; and to whom he uttered it, But, throughout, the principal thing is what the Buddha said, It is only natural that this distinguishing mark of the</p>
+<p>(x3). b literature of the Buddhist Dhamma—much of which was no doubt in existence at a very early date—should have reacted upon the literature of the Buddhist Vinaya. The members of the Order were no longer contented to learn, and to understand the meaning: of, the various Rules of the Patimokkha. A desire sprang up to have, for each one of them also, a kind of historical basis; to know the story of how the Buddha himself came to lay down the Rule to his disciples. And it was only the Brother who was properly acquainted with all this who was accounted a real ‘ Doctor of the Law.’</p>
+<p>So it is said in the Kullavagga (IX, 5, 1):—‘If a Brother, Upali, has not received gladly both the Patimokkhas in their full extent, has not well divided them, well established them, well investigated them, both sutta by sutta, and in every detail; if when asked, “Where was this spoken by the Blessed One?” he fail to solve the question: then there will be some who will say to him, “ But then, let the venerable one still devote himself-to learning the Vinaya!” thus will they say?’ It is evident from this passage that, at the time when it was written, such a tradition regarding each Rule was in existence; and that the knowledge of these traditions was held in high estcem, It is therefore a reasonable conjecture that steps were taken to amalgamate these tradi-. tions with the Text and the Old Commentary in a complete work, which should also contain what we may call Notes on the Rules—that is, decisions on points of Law involved, though not expressed in so many words, in the Rules; discussions on what cases were really included and what were not, in particular regulations ; enumeration of exceptions to the Rules; and so on. Whether this conjecture be right or not, it is precisely such a work that we have now before us in that part of the Vinaya Pitaka called the Sutta-vibhanga, and divided<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">9</a></sup> in the present MSS., as above pointed out, into two books called respectively—after the class of Rules with which they begin—Pa4razgika and Pakittiya. And it is possible throughout, without the possibility of mistake, to distinguish between the three portions of which the present work is built up. The historical basis comes first, leading up to the extract from the Patimokkha, which is always placed in the Buddha’s own mouth; then comes the Old Commentary, with its verbal explanations ; and then, finally, the Notes giving the exceptions to, and the extensions of, the Rule in the Patimokkha., The foregoing paragraphs show the way in which the Sutta-vibhaiga grew up on the basis of the PAatimokkha. The following books—the Khandhakas—give a detailed and connected account of the admission into the Samgha; of the ceremony of the Uposatha; of the annually recurring observances connected with the beginning and the end of the rainy season; of the principal disciplinary proceedings; and of miscellaneous details regarding the medicine, food, dwelling-places, and daily life of the members of the Order (Bhikkhus). As in the Sutta-vibhanga, so here also, the outward form is arranged in such a way that in the case of every regulation a history was given of the occasion upon which the Buddha was supposed to have made it. These histories again lead up, in most cases, to a liturgical formulary by which the regulation was to be carried out. While, however, in the case of the Sutta-vibhaiga the liturgy on which it has been founded has been preserved in a separate shape, the formularies in the Khandhakas have not as yet, except in some instances, been found in existence apart from the Khandhakas. The principal exception is the Upasampad4-kammavdka (The Words of the Act of Ordination), which recurs in its entirety in the First Khandhaka of the Mahavagga (I, 76, 3 to I, 78, 5). It is impossible therefore as yet to trace the history of the gradual formation of the Khandhakas as we think it already possible to do in the case of the Sutta-vibhanga.</p>
+<p>In the Khandhakas téo, no doubt, the introductory histories are the latest part. But while some of the formularies and regulations to which they lead up may well be very old, others are probably additions to, or modifications of, those older ones; and it.is difficult to attempt to show, even with regard to the exceptions above mentioned, which are the older and which are the later. The misfortune that these forms are not all now separately extant! is probably simply due to the fact that the formularies separately preserved (including the Patimokkha) are the only ones which continued to be used in actual services among the members of the Order. Such being the nature and contents, and such—so far: as it can be traced—being the origin of the Sutta-vibhanga and of the Khandhakas respectively, it follows that in all probability they were composed, or put into their present shape, at about the same period in the development of early Buddhism—it is even possible that both works arose in immediate connection. The kind of narrative setting with which, in both cases, the older material has been surrounded is alike in both. Here and there in both works are included real fragments of ancient legend or tradition—as, for instance, the account of the events from the attainment of Buddhahood down to the conversion of Sariputta and Moggallana (Mahavagga I, 1-24), the story of Devadatta (Kullavagga VII), the story of the conversion and the sin of Sudinna (Vibhatiga, First Paragika). But the greater number of these narratives are of the most meagre description, and have altogether the appearance of being mere inventions. There is little doubt that this is what they, in fact, were. Actual remembrance of the Buddha, and of his timie, could have sufficed only in the rarest instances to give a correct historical basis for the Rules or Ceremonies, which had to be explained. We find a precisely similar</p>
+<p>Ee eee ee<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">10</a></sup> state of things leading, in the Introductions to the Gataka Stories, to what were unquestionably inventions: and it must be acknowledged that the compilers have not taken the slightest trouble to conceal the evidently unsubstantial character of most of these summary introductions. But it does not follow that they were invented at the time when the Sutta-vibhanga and the Khandhakas were compiled. They may possibly have formed part of the traditional explanatory teaching of the schools.</p>
+<p>As to the time when the Sutta-vibhanga and the Khandhakas were compiled, we have important evidence in their silence regarding the well-known Ten Points.</p>
+<p>The long-continued struggle on that question~as important for the history of Buddhism as the Arian controversy for that of Christianity—agitated the whole Buddhist world to its very centre; and-the attempted settlement of it, at the Council of Vesal?, led to a most serious schism in the Buddhist Church. Now the ten expressions in which the question was summarised or catalogued! are (as was pointed out in the Introduction to the Pali Text of the Mahavagga) conspicuous by their absence from the Vibhafiga, and from all, except the last, of the Khandhakas*. The first mention of most of them, and the first use of any one of them as a distinctive war-cry. is found in those last books, which are evidently an appendix to the rest of the Khandhakas, and of an entirely different nature from the earlier ones; for they contain a regular historical ‘account of the two Councils, that of Ragagaha, and that of Vesalt’,<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">11</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">12</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">13</a></sup></p>
+<p>But the Ten Points in dispute were all matters of ecclesiastical law, they all related to observances of the brotherhood, they were in fact questions as to whether or not the ancient Rules should be relaxed or not in these ten respects. Is it possible that in a collection of works like the Vibhafiga and the Khandhakas, which seek to set forth, down to the minutest detail, and even with hair-splitting diffuseness, all that has any relation to the daily life of the Brethren, and .the regulations of the Buddhist Order—is it possible that in such a collection, if, when it was compiled, the struggle on the Ten Points had already burst into flame, there should be no reference at all, even in interpolations, to any one of these ten disputes? That the difference of opinion on the Ten Points remains altogether unnoticed in those parts of the collection where, in the natural order of things, it would be obviously referred to, and that it is only mentioned in an appendix where the Council held on its account is described, shows clearly, in our opinion, that the Vibhaiga and the Khandhakas (save the two last) are older than the Council of Vesali—and, of course, a fortiori that the Patimokkha and the Kammavatas are so too,</p>
+<p>The Council of Vesali is said in the XIIth Khandhaka of the Xullavagga to have taken place a hundred years after the Buddha’s death. This is no doubt a round number; and the exact year of the date of the Buddha’s death is open to question. If it be placed, according to’ the Ceylon chronicles, at exactly 218 years before Asoka’s coronation, it will fall in or about 483 B.c. But the expression ‘218 years’ can in no case be regarded as an absolutely reliable statement of actual fact, and the date of 483 B.C, must therefore be taken subject to a marginal allowance of some decades, And it appears to one of us, for various reasons which he has elsewhere stated at length, that the balance of probability leads to the ¢onclusion that the date of the Ruddha’s Parinibbana must be Division actually contains two. more Khandhakas than the larger. We lay po stress upon these facts, but it confirms the general argument to find little points of this kind tending in the same direction, brought down to the period from 420-400 B.C. We do not enter upon that question here, as the details are intricate, and the result uncertain; and it is sufficient for our present purpose to be able to fix the Council of Vesali, even after making allowance for all possibilities, at within thirty years of 350 B.C.</p>
+<p>We would only point out that there is really no ground for discontent with a result which can be fixed, after all, within a few decades. For what difference does that make in this case? If we had to deal with Grecian history, such a result might well be deemed unsatisfactory. There are differences, both personal and political, between Greece in 480, in 440, and in 400—differences well known to us. But whether we fix the date of an event in India in 480, or in 440, what does it, at present, matter? Who would be bold enough to say that the mention of India in 480 B,C. calls up to his mind a condition of things different from that suggested by the mention of India in 440 B.C., or even in 400 B.C.? We need not therefore take too much to heart the uncertainty of this chronologica! result; though we may regret that our comfort is drawn from no better source than our want of knowledge. The Vibhahga and the Twenty Khandhakas were at that time (circa 350 B.C.) already held in such high repute that no one ventured to alter them; a sanctity of this kind is not acquired without the lapse of a considerable time: and we think it is not going too far to say, Firstly, that these books must have been in existence, as we now have them, within thirty years, earlier or later, of, at least, 360 or 370 B,C. ; Secondly, that the Old Commentary they have pre-" served must be considerably, perhaps fifty years, older; _and Thirdly, that the Kammavaéas and the Patimokkha must be older still. The reader will notice that in the foregoing discussion no” mention has been made of the Fifth Book in the present<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">14</a></sup> division of the Vinaya Pitaka—the Parivara-patha. The reason is that this work, an abstract of the other parts of the Vinaya, is in fact a very much later compilation, and probably the work of a Ceylonese Thera, In some stanzas, - which are found at the end of the Parivara-p4zha, it is stated to have been composed by ‘the highly wise, learned, and skilful Dtpa, after he had inquired here and there into the methods (erally, the way) followed by former teachers'.’ . We have every hope that the foregoing argument will commend itself to our fellow workers as being, in the main, well founded. We now propose to test it by applying it in explanation of several difficult terms and phrases found in the Vinaya Pitaka, which seem to have been hitherto incorrectly interpreted. It has been pointed out that, in the Patimokkha, the offences are arranged in certain classes, called, with reference to the heinousness of the act committed, PAardgika,. Samghadisesa, Pakittiya, Pasidesaniya, and Sekhiya, In other parts of the Vinaya, other offences are called Thulla#daya and Dukka#a. On this nomenclature the Rev. S, Coles has founded a trenchant attack upon Buddhist morality. He says: ‘Beside the Parajikas there are lesser faults, the nature of which is determined by various causes, as will subsequently ‘appear. These are Safighddisesa, Thullaccaya, and Dukka“a faults, and can all be easily remedied, the two latter especially; as, after a fault of this kind’has been committed, the culprit has only to confess to his Upajjhaya (ordaining priest) without much delay, and is then exempted from all evil consequences; but the Saigha-- disesa being more ‘serious (about half a Parajika), a course of penance nas to be submitted to, and confession without delay made to twenty-five superior Bhikkhus, - The nature<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">15</a></sup></p>
+<p>INTRODUCTION XXV and extent of these penances are not defined in the first book of the Vinaya Pitaka, but in others, to which reference will be made when these books are brought under consideration. Suffice it to say, that they can possibly have no deterring effect on crime, but rather form loop-holes through which most enormous and disgusting misdeeds may be committed, and yet the perpetrator may remain not only as a Buddhist, but as a Bhikkhu}’</p>
+<p>Mr. Coles then applies this argument to show that many offences against morality, being only called Dukkafa and not Pardgika, must have been looked upon very leniently, not only by the Buddhists, but by Gotama himself; and that therefore his system .of morality was not of the lofty kind it has usually been supposed to be, but was, in fact, a mere cloak and encouragement to wickedness and crime!</p>
+<p>If Mr. Coles had looked at the Pifaka he was discussing from a historical, instead of from a controversial, point of view, he would scarcely have advanced this argument. The use of the term Dukka‘a does not arise from, nor is it evidence of, a weakness itt moral feeling; but merely of a difference in point of time. It occurs only int -what we have ventured above to call the Notes: that is to say, in the latest portion of the Pifaka. When the author or authors of the final recension of the Vinaya had to speak of an offence not actually mentioned, though implied, in the text before them, they did not presume to call it by any of the names applied in the Patimokkha itself to the classification of offences. They no more dared to add to the number of Paragikas, for instance, than a clergyman would now venture seriously to propgse an addition to the Ten Commandments. Théy miade use of two technical terms (both entirely new ones), namely, Thullaééaya and Dukava (literally, Serious Transgression and Bad-deed), using the former more sparingly, and for graver misdemeanours. No argument based on passages where the word Dukka‘a occurs.can therefore have any force as to the teaching of Gotama himself; and the Bhikkhus, who did use the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">16</a></sup> word, were restrained from using the older term Parigika by a feeling of reverence towards their sacred books—a feéling surely deserving, not of censure, but of sympathy. Again, there are certain terms applied to various parts of the Vinaya itself on which the above historical analysis may throw some light. When Asoka, in the Edict of Bhabra, addressed to the Buddhist Order, exhorted them to take as their authority, among other works, the Vinaya- Samukase, or Abstract of the Vinaya, he may fairly be supposed to have referred to the Patimokkha, which that epithet would very appropriately describe. If it be asked why he did not then call it the Patimokkha, the explanation may be either that that word is more especially a term for the act to be performed, than for the liturgy which shows the way to perform it (though, it was also undoubtedly used as a name of the liturgy), or else that<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">17</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">18</a></sup><sup id="fnref:p31-3"><a class="footnote-ref" href="#fn:p31-3">19</a></sup> council. Surely, if the Edict had’ been addressed to such a council, the fact would have been plainly intimated. It is just possible that Vinaya-Samukase may refer to the Old Commentary as well as to the Patimokkha; but this is not probable, for there is no reason to believe that in Asoka’s time the Old Commentary any longer existed apart from its setting in the Vibhaiga. And Vinaya- Samukase cannot for the reasons above stated mean, as has been supposed, the Parivara-pAsha. As regards the meaning of the word Patimokkha we have the explanation of the Old Commentator in that single passage of his work found, as above pointed out, in the Khandhakas*. He there describes it as ‘the origin, the front (mukha), the chief of the good Dhammas ;” where the word Dhamma means ‘qualities,’ and where the evident inference is that the commentator*® derived Patimokkha from mukha. But, on the other hand, the tradition of the Northern Buddhists, in whose Sanskrit works the word is replaced by Pratimoksha, points to a derivation from the root mu&amp;, It seems scarcely open to doubt that we must, in accordance with this last interpretation, connect the word with mu4, and not with mukha. ‘Pratimukha’ means in. Sanskrit ‘over against, standing close in front.’ How is it possible to derive from that any meaning appropriate as a title for the liturgy of confession called Patimokkha? On the other hand, the derivation from mus is straightforward and simple, Prati-mué# (Atmanep.) means ‘to free one-self, to get rid of;’ and it is precisely through the recitation of this formular, and the answering of the questions contained in it, that the conscience of the member of the Brotherhood<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">20</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">21</a></sup> was set free from the sense of the offence he had incurred}, Patimokkha or Pratimoksha means therefore ‘ Disburdening, Getting free. The lengthening of the first vowel in the Pali word is not without analogies which have been already adduced by Childers. It is certain that the word is older than the present shape of the Formulary now so called; for it is used several times in the Formulary itself, as well as in many of the oldest Suttas. The Old Commentator makes the PAtimokkha ‘the head of the good Dhammas,’ There is a curious passage in the Patimokkha where the Dhammas are said to be included in the Suttas: ‘If a Bhikkhu at the half-monthly recitation of the Pati- ‘nokkha should say, “Now for the first time do I notice that ‘this Dhamma, as one handed down in the Suttas, embraced in the Suttas, gets recited every half-month!” then’ &amp;c.?* _ It is plain here that neither Dhamma nor Sutta is used in the sense to which we are accustomed from the later books, The Dhammas recited half-monthly are those contained in the scheme of offences given in the Patimokkha, and the Suttas must therefore mean the separate clauses of that Formulary. The fact is that the use of the word Sutta is by no means confined in the oldest Pali to the texts of what was afterwards the Sutta Pisaka, nor is it exclusively used either in earlier or later times® in opposition to Vinaya. Thus we find it used again, as we think, of the Rules of the Patimokkha ; and in contrast, as in the rule above quoted, to Dhamma, in Kullavagga IV, 14, 22, 23: ‘This Bhikkhu, of such and such a name, is a preacher<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">22</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">23</a></sup><sup id="fnref:p33-3"><a class="footnote-ref" href="#fn:p33-3">24</a></sup> of the Dhamma; but the Suttas have not been handed down to him, nor the Sutta-Vibhafga.’ ‘This Bhikkhu, of such and such a name, is a preacher of the Dhamma, and the Suttas have been handed down to him, but not the Sutta-Vibhanga’’ So again in the constantly repeated phrase above referred to— ‘If the two Patimokkhas are (or are not, as the connection requires) thoroughly known to a Bhikkhu in their entirety with all their. divisions and explanations, if he have (or have not) thoroughly mastered. them Sutta by Sutta, and Detail by Detail; then’ &amp;c.? —the word Sutta evidently refers to the clauses of the two Patimokkhas; and we find alto in the immediate context the mention of Dhamma or of Vinaya, or of both. It is no doubt true that in one passage of the Maha-parinibbana Sutta (IV, 8-11=pp. 39, 40), Sutta is opposed to Vinaya in much the same way as Sutta Pitaka was afterwards opposed to Vinaya Pifaka; yet the contrast between these two ideas is usually expressed by the apposition of Dhamma to Vinaya’, and the passage in the Maha-parinibbana Sutta stands, so far as we yet know, quite alone. Indeed in the oldest tradition the discourses or conversations now called Suttas seem not to have been called by that name, but are referred to as Suttantas.</p>
+<p>So in the Mah4vagga III, 5, 9,12 mention is made of devout men, or of devout women, who may have been accustomed to recite some well-known Suttanta‘; and — in the next Khandhaka (IV, 15, 4) we find Suttanta, Dhamma, and Vinaya all occurring in one context</p>
+<p>‘It may happen, Brethren, that in some disttict on the day of Pavarand the night may have become far spent<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">25</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">26</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">27</a></sup> while the Brethren are in confusion—some reciting the Dhamma, those versed in the Suttantas intoning some Suttanta together, the custodians of the Vinaya discussing the Vinaya, and the preachers of the Dhamma discoursing about the Dhamma.’ The whole.of these expressions recur in Kullavagga IV, 4, 4; and are found again, with others of a similar character, in Xullavagga VI, 6,2. This last passage is in the Introduction to a fable which of course recurs, as a Gataka, in the GAtaka collection, and with an introduction in almost the same words. We should therefore expect to find there also the epithet suttantika (‘versed in the Suttantas’), if that expression had remained in use as late as the fifth century A.D.; but it is omitted, the Suttantikas having been then long since replaced by those entrusted, not with the whole, but with special portions only, of the Dhamma literature. The word Suttanta was however still in common use at the time when the presumably later books now contained in the Pitakas were composed ; for it occurs in the Anguttara Nikaya', and in a constantly recurring verse in the Buddhavamsa in which it is opposed to Vinaya*, and the word is still used in the MSS. as the title of the more important Suttas. In the passage quoted above from the Xullavagga IV, 14, a4, 23 there is a term Sutta-vibhanga used as the name of some part of the Vinaya literature apparently distinct</p>
+<p>The Atguttara, Nikiya, Paiitaka Nipata (Phayre MS. vol. ii, fol. gi): Ye te Snttanta Tathagatassa bhiviti gambhiré gambhtratth’ lokuttarf suifiatapasisamyutti tesu bha#faminesu na sussissanti no sotam odahissanti na afaitittam upafthipessanti na ka te dhamme uggahetabbam pariyapunitabbam maffissanti; ye pana te suttan(a kathitd kaveyy&amp; Hittakkhara sittabyaiigant bahiraka sAvakabhisit&amp; tesu bhasifiamfnesu ‘sussissanti sotam odahissanti ; &amp;c. Ibid. fol.Aat: Ye te bhikkh@ bahussut&amp; fgatfigama dhammadharf vinayadhara mftikadhara te na sakkakkam suttantam param viltenti, tesam akkayena khinnamilako suttanto hoti apafisarano.</p>
+<p>eee ee a On the form compare the Sanskrit drish/inta, vrittfnta, and siddhanta.</p>
+<p>Suttantam Vinayaf Hipi navaiigam Satthusisanam</p>
+<p>‘Sabbam pariyipusitvana sobhayi Ginasisanam, The phrase is used of various Baddhas in verses 317, 348, 594, 627, and 786 ot the Buddhavamsa. This reference we owe to Dr. Morris. from the Suttas of the Patimokkha. ‘The Suttas have been handed down to him, but not the Suttavibhanga,’ The word recurs only in one other passage}, and that is in the appended Khandhakas of the Xullavagga, in the account of the Council of Vesali*, Seven passages are there quoted from the Patimokkha in condemnation of seven out of the Ten Points raised by the heretics; and in answer to the question, ‘Where was it condemned?’ and before the passages are quoted, the place where the passage was uttered is mentioned, and condemnation is stated to be ‘in the Suttavibhanga,’ Thus Revata says, ‘Is it right, Lord; to drink galogi?’</p>
+<p>Sabbakami replies, ‘ What, Friend, is this galogi?’ Revata: ‘Is it right, Lord, to drink strong drink which not being fermented, is not yet intoxicating?’ Sabbakamt: ‘No, my friend, it is not right,</p>
+<p>Revata: ‘Where has it been condemned?’ Sabbakami: ‘At Kosambf in the Suttavibhanga.’ Revata: ‘ What does he (who drinks galogi) commit ?” Sabbakimi: ‘ He commits the Paéittiya offence of drink- ° ing strong drink and of drinking intoxicating liquors.’ This is a quotation of the PAtittiya Rule, No-5t; but the words quoted do not in fact condemn the drinking of toddy, and neither the Patimokkha nor the Old Commentary contains any: reference to the place, Kosambf, where the words are here said to have been uttered.</p>
+<p>It is only in the introduction afterwards appended (in what is now called the Vibhanga) to the two older works, that Kosambi is mentioned ; and in the appendix following the Rule 51 in the Vibhaiga there are no exceptions which would include galogi. But Kosambt is mentioned in the Introductory History. It is therefore most probable that the term Sutta-vibhafga refers to what is now called the ‘Vibhanga ;. or, if not, at least to that body of traditional teaching (iaclnding the Patimokkha and the Old Commentary) out of which the present Vibhaiiga was composed.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">28</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">29</a></sup> It.may be convenient to make some reference here to the question whether the literature above discussed was handed down by memory only, or by writing. We are justified in, expecting to find, in texts dealing in such minute detail with the daily life of the members of the Buddhist Order, some distinct evidence—and it will be equally distinct whether it consists in actual statement, or in silenceas to writing, and the use of written books. And this expectation is not disappointed. In the first place, there are several passages which confirm in an indisputable manner the existence of the art of writing at the time when the Vinaya texts were put into their present shape. ‘A certain man, who had committed a theft, ran away, and got ordained among the Bhikkhus. Now he was written up in the king’s palace with an injunction that he should be slain wheresoever he should be found?,’— ‘But there occurred to the parents of Upali this consideration: “If Upali should learn writing*, Upali might ‘thus after our decease live at ease, and not be troubled.”’ And in the Vibhanga we find an interesting explanation of the Third Paragika Rule, which lays down that whosoever wilfully kills a man, or brings about his death, must be expelled from the Order. In the Notes on this Rule the Sutta-vibhanga discusses the case of some one causing the death of another by persuading him that suicide is glorious, or that it results in salvation. And in this connection the possibility is considered of these representations being made to the proposed _ victim, not by word of mouth, and not by a messenger, but by writing. ‘He engraves a writing to this effect: “Who so dies, he acquires wealth, or acquires fame, or goes to heaven.” By that writing he is guilty of a Dukkafa offence. The other sees the writing, and, determining to die, is filled<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">30</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">31</a></sup> with painful feelings, (The writer is) guilty of a Thullakkaya offence. He does die. (The writer is) guilty of a Paragika offence.’ And again, with respect to the injunction addressed to the Sisters of the Order not to devote themselves to worldly wisdom (tiraz#h4na-vigg4), the Vibhanga makes an exception in favour of learning to write?*. It is evident therefore that writing was in vogue in the time when the Notes on the Rules were put into their present form, that it was made use of for the publication of official announcements, and for the drawing up of written commiunications in private life;.and that while the knowledge of the art was a possible source of livelihood, it was not confined to ‘clerks,’ but was acquired by ordinary persons, and even by women. But it is a long step from the use of writing for such public or private notifications to the adoption of it for the purpose of recording an extensive and sacred literature and our texts show— and show, as it seems to us, in an equally indisputable manner—that for this latter purpose writing, however well known, had not yet come into use. Had the sacred texts been written down and read, books, manuscripts, and the whole activity therewith connected, must have necessarily played a very important part in the daily life of the members of the Buddhist Order. Now the texts of the Vinaya place clearly enough before our eyes the whole of the ‘personal property,’ so to speak, of the Buddhist Ardmas and VihAras. Every movable thing, down to the smallest and least important domestic utensils, is in some way or other referred to, and its use pointed out; while the use of other articles, not usually found in the Viharas, is mentioned, and condemned. But nowhere do we find the least trace of any reference to manuscripts;<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">32</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">33</a></sup> much less of inks, or pens, or styles, or leaves, or other writing materials.</p>
+<p>And we do find, on the contrary, passages which show the difficulties which arose every time that the memorial tradition by word of mouth of any of the sacred texts was interrupted, or threatened to be interrupted.</p>
+<p>So, for instance, we find the case discussed of no one Bhikkhu, among all the Brethren dwelling in some particular place, knowing the Patimokkha. There was no other way out of the difficulty, save that of one of the Bhikkhus being sent out to some neighbouring fraternity, with the commission there to learn the Patimokkha by heart, either in its full extent (that is, as we take it, all the rules being learnt in full) or at least in abstract’. And again, in a passage already quoted, we hear of the case of an Upasaka; who knows some important Suttanta, and is afraid that the knowledge of it will fade away. So he sends to a fraternity of Bhikkhus, and invites the Brethren to come over to him; and in that case an exception is made to the Rule forbidding the Brethren to travel in the rainy season, provided only that they do not stay away from home longer than seven days*. We may quote in this connection a passage of the same tendency from the Afguttara NikAya, in which, among the circumstances hurtful to the security and the propagation of the Buddhist faith, the possibility is mentioned of the well-instructed Bhikkhus neglecting to take pains to hand on to others the Suttantas which they know. Then, when they have passed away, ‘the root of that Suttanta is cut off, and it finds no place of refuge*’ It is very plain from these last passages that the Buddhist community in its earliest days did not think of the<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">34</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">35</a></sup><sup id="fnref:p39-3"><a class="footnote-ref" href="#fn:p39-3">36</a></sup> possibility of using writing as a means of guarding against such painful accidents. Can this have arisen from any belief that writing the books would have been an irreverent treatment of them? We cannot think that among such a community as that of the Buddhists-—-who were so advanced in their views that they deliberately adopted the language of the people, and even took no thought, within the ranks of their community, of caste—any such consideration would have prevailed. It seems much more probable that, at the date referred to, the art of writing had not been taken’ advantage of for the purposes of any kind of literature; but that its use was wholly confined to recording short messages or notes, or private letters, or advertisements of a public character ~a result which may well have been due to the want of any practical material on which to engrave the letters that were nevertheless evidently known!. On the texts above quoted, and the inferences which may fairly be drawn from them, we would base two re~- marks. Firstly, that-there can be no reasonable ground for doubting the correctness of the ancient tradition preserved in the well-known verse of the Ceylon Chroniclers, when, speaking of the time of Vata Gamawi, who began to reign 88 B.C., they say, — ‘The text of the Three Pitakas, and the Commentary too thereon, The wise Bhikkhus of former time had handed down by word of mouth: The then Bhikkhus, perceiving how all beings do decay, Meeting together, wrote them in books, that the Dhamma might last long 2’ But, secondly, though we must therefore believe that the<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">37</a></sup> Vinaya, before it was reduced to writing, was handed down for about three hundred years solely by memory, and that it lived only in the minds of the Vinayadhar§, the Bhikkhus ‘who were versed in the Vinaya,’ we do not think it is at all necessary, or even possible, to impugn the substantial accuracy of the texts handed down in a manner that seems, to moderns, so unsafe. The Text, as it lies before us, stands so well against all proofs, whether we compare its different parts one with another, or with the little that is yet known of its northern counterparts’, that we are justified in regarding these Pali books as in fact the authentic mirror of the old Magadhi text as fixed in the central schools of the most ancient Buddhist Church. That text, in the dialect of Magadha, may have been lost to us, once for all; and we can scarcely hope, unless some isolated sentences may hereafter be found preserved here and there in Inscriptions, that this loss will ever be, even partially, made good. But we may well be thankful that the faithful zeal and industry of these old monks has preserved for us a translation, in a dialect so nearly allied to the original, and in so perfect and trustworthy a state as the P4li version of the Vinaya still undoubtedly presents.</p>
+<p>BA 47 2h by We trust that the choice we have made. from the literaee a ae ae ee ee ture of the Vinaya Pi/aka for insertion in this Collection of Translations from the Sacred Books of the East will be considered to need little justification. As the oldest and in many respects most important material of the Vinaya literature we have included a version of the Patimokkha; though confining ourselves to the Bhikkhu-Patimokkha,<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">38</a></sup> as our predecessors, Mr. Dickson and Professor Minayeff, have done before us. We could not consider, even after their labours, that a new translation of this difficult text would be superfluous. And of the younger literature we have confined ourselves to the Khandhakas, both because these books, in their variety, and in the fulness of their contents, are better calculated to afford a correct view of the conditions, and the life, of that oldest and most influential of the many monkish orders, the Buddhist Samgha; and also because the Sutta-vibhafiga is little more than an expansion of the Patimokkha, which we have already, for the reasons just stated, determined to include’.</p>
+<p>T. W. RHYS DAVIDS.</p>
+<p>H. OLDENBERG. November, 1880.<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">39</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0043.jpg" alt="Page 43 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="892">
+<figcaption><strong>Scan page 43.</strong> Page 43 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 14–43 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vinaya_Texts:_Part_I/nid=2565607">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>These books constitute that part of the sacred literature of the Buddhists which contains the regulations for the outward life of the members of the Buddhist Samgha—nearly the oldest, and probably the most influential, of all Fraternities of monks.</p>
+<p>It is impossible to frame any narrower definition of the Vinaya than this, since the gradual change of circumstances. in the Fraternity resulted in a gradual change also in the Vinaya itself. To give any more detailed account of what the Vinaya-is,-it will be necessary to trace what can be at “present ascertained of its history; to show—that is, so far as it is yet possible to do so—the causes which led to the establishment of the oldest Rules and Ceremonies of the Order, and to follow step by step the accretions of new literary work around this older nucleus,</p>
+<p>For this purpose we propose to consider first the Rules of the work called the Patimokkha; for the later texts presuppose its existence. It is one of the oldest, if not the oldest, of all Buddhist text-books ; and it has been&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>The opening sentence only is found in the Mah&amp;vagga. See below, p. xv.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>Mahavagga II, 1, 1. * Ibid. 1, 4, 2.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Phayre MS,, vol.i fol. kau. * Kullavagga XI. 3In the Ceylon Chrosklers (Dipavamsa, Bhinaviras 4 and 5) Upali even becomes the first in a series of [Skt.] or‘ Chiefs of the Vinaya;’ but no such office is known to the older tradition; and had it existed it would certainly have been mentioned in connection with the dispate about the scalled Ten Points of the Vinaya at the Council of Vesalt.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>For instance, regulations as to the conduct of Brethren towards Sisters come together in Pitittiya 21-30; those about meal-times in Patittiya 31-40; shout conduct in relation to armies in Patittiya 48-50.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>For instance, Patittiya 5, 6, and 43-45; and again, Padittiya 20 and 62, &amp;c,&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>With the following paragraphs should be compared H. Oldenberg in the Inttoduetion to his edition of the Pali text of the Vinaya, vol, i pp. xvi and following.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>See, for’ instance, the comparison made by Oldenberg in the Introduction to his edition of the text, vol. i, p. xviii, The Old Commentary follows of course the passage there referred to in the Patimokkha.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>No ke Upali bhikkhuno ubhayfni Patimokkhiini vitthArena svigatiai honti suvibhatténi suppavattini suvinitsAitiini suttato anuvyafiganaso, idam pan’ &amp;vaso kattha vuttam Bhagavata "ti iti puf#to na samp@yati, tdssa bhavanti vattfro: Tigha five fyasma Vinayam pariyapunassi ‘ti: iti 'ssa bhavaati vattro.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>? Mr. Dickson has given us an excellent text of the Upasampadi-kammavata; and if were much to be wished that the rest of them should also be published. Mr. Clough has given a translation of six others in ‘Miscellaneous Translations a London, 1834; and the Liverpool Free Library has&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Sifgilona, dvatgula, &amp;c. (Kullavagga XII, 1, 10).&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>That is, as war-cries; gatariparagata occurs in the sense of the. precious metals.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>In the present division of the Khandhakas into two parts, called the Larger and Smaller Divisions (Mah&amp;- and Kulla-vagga), there are ten Khandhakas.in the first Division, and ten, apart from this appendix, in the second Division. Without the appended two last Khandhakas the so-called smaller Division is really considerably smaller than the larger Division; and there is therefore.a good reason for the name which was given toit. With the two last Khan. dhakas the difference in length of the two Divisions as a whole is not sufficiently striking to account satisfactorily for the choice of their names; and the smaller&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>See the dissertation on this subject in Rhys Davids’s ‘Ancient Coins and Measures of Ceylon ;’ and, more shortly, the close of the Introduction to his ‘Buddhist Suttas from the Pali.’&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Pubbittariyamaggas ia putksitva da tahim tahin, Dtpo niima mabapafifid sutadharo vikakkhano ‘ Imam vitthirasamkhepam sagghimaggena magghime Kintayitva likhApesi sissakinam sukhivaham.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Journal of the Ceylon Asiatic Society, 1867-1870, p. 155.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>the work was known under both designations. We would just add, in passing, that, in the passage in question, the reading samukase (samutkarsha), instead of the formerly accepted samAkase, is quite clear in General Cunpingham’s lithograph?; and the generally. accepted view that the Edict was addressed to a council, and is therefore an authoritative confirmation of the Ceylon traditions regarding the Council of Patna, ought to be re-considered. The Edict merely says: ‘King Devanampiya of Magadha salutes the Samgha’ (that is, the Order, or the Community, of Bhikkhus)*, Without desiring to throw any doubt upon the reality of the Council of Patna, we are driven to the conclusion that such an expression as ‘the Samgha’ could not have been meant to: describe a formal&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>«Corpus Inscriptionum Indicarum,’ pl. xv.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-3">
+<p>Burnouf translated ‘a l'assemblée du Magadha,’ and Wilson, ‘to the venerable assembly of Magadha’ (see ‘Corpus,’ &amp;c., p. #31); but the reading is clearly Magadhe in the ‘Corpus,’ while the older facsimile in the Journal of the Bengal Asiatic Society (ix. 618) had the impossible form Magdhem. Even if we could read Magadham samgham (an expression for which we know no parallel), the above remarks would still hold good. Compare further Professor Kem in the ‘ Jaartelling der Zuidelijke Buddhisten,’ pp. 30-35.&#160;<a class="footnote-backref" href="#fnref:p31-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Patimokkhan ti adim etam mukham etam. pamukham etam kusalinam dhamminam, tena vutkati pitimokkhan ti. Mahavagga I, 3, 4.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>We use the phrase ‘Old Commentator’ for convenience only. The commentary was, no doubt, handed down by tradition in the Buddhist schools; and there is‘no reason to believe that it was the work of any one mind,&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Compare Mahiivagga IT, 3, 3-&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>Yo pana bhikkhu anvaddhamisam Patimokkhe uddissamfne evam vadeyya; idfn’ eva kho aham ginimi, ayam pi kira dhammo suttigato suttapariyapanno anvaddhamfsam uddesam fgakkAatiti, tat de...(the 7grd Pétittiya, quoted in Xullavagga III, 34, 2).&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-3">
+<p>Though more especially concerned here with the earlier use of the word: Sutta, it may be well to remind our readers of the name Suttadhar&amp; applied in the Sumatgala Vildsint to secular lawyers (see Alwis, ‘Introd.’ &amp;c., p, 100).&#160;<a class="footnote-backref" href="#fnref:p33-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Suttam tassa Agatam na Suttavibhatigam. On the latter term see below, ? Ubhayani nu kho Patimokkh4ni vitthérena svigataéni suvibhattini suppavattini suyinitsAitfini suttato anuvyafganaso (Mahdvagga I, 36,14; I, 37,14 Kullavagga IV, 14,19; IX, 5,1). Anuvyafigana may perhaps refer here to the Old Commentary.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>Compare H. Oldenberg’s Introduction to his edition of the Mahivagga, pp. 7 and following.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>Abhiffiatam vi Surtantam bhawati.&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>That is, of the Vinaya Pitaka. We are not certain that it may not be found in the Sutta Pifaka,&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Kullavagga [Skt.] a, 8.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Aiiftataro puriso Aorikam katvi paliyitva bhikkhfisu pabbagito hoti. So 4a rafifio antepure likhito hoti yattha passitabbo tattha hantabbo 'ti (Mahavages I, 43).&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Sake kho Upilll lekham sikkheyya (Mahivagga I, 49, 1).&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Lekham Aftindati yo evam marati so dhanam va labhati yasam va labhati saggam va gakkAatiti. Akkharakkhardya patti dukkasassa. Lekham passitva marissimiti dukkham vedanam uppadeti, Apatti thullabFayassa. Maruti, Apatti pirfigikassa.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Anfpatti lekham pariy&amp;pusiti (Bhikkhun!-Patimokkha, Piltittiya 49),</p>
+<p>[13] c&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Mahitvagga II, 17, 5.6. On this meaning of vittharena and -samkhittena see also Mah&amp;vagga II, 15, 1. 2.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Mahfvagga II, 5, 9.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-3">
+<p>Katukka-Nipata (Phayre MS: vol. i, fol. nf); and repeated in the Paftkaka- Nipta (ibid. vol. ii. fol. A&amp;A): Ye te bhikkhQ bahussut@ fgatigama dhammadharé vinayadhard mitikddhar&amp; te na sakkatiam suttantam param viltenti tesam abkayena Atinnamilako suttanto hoti apasisarano,&#160;<a class="footnote-backref" href="#fnref:p39-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Compare Bumell, ‘Elements of South Indian Palaeography,’ p.-10.</p>
+<p>vanisa XX, 20, 21; Mahfvamsa, p. 207. . As the stanza is common to both works it is taken in all probability, word for word, from the Old Commentary in Simhalese, the Sthala/sAakath&amp;, preserved Jn the Mahavihfra in Anuridhapura, See H. Oldenberg's Introduction to his edition of the Dipa- Vanesa.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>How little this is, is apparent from the fact that Burnouf, who had studied all those that were then accessible, did not even find the words parigika and samghiidisesa (Introduction, &amp;c,, p. 301), To the Tibetan texts Csoma Kérdsi has devoted a few pages (‘ Analysis of the Dulva’ in Asiatic Researches, -vol. xx. pp. 45 and foll.) Of the Chinese we have only the brief notices of M. Rémusat (Foe Koue Ki, pp. 104 and foll.) and of Mr. Beal (in H. Oldenberg’s Introduction to the Vinaya, vol. i. pp. xliv, xlv). The last scholar also mentions several Vinaya works, of the contents of which however nothing further is known, in his Catalogue of Chinese Buddhist Works now in the India Office</p>
+<p>Ak fat Library (pp. 67-71).&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>For the Upasampada-kammavata see the passages recurring in the Khandhakas as pointed out above, p. xix.” _ Appitionat Nore on Manfvacea III, 2, 2 (vassupaniyiké). As entering upon Vassa is called vassam upagaéAfati or vassam upeti, we believe that upan4yik4, the final member of the compound vassupan4yik4 (entrance upon Vassa), must not be derived from upa-ni, but from upa-i (upan-i). Comp. Satapatha-Brahmasa II, 3, 2, 2: ahar-ahar vai Nado Naishidho Yamam raganam dakshimata upanayati (Sayana:.upagatsAati). The preposition upan contained in upan-ayati will be treated of by Professor Tox. Scumrot in the 26th volume of Kuhn’s Zeitschrift.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="patimokkha.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PATIMOKKHA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PATIMOKKHA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

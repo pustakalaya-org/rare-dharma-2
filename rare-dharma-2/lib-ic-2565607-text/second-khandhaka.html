@@ -1,0 +1,897 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565607-text/second-khandhaka.html">
+<link rel="prev" href="mahavagga.html">
+<link rel="next" href="third-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. SECOND KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-second-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. SECOND KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vinaya Texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="patimokkha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PATIMOKKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAHAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. SECOND KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="second-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. SECOND KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-second-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SECOND KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="third-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THIRD KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-second-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SECOND KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-second-khandhaka">Chapter 3: SECOND KHANDHAKA<a class="headerlink" href="#chapter-3-second-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="31-second-khandhaka">3.1 SECOND KHANDHAKA<a class="headerlink" href="#31-second-khandhaka" title="Permanent link">&para;</a></h2>
+<p>(THE UPOSATHA CEREMONY, AND THE PATIMOKKHA.)</p>
+<p>1. At that time the. blessed Buddha dwelt near Ragagaha, on the GiggakQZa mountain (‘the Vulture’s Peak’). At that time the Paribbagakas belonging to Titthiya schools assembled on the fourteenth, fifteenth, and eighth day of each half month? and recited their Dhamma., The people, went to them in order to hear the Dhamma. They’ were filled with favour towards, and were filled with. faith in, the Paribbagakas belonging to Titthiya schools; the Paribbagakas belonging to Titthiya schools gained adherents.</p>
+<p>2. Now when the Magadha king Seniya Bimbisdra was alone, and had retired into solitude, the following consideration presented itself to his mind ‘The Paribbagakas belonging to Titthiya schools assemble now on the fourteenth, fifteenth, and eighth day of each half month and recite their Dhamma. The people go to them in order to hear the Dhamma. They are filled with favour towards, and are filled with faith in, the Paribbagakas who belong to Titthiya<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">1</a></sup> schools; the Paribbagakas who belong to Titthiya schools gain adherents. What if the reverend ones (the Buddhist Bhikkhus) were to assemble also on the fourteenth, fifteenth, and eighth day of each half month.’</p>
+<p>3. Then the Magadha king Seniya Bimbisara went to the place where the Blessed One was; having approached him and having respectfully saluted the Blessed One, he sat down near him, Sitting near him the Magadha king Seniya Bimbisara said to the Blessed One: ‘Lord, when I was alone and had retired into solitude, the following consideration presented itself to my mind: “ The Paribbagakas, &amp;c.; what if the reverend ones were to assemble also on the fourteenth, fifteenth, and eighth day of each half month.” Well, Lord, let the reverend ones assemble also on the fourteenth, fifteenth, and eighth day of each half month.’</p>
+<p>4. Then the Blessed One taught, incited, animated, and gladdened the Magadha king Seniya Bimbis4ra by religious discourse ; and the Magadha king Seniya Bimbisara, having been taught. . . . and gladdened by the Blessed One by religious discourse, rose from his seat, respectfully saluted the Blessed One, passed round him with his right side towards him, and went away.</p>
+<p>In consequence of that and on this occasion the Blessed One, after having delivered a religious discourse, thus addressed the Bhikkhus: ‘I prescribe, O Bhikkhus, that you assemble on the fourteenth, fifteenth, and eighth day of each month.’</p>
+<p>At that time the Bhikkhus, considering that the Blessed One had ordered «nem to assemble on the fourteenth &amp;c. day of each half month, assembled on the fourteenth &amp;c. day of each half month and sat there silent. The people went to them in order to hear the Dhamma. They were annoyed, murmured, and became angry: ‘How can the Sakyaputtiya Samavzas, when they have assembled on the fourteenth &amp;c. day of each half month, sit there silent, like the dumb, or like hogs? Ought they not to recite the Dhamma, when they have assembled ?’’ Some Bhikkhus heard those people that were annoyed, murmured, and had become angry; these Bhikkhus told this thing to the Blessed One. In consequence of that and on this occasion the Blessed One, after having delivered a religious discourse, thus addressed the Bhikkhus: ‘I prescribe, O Bhikkhus, that you recite the Dhamma, when you have assembled on the fourteenth &amp;c. day of each half month.’</p>
+<p>1. Now when the Blessed One was alone and had retired into solitude, the following consideration presented itself to his mind: ‘What if I were to prescribe that the Bhikkhus recite. as the Patimokkha? the precepts which I have promulgated to<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">2</a></sup> them ; this will be their Uposatha service (service of the fast-day).’</p>
+<p>2. And the Blessed One, having left the solitude in the evening, in consequence of that and on this occasion, after having delivered a religious discourse, thus addressed the Bhikkhus: ‘When I was alone, O Bhikkhus, and had retired into solitude, the following consideration, &amp;c., this will be their Uposatha service. I prescribe you, O Bhikkhus, to recite the Patimokkha.</p>
+<p>3. ‘And you ought, O Bhikkhus, to recite it in this way: Let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “ Let the Samgha, reverend Sirs, hear me. To-day it is Uposatha, the fifteenth (of the half month). If the Samgha- is ready, let the Samgha hold the Uposatha service and recite the Patimokkha. What ought to be first done by the Samgha? Proclaim the pdrisuddhi‘, Sirs. I will recite the PAtimokkha.”</p>
+<p>‘We hear it well and fix well the mind on it all of us?.”</p>
+<p>‘“ He who has committed an offence, may confess it; if there is no offence, you should remain silent; from your being silent I shall understand that the reverend brethen are pure (from offences). Asa single person that has been asked a question, answers it, the same is the matter if before an<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">3</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">4</a></sup> assembly like this a question has been solemnly proclaimed three times: if a Bhikkhu, after a threefold proclamation, does not confess an existing offence which he remembers, he commits an intentional falsehood. Now, reverend brethren, an intentional falsehood has been declared an impediment! by the Blessed One. Therefore, by a Bhikkhu who has committed (an offence); and remembers it, and desires to become pure, an existing offence should be confessed; for if it has been confessed, it is treated duly.”’ 4” ‘Patimokkham;’ it is the beginning, it is the face (mukham), it is the principal (pamukham) of good qualities; therefore it is called ‘patimokkham’®,’</p>
+<p>‘Ayasmanto:’ this word ‘Ayasmanto’ is an expression of friendliness, an expression of respect, an appellation that infers respectfulness and reverence. ‘Uddisissami:’ I will pronounce, I will show, I will proclaim, I will establish, I will unveil, I will distinguish, I will make evident, I will declare, ‘Tam’ (it): this refers to the Patimokkha. ‘Sabbe va santa’ (all of us): as many as are present in that assembly, aged, young, and middle-aged (Bhikkhus), are denoted by ‘sabbe va santa‘ ‘Sadhukam suzoma’ (we hear it well): admit-<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">5</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">6</a></sup><sup id="fnref:p288-3"><a class="footnote-ref" href="#fn:p288-3">7</a></sup><sup id="fnref:p288-4"><a class="footnote-ref" href="#fn:p288-4">8</a></sup> ting its authority, fixing our minds on it, we repeat the whole of it in our thoughts. «*Manasikaroma’ (we fix our minds on it): we listen to it with concentrated, not perplexed, not confused thoughts.</p>
+<p>5. ‘Yassa siya 4patti’ (he who has committed an offence) : he who, whether an aged or young or middle-aged Bhikkhu, has committed some offence belonging to the five classes of offences or to the seven classes of offences}.</p>
+<p>‘So 4vikareyya:’ he may show it, unveil it, make it evident, declare it before the Samgha (the full chapter of Bhikkhus), or before a small number, or before one person.</p>
+<p>‘Asanti Apatti’ (a non-existing offence): offence which has not been committed, or which has been committed and atoned for. ‘Tunhi bhavitabbam’ (he ought to remain silent): he ought to accept (the recitation of the Patimokkha without any answer), he ought not to utter anything.</p>
+<p>‘Parisuddha ’ti vedissAmi’ (I shall understand that they are pure): I shall infer, I shall know.</p>
+<p>6. ‘Yatha kho pana pakséekapuéthassa veyyakarazam hoti’ (as a single person that has been asked a question answers it); as a single person that has been asked a question by another one, would answer it, thus (those who are present) in that assembly ought to understand: ‘ He asks me.’<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">9</a></sup></p>
+<p>‘Evarip4 parisa’ (an assembly like this): this refers to the assembly of Bhikkhus.</p>
+<p>‘Yavatatiyam anussAvitam hoti’ (it has been solemnly proclaimed three times): it has been solemnly proclaimed once, and the second time, and the third time.</p>
+<p>‘Saram4no’ (remembering it): knowing it, being conscious of it.</p>
+<p>‘Santi apatti’ (an existing o:!ence): an offence which has been committed, or which has been committed and not been atoned for.</p>
+<p>‘Navikareyya:’ he does not show it, he does not unveil it, he does not make it evident, he does not declare it before the Samgha, or before a small chapter, or before one person.</p>
+<p>7. ‘Sampaganamusavad’ assa hoti’ (he commits an intentional falsehood): what is intentional falsehood? It isa sin’.</p>
+<p>‘Antardyiko dhammo vitto bhagavata’ (it has been declared an impediment by the Blessed One): an impediment to what? An impediment to the attainment of the first Giana, an impediment to the attainment of the second ... third ... fourth Ghana, an impediment to the attainment of the Ghanas, Vimokkhas*, Samadhis (states of self-concentration), Sam4pattis (the eight attainments of the four G/Anas and four of the eight Virnokkhas),<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">10</a></sup><sup id="fnref:p290-2"><a class="footnote-ref" href="#fn:p290-2">11</a></sup> the states of renunciation, of escape (from the world), of seclusion, of (all) good qualities,</p>
+<p>‘Tasm4:’ for that reason.</p>
+<p>‘Saramanena’ (by him who remembers it): by him who knows it and is conscious of it.</p>
+<p>‘Visuddhapekkhena’ (by him who desires to become pure): by him who wishes to atone for it and to make himself pure of it.</p>
+<p>8. ‘Santi Apatti’... (see § 6).</p>
+<p>‘AvikAtabba’ (it is to be confessed): it is to be confessed before the Samgha, or before a small chapter, or before one person.’</p>
+<p>‘Avikatd hi’ssa phAsu hoti’ (for if it has been confessed, it is treated duly): duly for what purpose? In the due way for the attainment of the first Ghana (and so on, as in § 7, down to:) of (all) good qualities.</p>
+<p>ee ee Se</p>
+<p>—_—_—oS Se ae eee</p>
+<p>1. At that time the Bhikkhus, considering that the Patimokkha recitation had been instituted by the Blessed One, recited the Patimokkha every day.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘ The Patimokkha, O Bhikkhus, is not to be recited every day. He who recites it (every day), commits a dukka/a offence. I ordain, O Bhikkhus, to recite the Patimokkha on the Uposatha day.’</p>
+<p>2. At that time the Bhikkhus, considering that it had been prescribed by the Blessed One to recite the Patimokkha on the U posatha day, recited the Patimokkha three times each half month, on the fourteenth, fifteenth, and eighth day of each half month. They told this thing to the Blessed One.</p>
+<p>‘ The Patimokkha, O Bhikkhus, is not to be recited three times each half month. He who recites it (three times), commits a dukkaZa offence. I prescribe, O Bhikkhus, that you recite the Patimokkha once each half month, on the fourteenth or on the fifteenth day.’</p>
+<p>1, At that time the AA/abbaggiya Bhikkhus recited the P&amp;timokkha according as they lived together, every one before his own companions. They told this thing to the Blessed One.</p>
+<p>‘ The Patimokkha, O Bhikkhus, is not to be recited according as (the Bhikkhus) ‘live together, by every one before his own companions. He who recites it (in that way), commits a dukkaZa offence. I prescribe, O Bhikkhus, that the Uposatha service is to be held by the complete fraternity.’</p>
+<p>2. Now the Bhikkhus thought: ‘The Blessed One has prescribed that the Uposatha service is to be held by the complete fraternity. How far does completeness extend, as far as one residence (or one district), or all over the earth?’ They told this thing to the Blessed One. ‘I prescribe, O Bhikkhus, that completeness is to extend as far as one residence.’</p>
+<p>3. At that time the reverend Maha Kappina dwelt near Ragagaha, in the deer park of Maddakuééhi. Now (one day) when the reverend Maha Kappina was alone and had retired into solitude, the following consideration presented itself to his mind: ‘Shall I go to the Uposatha service or shall I not go? Shall I go to the functions of the Order or shall I not go? Indeed I have become pure by the highest purity (i.e. 1 have reached Arahatship or Nirvana).</p>
+<p>4. Then the Blessed One, understanding by the. power of his mind the reflection which had arisen in Maha Kappina’s mind, disappeared from the GigghakQfa mountain and appeared in the deer park of Maddaku44Ai, before the reverend Maha Kappina (as quickly) as-a strong man might stretch his bent arm out, or draw his outstretched arm back, The Blessed One sat down on a seat laid out for him, and the reverend Maha Kappina, after having respectfully saluted the Blessed One, sat down also near him.</p>
+<p>5. When the reverend Maha Kappina was seated near him, the Blessed One said to him: ‘When you were alone, Kappina, and had retired into solitude, has not the following consideration presented itself to your mind: “Shall I go (&amp;c., as in § 3 down to:) by the highest purity?”’</p>
+<p>‘Even so, Lord.’</p>
+<p>‘If you Brahmazas do not honour, do not regard, do not revere, do not pay reverence to the Uposatha, who will then honour, regard, revere, pay reverence to the Uposatha? Go to the Uposatha, O Brahmama, do not neglect to go; go to the functions of the Order, do not neglect to go.’ The reverend Maha Kappina promised the Blessed One to do so (by saying), ‘Even so, Lord. . 6 Then, having taught, incited, animated, and gladdened the reverend Maha Kappina by a religious discourse, the Blessed One disappeared from the deer park of Maddaku£4Ai, from the presence of the reverend Maha Kappina, and appeared on the Gigghak(fa mountain (as quickly) as a strong man might stretch his bent arm out, or draw his outstretched arm back.</p>
+<p>Now the Bhikkhus thought: ‘The Blessed One has prescribed that completeness (of the assembled fraternity) is to extend as far as one residence'. Now how far does one residence extend ?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that you determine a boundary. And it ought to be determined, O Bhikkhus, in this way: First the landmarks are to be proclaimed: a landmark consisting in a mountain, in a rock, in a wood, in a tree, in a path, in an anthill, in a river, in a piece of water. The landmarks having been proclaimed, let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. If the Samgha is ready, let the Samgha, as the landmarks have been proclaimed all around, by these landmarks determine the boundary for common residence and communion of Uposatha. This is the #atti. Let the Samgha, reverend Sirs, hear me. The Samgha determines the boundary (&amp;c., as above). Thus I understand.”’</p>
+<p>1. At that time the Azabbaggiya Bhikkhus, considering that fixing of boundaries had been<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">12</a></sup> prescribed by the Blessed One, fixed boundaries of excessive extension, of four yoganas, five yoganas, six yoganas. The Bhikkhus who came to the Uposatha, arrived when the PAtimokkha was being recited, or when it had just been recited, or they were obliged to stay the night on the way.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>Let no one, O Bhikkhus, determine a boundary of excessive extension, of four, five, or six yoganas. He who determines (such a boundary), commits a dukka¢a offence. I prescribe, O Bhikkhus, that you determine boundaries of three yoganas’ extent at most.’</p>
+<p>2. At that time the X/abbaggiya Bhikkhus determined a boundary which extended to the opposite side of a river. The Bhikkhus who came to the Uposatha, were carried down (by the river), and their alms-bowls and robes were carried away.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Let no one, O Bhikkhus, determine a bounaary which extends to the opposite side of a river. He who determines (such a boundary), commits a dukkaéa offence. I allow you, O Bhikkhus, if there is a regular communication by a ferry boat or a dike, at such places to determine a boundary which extends also to the opposite side of the river.’</p>
+<p>1. At that time the Bhikkhus recited the P&amp;atimokkha in their successive cells without appointing (a certain place for doing so). The Bhikkhus who arrived (from distant places), did not know where the Uposatha was to be held that day.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Let no one, O Bhikkhus, recite the Patimokkha in the successive cells without appointing a certain place for it. He who recites it (in this way), commits a dukka¢a offence. I prescribe, O Bhikkhus, the holding of Uposatha after having fixed upon an Uposatha hall, wherever the Samgha likes, a Vih4ra, or an Addhayoga, or a storied building, or a house, ora cave’. And you ought to appoint it in this way:</p>
+<p>2. ‘Let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. If the Samgha is ready, let the Samgha appoint the Vihdra called N. N. to be our Uposatha hall. This is the #atti. Let the Samgha, reverend Sirs, hear me. The Samgha appoints, &amp;c, Thus I understand.”’</p>
+<p>3. At that time there were in a certain residence (or district) two Uposatha halls fixed upon. The Bhikkhus assembled in both places, because (some of them) thought, ‘The Uposatha will be held here;’ (and some), ‘It will be held there.’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Let no one, O Bhikkhu&amp;, fix upon two Uposatha halls in one district. He who does so, commits a dukka/Za offence. I ordain, O Bhikkhus, the abolishing of one of them’, and the holding of Uposatha (only) in one place. 4. ‘And you ought to abolish it, O Bhikkhus, in this way: Let a learned, competent Bhikkhu pro-<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">13</a></sup><sup id="fnref:p296-2"><a class="footnote-ref" href="#fn:p296-2">14</a></sup> claim the following #atti before the Samgha: “ Let the Samgha, reverend Sirs, hear me. If the Samgha is ready, the Samgha may abolish the Uposatha hall called N.N. This is the #atti. Let the Samgha, &amp;c, Thus I understand.”’</p>
+<p>1, At that time in a certain district too small an Uposatha hall had been appointed. On the day of Uposatha a great assembly of Bhikkhus met together. The Bhikkhus heard the Patimokkha sitting outside the site fixed upon. Now those Bhikkhus thought: ‘The Blessed One has promulgated the precept that Uposatha is to be held after an Uposatha hall has been fixed upon, and we have heard the Patimokkha sitting outside the site fixed upon. Have we therefore (duly) held Uposatha or have we not held it ?’</p>
+<p>They told this thing to the Blessed One. - ‘Whether (a Bhikkhu) be seated inside or outside the site ‘fixed upon, provided he hears the Patimokkha, Uposatha has been duly held by him.</p>
+<p>2. ‘ Therefore,O Bhikkhus, let the Samgha determine as large an uposatha-pamukha’as it desires. And it ought to be determined, O Bhikkhus, in this way: First the landmarks are to be proclaimed. The landmarks having been proclaimed, let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. If the Samgha is ready, let the Samgha, as the landmarks have been proclaimed all around, determine an uposathapamukha by these landmarks. This is the #atti, Let the Samgha, &amp;c. Thus I understand,”’</p>
+<p>At that time in a certain district on the day of Uposatha the young Bhikkhus, who had assembled first, thought: ‘The Theras do not come yet,’ and went away. The Uposatha service was held after the right time.</p>
+<p>They told this thing to the Blessed One. ‘I prescribe, O Bhikkhus, that on the Uposatha day the Theras ought to assemble first.’</p>
+<p>At that time there were at Ragagaha several residences (of Bhikkhus) within the same boundary.: Now the Bhikkhus quarrelled: (some of them said), ‘The Uposatha shall be held in our residence ;’ (others said), ‘It shall be held in our residence.’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘There are, O Bhikkhus, several (Bhikkhu) residences within the same boundary; now the Bhikkhus quarrel : (some of them say), “ The Uposatha shall be held in our residence ;” (others say), “It shall be held in our residence.” Let those Bhikkhus, O Bhikkhus, assemble in one place all of them and hold Uposatha there, or let them assemble where the senior Bhikkhu dwells and hold Uposatha there. But in no case is Uposatha to be held by an incomplete congregation. He who holds it (in that way), commits a dukka/a offence.’</p>
+<p>1. At that time the reverend Maha Kassapa, when going to the Uposatha from Andhakavinda to Ragagaha, and crossing a river on his way, was nearly! being carried away (by the river)?; and his robes got wet. The Bhikkhus said to the reverend Maha Kassapa: ‘How have your robes got wet, friend?’ (He replied): ‘As I was going, friends, to the Uposatha from Andhakavinda to Ragagaha, and crossing a river on my way, I was nearly being carried away (by the river); thus my robes have become wet.’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Let the Samgha, O Bhikkhus, confer on the boundary which it has determined for common<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">15</a></sup><sup id="fnref:p299-2"><a class="footnote-ref" href="#fn:p299-2">16</a></sup> residence and for communion of Uposatha, the character of ti#ivarena avippavasa?.</p>
+<p>2, ‘And you ought, O Bhikkhus, to confer on it this character in this way: Let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “ Let the Samgha, reverend Sirs, hear me. If the Samgha is ready, let the Samgha confer’ on the boundary which the Samgha has determined for common residence and for communion of Uposatha, the character of tiéivarena avippavdsa. This is the #atti. Let the Samgha (&amp;c.,as above). Thus I understand.”’</p>
+<p>3. At that time the Bhikkhus, considering that the Blessed One had ordained the conferring of the character of tiéivarena avippavasa (on the boundaries), deposited their robes in a house. Those robes were lost, burnt, or eaten by rats; the Bhikkhus were badly dressed and had coarse robes. (Other) Bhikkhus said: ‘How comes it that you are badly dressed, friends, and that you have coarse robes?’ (They replied): ‘Considering, friends, that the Blessed One had ordained the conferring (on the boundaries) of the character of tiéitvarena avippavadsa, we deposited our robes in a house; the robes have been lost, burnt, or eaten by rats;<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">17</a></sup> therefore we are badly dressed and have coarse ' robes.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Let? the Samgha, O Bhikkhus, confer on the boundary which it has determined for common residence and for communion of Uposatha, the character of tiZivarena avippavasa, excepting villages and the neighbourhood of villages*.</p>
+<p>4. ‘And you ought, O Bhikkhus, to confer on it this character in this way, &amp;c.* .5. ‘Let him who determines a boundary, O Bhikkhus, first determine the boundary for common residence and for communion of Uposatha, and afterwards decree about the ti#ivarena avippavAasa. Let him who abolishes a boundary, O Bhikkhus, first abolish the decree about the tiAtvarena avippava4sa, and afterwards abolish the boundary for common residence and for communion of Uposatha.</p>
+<p>‘And you ought, O° Bhikkhus, to abolish the<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">18</a></sup><sup id="fnref:p301-2"><a class="footnote-ref" href="#fn:p301-2">19</a></sup><sup id="fnref:p301-3"><a class="footnote-ref" href="#fn:p301-3">20</a></sup> tiéivarena avippavasa in this way: Leta learned,. competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. If the Samgha is ready, let the Samgha abolish the ti£ivarena avippavAsa, which the Samgha has decreed. This is the #atti. Let the Samgha, &amp;c.”</p>
+<p>. ‘And you ought, O Bhikkhus, to abolish the boundary in this way: Let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. If the Samgha is ready, let the Samgha abolish the boundary for common residence and for communion of Uposatha which it has determined. This is the #atti, Let the Samgha, &amp;c.”</p>
+<p>7. ‘If there is no boundary determined nor fixed, © Bhikkhus, the village boundary of that village, or the nigama boundary of that nigama (market town) near which village or nigama (a Bhikkhu) dwells, is to: be considered as boundary for common residence and for the communion of Uposatha. If (he lives), O Bhikkhus, in a forest where no villages amg, community of residence and Uposatha extends to a distance of seven abbhantaras' all around. A river, O Bhikkhus, cannot be a boundary, a sea cannot be a boundary, a natural lake cannot be a boundary. In a river, O Bhikkhus, or in a sea, or in a natural lake, community of residence and U posatha extends as far as an average man can spirt</p>
+<p>1, At that time the XA/abbaggiya Bhikkhus made one boundary overlap another one (which had been determined before by other Bhikkhus).</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘The act of those who have determined their boundary first is lawful, unobjectionable, and valid. The act of those who have determined their boundary afterwards is unlawful, objectionable, and invalid. Let no one, O Bhikkhus, make one boundary overlap another one. He who does, commits a dukkaéa offence.’</p>
+<p>2. At that time the KAabbaggiya Bhikkhus made one boundary encompass another one (which had been deterniined before by other Bhikkhus)</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘The act of those, &amp;c. (see § 1). Let no one, O Bhikkhus, make one boundary encompass another one. He who does, commits a dukkaéa offence. I prescribe, O Bhikkhus, that he who determines a boundary, is to determine it so as to leave an interstice! between. the boundaries.’</p>
+<p>1. Nowthe Bhikkhus thought : ‘How many Uposatha (days) are there?’ They told this thing to the Blessed One.<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">21</a></sup></p>
+<p>‘There are the following two Uposatha (days), O Bhikkhus, the fourteenth and the fifteenth (of the half month); these are the two Uposatha (days), O Bhikkhus,’.</p>
+<p>2. Now the Bhikkhus thought: ‘How many Uposatha services are there ?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘There are the following four Uposatha services, ‘O Bhikkhus: the Uposatha service which is held unlawfully (by an) incomplete (congregation)', the Uposatha servicé which is held unlawfully (by a) complete (congregation), the Uposatha service which is held lawfully (by an) incomplete (congregation), the Uposatha service which is held lawfully (by a) complete (congregation).</p>
+<p>3. ‘Now, O Bhikkhus, the Uposatha service which is ‘held unlawfully (by an) incomplete (congregation), such an Uposatha service, O Bhikkhus, ought not to be held, nor is such an Uposatha service allowed by me. Now, O Bhikkhus, the Uposatha service which is held unlawfully (by a) complete (congregation), such an Uposatha service, O Bhikkhus, ought not to be held, nor is such an Uposatha service allowed by me. Now, O Bhikkhus, the Uposatha service which is held lawfully (by an) incomplete (congregation), such an Uposatha service, O Bhikkhus, ought not to be held, nor is such an Uposatha service allowed by me. Now, O Bhikkhus, the Uposatha service which is held lawfully (by a) complete (congregation), such an Uposatha service; O Bhikkhus, ought to be held, and such an Upo-<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">22</a></sup> satha service is allowed by me. Therefore, O Bhikkhus, you ought to train yourselves thus: “ The Uposatha service which is held lawfully (by a) complete (congregation), such an Uposatha service will we hold.”’</p>
+<p>1. Now the Bhikkhus thought: ‘ How many ways are there of reciting the Patimokkha?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘There are the following five ways of reciting the Patimokkha : The introduction * having been recited, as to the rest, it may be proclaimed: “Such and such rules are known (to the fraternity*).” This is the first way of reciting the P&amp;atimokkha. The introduction having been recited, the four p4régika dhamma having been recited, as to the rest, it may be proclaimed: “Such and such rules are known (to the fraternity).” This is the second way of reciting the Patimokkha. The introduction having been recited, the four paragikaé dhamma having been recited, the thirteen samghAdises4 dhamma having been recited, . . . the introduction having been recited, the four paragika dhamma having been recited, the thirteen samghadisesa dhamm4 having been recited, the two aniyaté dhamm4 having been recited, as to the rest, it may: be pro-<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">23</a></sup> claimed: “Such and such rules are known (to the fraternity).” This is the fourth way of reciting the Patimokkha. The fifth way is (to recite it) in its full extent. These, O Bhikkhus, are the five ways of reciting the Patimokkha.’</p>
+<p>2. At that time the Bhikkhus, considering that the Blessed One had allowed to recite the Patimokkha abridged, always recited the PAtimokkha abridged.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘You ought not, O Bhikkhus, to recite the Patimokkha abridged. He who does, commits a dukkada offence.’</p>
+<p>3. At that time a certain residence (of Bhikkhus) in the Kosala country was menaced on the day of Uposatha by savage people. The Bhikkhus were not able to recite the Patimokkha in its full extent.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, in the case of danger to recite the Patimokkha abridged.’</p>
+<p>4. At that time the X/abbaggiya Bhikkhus recited the Patimokkha abridged ae when there was no danger.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘ You ought not to recite the Patimokkha abridged, O Bhikkhus, if there is no danger. He who does, ‘commits a dukka/#a offence. .I allow you, O Bhikkhus, in the case of danger only to recite the Patimokkha abridged. The cases of danger are the following : danger from kings, from robbers, from fire, from water, from human beings, from non-human beings, from beasts of prey, from creeping things, danger of life, danger against chastity. I ordain, O Bhikkhus, the recitation in such cases of danger of the Patimokkha abridged; if there is no danger, in its full extent.’</p>
+<p>5. At that time the A4abbaggiya Bhikkhus preached the Dhamma before. the Samgha without being called upon (by the Thera). They told this thing to the Blessed One. ‘Let no one, O Bhikkhus, preach the Dhamma before the Samgha without being called upon He who does, commits a dukka#a offence. I prescribe, O Bhikkhus, that the Thera is either to preach the Dhamma himself or to call upon another (Bhikkhu to do so).’ 6. At that time the Xhabbaggiya Bhikkhus put questions about the Vinaya before the Samgha without being appointed thereto: They told this thing to the Blessed One.</p>
+<p>‘Let no one, O Bhikkhus, put questions about the Vinaya before the Samgha without being appointed thereto. He who so questions, commits a dukka#a offence. I prescribe, O Bhikkhus, that an appointed (Bhikkhu) is to put questions about the Vinaya before the Samgha. And (this Bhikkhu) is to be appointed, O Bhikkhus, in this way: One may either appoint himself, or one may appoint another. person,</p>
+<p>7. ‘And how is (a Bhikkhu) to appoint himself ? Let a learned, competent Bhikkhu proclaim the following #iatti before the Samgha: “ Let the Samgha, reverend Sirs, hear me. If the Samgha is ready, I will question N. N. about the Vinaya.” Thus one may appoint himself. And how is (a Bhikkhu) to appoint another person? Let a learned, competent Bhikkhu proclaim the following f#atti before the Samgha : “ Let the Samgha, &amp;c. If the Samgha is ready, let N.N. question N,N. about the Vinaya.” Thus one may appoint another person.’</p>
+<p>8. At that time appointed, clever Bhikkhus put questions about the Vinaya before the Samgha. The Khabbaggiya Bhikkhus conceived anger (towards those Bhikkhus), conceived discontent, and threatened them with blows.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe you, O Bhikkhus, that even he who has been appointed shall (not) put questions about the Vinaya before the Samgha (without) having looked at the assembly and weighed (with the mind each) person (present),’</p>
+<p>9, 10. At that time the AAabbaggiya Bhikkhus answered questions about the Vinaya before the Samgha without being appointed thereto. They told this thing to the Blessed One. ‘Let no one, O Bhikkhus, answer questions about the Vinaya before the Samgha without being appointed thereto. He who does, commits a dukka/a offence. I prescribe, O Bhikkhus, that questions about the Vinaya are to be answered before the Samgha (only) by an appointed (Bhikkhu). And (this Bhikkhu) is to be appointed', &amp;c.’</p>
+<p>11. At that time appointed, clever Bhikkhus answered questions about the Vinaya before the Samgha. The K/abbaggiya Bhikkhus*, &amp;c.<sup id="fnref:p308-1"><a class="footnote-ref" href="#fn:p308-1">24</a></sup><sup id="fnref:p308-2"><a class="footnote-ref" href="#fn:p308-2">25</a></sup></p>
+<p>1. At that time the Azabbaggiya Bhikkhus reproved for an offence a Bhikkhu who had not given them leave.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘No Bhikkhu, O Bhikkhus, who has not given leave, may be reproved for an offence. He who reproves (such a Bhikkhu), commits a dukka/a offence. I prescribe, O Bhikkhus, that you reprove (Bhikkhus) for an offence (only) after having asked for leave (by saying), “Give me leave, reverend ’ brother, I wish to speak to you.”’</p>
+<p>2. At that time clever Bhikkhus reproved the Khabbaggiya Bhikkhus for an offence after having asked for leave. The XAabbaggiya Bhikkhus conceived anger (towards those Bhikkhus), conceived discontent, and threatened them with blows. They told this thing to the Blessed One. ‘I prescribe, O Bhikkhus, that you are (not) to reprove (a Bhikkhu) for an offence, even if he has given leave, (without) having weighed (with your mind) the person (concerned).’ 3. At that time the X#abbaggiya Bhikkhus, who thought: ‘Otherwise clever Bhikkhus might ask us for leave (and reprove us for an offence),’ themselves asked beforehand pure Bhikkhus who had committed no offence. for leave without object and reason. They told this thing to the Blessed One. ‘Let no pure Bhikkhus, O Bhikkhus, who have committed no offence, be asked for leave without object and reason. He who does, commits a dukkata offence. I prescribe, O Bhikkhus, that you aré (not) to ask for leave (without) having weighed (with your mind) the person (concerned), 4. At that time the X/abbaggiya Bhikkhus performed an unlawful official act before the Sasgha They told this thing to the Blessed One. ‘Let no one, O Bhikkhus, perform unlawful acts before the Samgha. He who does, commits a dukkaéa offence.’ They performed an unlawful act nevertheless. They told this thing to the Blessed One. ‘I prescribe, O Bhikkhus,.that you should protest, if an unlawful act is being performed.’</p>
+<p>5. At that time clever Bhikkhus protested at an unlawful act being performed by the K/abbaggiya Bhikkhus. The AKdabbaggiya Bhikkhus conceived anger, conceived discontent, and threatened (those Bhikkhus) with blows. They told this thing to the Blessed One. ‘I allow you, O Bhikkhus, to express your opinion only (instead of protesting formally). They expressed their opinion in the presence of the said (Bhikkhus). The A#abbaggiya Bhikkhus conceived anger, conceived discontent, and threatened (them) with blows. They told this thing to the Blessed One. ‘I prescribe, O Bhikkhus, that four or five persons may protest, that two or three may express their opinion, and that one person may determine (in his mind): “I do not think this right.”’ 6. At that time the XA/abbaggiya Bhikkhus, when reciting the PAtimokkha before the Samgha, intentionally recited it so that it could not be heard. They told this thing to the Blessed One. ‘Let not him who is to recite the PAtimokkha, O Bhikkhus, intentionally recite it so that it cannot be heard. He who does, commits a dukkata offence.’</p>
+<p>7. At that time the reverend Udayi, who had a crow’s voice, had the duty to recite the Patimokkha before the Samgha. Now the reverend Udayi thought: ‘It has been prescribed by the Blessed One that he who is to recite the Patimokkha, ought to recite it so that it may be heard; but I have a crow’s voice. Well, how am I to act?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that he who is to recite the Patimokkha may endeavour to make it audible. If he endeavours (to do so), he is free from offence.’</p>
+<p>8. At that time Devadatta recited the Patimokkha before an assembly in whith laymen were present.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Let no one, O Bhikkhus, recite the Patimokkha before an assembly in which laymen are present. He who does, commits a dukka/a offence.’</p>
+<p>9. At that time the Ahabbaggiya Bhikkhus recited the Patimokkha before the Samgha without being called upon (by the Thera),</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Let no one, O Bhikkhus, recite the PAatimokkha before the Samgha without being called upon. He who does, commits a dukka/a offence. I prescribe, Oo Bhikkhus, that the Thera is master r of the Patimokkha},’</p>
+<p>End of the Bhamavara of the alata das,<sup id="fnref:p311-1"><a class="footnote-ref" href="#fn:p311-1">26</a></sup><sup id="fnref:p311-2"><a class="footnote-ref" href="#fn:p311-2">27</a></sup></p>
+<p>t. Then the Blessed One, after having dwelt near Ragagaha as long as he thought fit, went forth on his pilgrimage to Kodandvatthu. Going from place to place on his pilgrimage, he came to Kodanavatthu. At that time there dwelt in a certain residence many Bhikkhus, the eldest of whom was an ignorant, unlearned person: he neither knew Uposatha, nor the Uposatha service, nor the Patimokkha, nor the recital of the Patimokkha.</p>
+<p>2. Now those Bhikkhus thought: ‘It has been prescribed by the Blessed One that the eldest Bhikkhu is master of the Patimokkha, and here the eldest of us is an ignorant, unlearned person: he neither knows Uposatha...nor the recital of the PAtimokkha, Well, how are we to act?’ They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that (in such a case) that Bhikkhu who is (most) learned and competent, is to be made master of the Patimokkha.’</p>
+<p>3. At that time there dwelt in a certain residence on the day of Uposatha many ignorant, unlearned Bhikkhus: they neither knew Uposatha... nor the recital of the Patimokkha. They called upon the Thera: ‘May it please the Thera, reverend Sir, to recite the PAatimokkha.’ He replied: ‘I am not competent to do so.’ They called upon the next eldest, &amp;c. He also replied, &amp;c. They called upon the third eldest, &amp;c. In this manner they called upon (all Bhikkhus) down to the youngest one; ‘May it please the reverend brother to recite the Patimokkha.’ He also replied: ‘I am not competent, venerable Sirs, to do so.’ They told this thing to the Blessed One.</p>
+<p>4, 5. ‘When, O Bhikkhus, in a certain residence, &amp;c.!; in that case, O Bhikkhus, these Bhikkhus are instantly to send one Bhikkhu to the neighbouring residence (of Bhikkhus): “Go, friend, and come back when you have learnt the Patimokkha abridged or mn its full extent.”’</p>
+<p>6. Now the Bhikkhus thought: ‘ By whom is (this Bhikkhu) to be sent?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that the Thera is to. give order to a young Bhikkhu.’</p>
+<p>The young Bhikkhus, having received that order from the Thera, did not go. They told this thing to the Blessed One. ‘Let no one who has been ordered by the Thera forbear to go, unless he be sick. He who does not go, commits a dukka/a offence.’</p>
+<p>1. Then the Blessed One, after having dwelt at Kodanavatthu as long as he thought fit, went back again to Ragagaha, At that time the people asked the Bhikkhus who went about for alms: ‘What day of the half month is this, reverend Sirs?’ The Bhikkhus replied: ‘We do not know, friends.’ The people were annoyed, murmured, and became angry: ‘Those Sakyaputtiya Samawas do not even know how to count (the days of) the half month; what good things<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">28</a></sup> They told this thing to the Blessed One. ‘I prescribe, O Bhikkhus, that you learn how to count (the.days of) the half month.’ 2. Now the Bhikkhus thought: ‘Who ought to learn to count (the days of) the half month ?’ They told this thing to the Blessed One. ‘I prescribe, O Bhikkhus, that you learn all of you to count (the days of) the half month.’</p>
+<p>3. At that time the people asked the Bhikkhus who went about for alms: ‘How many Bhikkhus are there, reverend Sirs?’ The Bhikkhus replied: ‘We do not know, friends.’ The people were annoyed, murmured, and became angry: ‘Those Sakyaputtiya Samazas do not even know each other; what good things else will they know?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that you count the Bhikkhus,’</p>
+<p>4. Now the Bhikkhus thought: ‘At what time ought we to count the Bhikkhus?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that you count (the Bhikkhus) on the day of Uposatha, either by way of (counting the single) troops (of which the assembly is composed)?, or that you take (each of you) a ticket (and count those tickets),’</p>
+<p>At that time Bhikkhus who did not know that it was Uposatha day, went for alms to a distant village.<sup id="fnref:p314-1"><a class="footnote-ref" href="#fn:p314-1">29</a></sup> They came back when the Patimokkha was being recited, or when it just had been recited.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that you proclaim: “To-day is Uposatha.”’</p>
+<p>Now the Bhikkhus thought: ‘Who is to proclaim so?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that the Thera is to proclaim (the day of Uposatha) in due time.’</p>
+<p>At that time a certain Thera did not think of it in due time.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>I allow you, O Bhikkhus, to proclaim it also at meal time.’</p>
+<p>(The Thera) did not think of it at meal time either.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I allow, O Bhikkhus, to proclaim it whenever (the Thera) thinks of it.’</p>
+<p>1. At that time the Uposatha hall in a certain residence was full of sweepings. The Bhikkhus who arrived there were annoyed, murmured, and became angry: ‘How can the Bhikkhus neglect to sweep the Uposatha hall?’ They told this thing to the Blessed One.</p>
+<p>I prescribe, O Bhikkhus, that you sweep the Uposatha hall.” _</p>
+<p>2. Now the Bhikkhus thought: ‘Well, who is to sweep the Uposatha hall?’ They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that the Thera is to order a young Bhikkhu (to sweep the Uposatha hall),’</p>
+<p>The young Bhikkhus, having received that order from the Thera, did not sweep it. ’ They told this thing to the Blessed One,</p>
+<p>‘He who has been ordered by the Thera, ought not to forbear to sweep it, unless he be sick. He who does not sweep it, commits a dukka/a offence.’</p>
+<p>3. At that time there were no seats prepared in the Uposatha hall. The Bhikkhus sat down on the ground. Their bodies and their robes became full of dust.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that you prepare seats in the Uposatha hall.’</p>
+<p>Now the Bhikkhus thought, &amp;c. (see § 2).</p>
+<p>‘He who does not prepare (seats), commits a dukkafa offence.’ 4. At that time there was no lamp in the Uposatha hall. The Bhikkhus in the darkness trod upon (each other's) bodies and robes.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that you light a lamp in the Uposatha hall.’</p>
+<p>Now the Bhikkhus thought, &amp;c. (see § 2).</p>
+<p>‘He who does not light (the lamp), commits a dukka“a offence.’</p>
+<p>5. At that time the resident Bhikkhus in a certain residence did not provide drink (i.e. water), nor did they provide food. The incoming Bhikkhus were annoyed, murmured, and became angry: ‘How can the resident Bhikkhus neglect to provide for drink and to provide for'food ?’ They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that you provide drink and food.’</p>
+<p>Now the Bhikkhus thought, &amp;c. (see § 2).</p>
+<p>‘He who does not provide for it, commits a dukkaéa offence.’</p>
+<p>1. At that time many ignorant, unlearned Bhikkhus who travelled to the (four) quarters (of the world) did not ask leave of their 4Zariyas and upagghayas (when going away).</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘In case, O Bhikkhus, there are many ignorant, unlearned Bhikkhus who travel to the (four) quarters without asking leave of their 44ariyas and upagghayas; such Bhikkhus ought to be asked by their 44ariyas and upagghayas: “ Where will you go? with whom will you go?” If those ignorant, unlearned Bhikkhus name other ignorant, unlearned Bhikkhus, their 44ariyas and upaggAayas ought not to allow them (to go); if they allow them, they commit a dukkaf#a offence. If those ignorant, unlearned Bhikkhus go without the permission of their adariyas and upagghdyas, they commit a dukkaéa offence. 2.:‘In case, O Bhikkhus, there dwell in a certain residence many ignorant, unlearned Bhikkhus who neither know Uposatha, nor the Uposatha service, nor the Patimokkha, nor the recital of the P&amp;atimokkha : now there arrives (at that place) another Bhikkhu who is erudite, who has studied the Agamas (i.e. the collections of Suttas), who knows the Dhamma, the Vinaya, the matik4?*, who is wise, learned, intelligent, modest, conscientious ?, anxious for training ; ; let those Bhikkhus, O Bhikkhus, kindly receive that Bhikkhu, let them show attention to him, exchange (friendly) words with him, provide him with powder, clay*, a tooth-cleanser, and water to rinse his mouth with. If they do not receive him kindly, or show no attention to him, or do not exchange (friendly) words with him, or do not provide him with powder, clay, a tooth-cleanser, and water to rinse his mouth with, they commit a dukka/#a offence.</p>
+<p>3. ‘In case, O Bhikkhus, there dwell in a certain residence on the day of Uposatha many ignorant; unlearned Bhikkhus who neither know Uposatha ... nor the recital of the PAtimokkha, let those Bhikkhus, O Bhikkhus, instantly send one Bhikkhu to the neighbouring residence (of Bhikkhus, saying), “ Go, friend, and come back when you have learnt. the Patimokkha abridged or in its full extent.” If they succeed in this way, well and good. If they do not succeed, those Bhikkhus, O Bhikkhus, ought all to go to a residence where they (the Bhikkhus there) know Uposatha or the Uposatha service or the Patimokkha or the recital of the P&amp;timokkha.<sup id="fnref:p318-1"><a class="footnote-ref" href="#fn:p318-1">30</a></sup><sup id="fnref:p318-2"><a class="footnote-ref" href="#fn:p318-2">31</a></sup><sup id="fnref:p318-3"><a class="footnote-ref" href="#fn:p318-3">32</a></sup> _ If they do not go, they commit a dukka/a offence..</p>
+<p>4. ‘In case, O Bhikkhus, many ignorant, unlearned Bhikkhus keep vassa! in a certain residence who neither know, &amp;c.* If they succeed in this: way, well and good. If they do not succeed, they ought to send away one Bhikkhu for seven days’ time (saying), “Go, friend, and come back when you have learnt the Patimokkha abridged or ‘in its full extent.” If they succeed in this way, well and good. If they do not succeed, those Bhikkhus, O Bhikkhus, ought not to keep vassa in that residence. If they do, they commit a dukka/a offence.’</p>
+<p>1. Then the Blessed One thus addressed the Bhikkhus: ‘Assemble, O Bhikkhus, the Samgha will hold Uposatha.” When he had spoken thus, a certain Bhikkhu said to the Blessed One: ‘ There is a sick Bhikkhu, Lord, who is not present.’ ‘I prescribe, O Bhikkhus, that a sick Bhikkhu is to declare (lit. to give) his parisuddhi*. And let it be declared, O Bhikkhus, in this way: Let that sick Bhikkhu go to one Bhikkhu, adjust his upper robe so as to cover one shoulder, sit down squatting, ‘raise his joined hands, and say: “I declare my parisuddhi, take my p4risuddhi, proclaim my parisuddhi (before the fraternity).” Whether he<sup id="fnref:p319-1"><a class="footnote-ref" href="#fn:p319-1">33</a></sup><sup id="fnref:p319-2"><a class="footnote-ref" href="#fn:p319-2">34</a></sup><sup id="fnref:p319-3"><a class="footnote-ref" href="#fn:p319-3">35</a></sup> express this by gesture (lit. by his body), or by word, or by gesture and word, the pArisuddhi has been declared. If he does not express this by gesture, &amp;c., the pArisuddhi has not been declared,</p>
+<p>2. ‘If (the sick Bhikkhu) succeeds in doing so, well and good. If he does not succeed, let them take that sick Bhikkhu, O Bhikkhus, on his bed or his chair to the assembly, and (then) let them hold Uposatha. If, O Bhikkhus, the Bhikkhus who are nursing the sick, think: “If we move this sick person from his place, the sickness will increase, or he will die,” let them not move the sick, O Bhikkhus, from his place; let the Samgha go there and hold there Uposatha. But in no case are they to hold Uposatha with an incomplete congregation, If (a Bhikkhu) does so, he commits a dukka/a</p>
+<p>. ‘If he who has been charged with the p4risuddhi, O Bhikkhus, leaves the place at once’, after the parisuddhi has‘been entrusted (to him), the parisuddhi ought to be declared to another. If he who has been charged with the pArisuddhi, O Bhikkhus, after the pdrisuddhi has been entrusted to him, returns to the world? at once'; or dies; or admits that he is a sAmamera; or that he has abandoned the precepts*; or that he has become<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">36</a></sup><sup id="fnref:p320-2"><a class="footnote-ref" href="#fn:p320-2">37</a></sup><sup id="fnref:p320-3"><a class="footnote-ref" href="#fn:p320-3">38</a></sup><sup id="fnref:p320-4"><a class="footnote-ref" href="#fn:p320-4">39</a></sup> guilty of an extreme offence?; or that he is mad; or that his mind is unhinged; or that he suffers (bodily) pain; or that expulsion has. been pronounced against him for his refusal to see an offence (committed by, himself); or to atone for such an offence; or to renounce a false doctrine; or that he is a eunuch; or that he has furtively attached himself (to the Samgha); or that he is gone over to the Titthiyas; or that he is an animal*; or that he is guilty of matricide; or that he is guilty of parricide; or that he has murdered an Arahat; or that he has violated a Bhikkhunt; or that he has caused a schism among the Samgha; or that he has shed (a Buddha’s) blood ; or that he is a hermaphrodite : (in these cases) the parisuddhi ought to be entrusted to another one. 4. ‘If he who has been charged with the p4risuddhi, O Bhikkhus, after the pdrisuddhi has been entrusted to him, and whilst he is on his way (to the assembly), leaves the place, or returns to the world, or dies, or admits that he is a s’mamera, &amp;c., or admits that he is a hermaphrodite, the parisuddhi has not been conveyed (to the Samgha). If he who has been charged with the p4risuddhi, O Bhikkhus, after the p4risuddhi has been entrusted to him, having arrived with the fraternity, leaves the place, or dies, &amp;c., the parisuddhi has<sup id="fnref:p321-1"><a class="footnote-ref" href="#fn:p321-1">40</a></sup><sup id="fnref:p321-2"><a class="footnote-ref" href="#fn:p321-2">41</a></sup> been conveyed. If he who has been charged with the parisuddhi, O Bhikkhus, after the pArisuddhi has been entrusted to him, though he reaches the assembly, does not proclaim (the parisuddhi he is charged with) because he falls asleep, or by carelessness, or because he attains (meditation), the p4risuddhi has been conveyed, and there is no offence on the part of him who has been charged with the parisuddhi. If Nhe who has been charged, &amp;c., intentionally omits to proclaim (the pArisuddhi), the pdrisuddhi has been conveyed, but he who has been charged with the p4risuddhi is-guilty of a dukkaZa offence.’</p>
+<p>Then the Blessed One thus addressed the Bhikkhus: ‘Assemble, O Bhikkhus, the Samgha will perform an (official) act.’ When he had spoken tnus, a certain Bhikkhu said to the Blessed One: ‘There is a sick Bhikkhu, Lord, who is not present.’</p>
+<p>‘I prescribe, O Bhikkhus, that a sick Bhikkhu is to declare (lit. to give) his consent (to the act to be performed), &amp;c.' T_prescribe, O Bhikkhus, that on the day of Uposatha he who declares his parisuddhi is to declare his consent (to official acts to be performed eventually) also, for (both declarations) are required for the Samgha (and for the validity of its acts)..<sup id="fnref:p322-1"><a class="footnote-ref" href="#fn:p322-1">42</a></sup></p>
+<p>1. At that time relations of a certain Bhikkhu seized him on the day of Uposatha. They told this thing to the Blessed One. ‘In case, O Bhikkhus, a certain Bhikkhu is seized on the day of Uposatha by relations of his, let the Bhikkhus say to those relations: “ Pray, friends, let this Bhikkhu free for a moment until this Bhikkhu has held Uposatha.” 2. ‘If they succeed ia this way, well and good. If they do not succeed, let the Bhikkhus say to those relations: “ Pray, friends, stand apart for a moment, until this Bhikkhu has declared his p4risuddhi.” If they succeed, well and good, If they do not succeed, let the Bhikkhus say to those relations: “ Pray, friends, take this Bhikkhu for a moment outside the boundary, until the Samgha-has held Uposatha.” If they succeed, well and good. If they do not succeed, in no case is Uposatha to be held by an assembly that is incomplete. Should it be so held, (each Bhikkhu in the assembly) is guilty of a dukka/#a offence. 3. ‘In case, O Bhikkhus, a certain Bhikkhu is seized on the day of Uposatha by kings, by robbers, by rascals, by hostile Bhikkhus, &amp;c.?’</p>
+<p>1. Then the Blessed One tnus addressed the Bhikkhus: ‘Assemble, O Bhikkhus, the Samgha<sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">43</a></sup> has duties (official acts) to perform.’ When he had spoken thus, a certain Bhikkhu said to the Blessed One: ‘There is a mad Bhikkhu, Lord, called Gagga, who is not present.’ ‘There are, O Bhikkhus, two sorts of madmen: There is one mad Bhikkhu who now remembers the Uposatha, now .does not remember it, who now remembers official acts (of the Order), now does not remember them, (and) there is (another mad Bhikkhu) who does not remember them; one who now goes to Uposatha, now does not go, who now goes to official acts, now does not go, (and another) who does not go.</p>
+<p>2. ‘Now, O Bhikkhus, that madman that now remembers, &amp;c,, that now goes to, &amp;c., to stich a madman I prescribe that you grant ummattakasammuti (i.e. the madman’'s leave).</p>
+<p>3. ‘And you ought, O Bhikkhus, to grant it in this way: Let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me: Gagga, a mad Bhikkhu, now remembers the Uposatha, now does not remember, &amp;c., now goes to, &amp;c.; if the Samgha is.ready, let the Samgha grant ummattakasammuti to the mad Bhikkhu Gagga: let the Bhikkhu Gagga remember or not remember Uposatha, remember or not remember official acts (of the Order), let him go to Uposatha or not go, let him go to official acts or not go: (in every case) it may be free to the Samgha to hold Uposatha and to perform official acts with Gagga as well as without Gagga. This is the #atti. 4. ‘Let the Samgha, &amp;c. Gagga,a mad Bhikkhu, &amp;c.; the Samgha grants, &amp;c,. Thus¢l understand.””</p>
+<p>1. At that time four Bhikkhus dwelt in a certain residence (of Bhikkhus) on the day of Uposatha. Now these Bhikkhus thought: ‘The Blessed One has prescribed the holding of Uposatha, and we are (only) four persons’. Well, how are we to hold Uposatha?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I prescribe, O Bhikkhus, that four (Bhikkhus) may recite the PAtimokkha.’</p>
+<p>2. At that time three Bhikkhus dwelt in a certain residence (of Bhikkhus) at the day of Uposatha. Now these Bhikkhus thought: ‘The Blessed One has prescribed to four (Bhikkhus) the reciting of the Patimokkha, and we are (only) three persons,’ &amp;c,</p>
+<p>‘I prescribe, O Bhikkhus, that three Bhikkhus may hold p4risuddhi-uposatha’*.</p>
+<p>3. ‘And it ought to be held in this way: Let a learned, competent Bhikkhu proclaim the following Ratti before those Bhikkhus: ‘Let the reverend brethren hear me. To-day is Uposatha, the fifteenth (day of the half month). Ifthe reverend brethren are ready, let us hold parisuddhi-uposatha with each other.” Let the senior Bhikkhu adjust his upper robe so as to cover one shoulder, sit down squatting, raise his joined hands, and say to those Bhikkhus: “Tam pure, friends, understand that I am pure, &amp;c.*” 4. ‘Let (each) younger Bhikkhu (in his turn) adjust<sup id="fnref:p325-1"><a class="footnote-ref" href="#fn:p325-1">44</a></sup><sup id="fnref:p325-2"><a class="footnote-ref" href="#fn:p325-2">45</a></sup><sup id="fnref:p325-3"><a class="footnote-ref" href="#fn:p325-3">46</a></sup> his upper robe so as to cover one shoulder, sit down squatting, raise his joined hands, and say to those Bhikkhus: “I am pure, reverend Sirs, &amp;c.”’</p>
+<p>5. At that time two Bhikkhus* dwelt in a certain residence on the day of Uposatha. Now these Bhikkhus thought: ‘The Blessed One has prescribed to four (Bhikkhus) the reciting of the Patimokkha, to three (Bhikkhus) the holding of paérisuddhi-uposatha, and we are (only) two persons,’ &amp;c.</p>
+<p>‘I prescribe, O Bhikkhus, that two persons may hold parisuddhi-uposatha’</p>
+<p>6, 7. ‘And it ought to be held in this way: Let the senior Bhikkhu, &amp;c.”</p>
+<p>8. At that time there dwelt a single Bhikkhu in a certain residence on the day of Uposatha. Now this Bhikkhu thought, &amp;c., _ g. ‘In case there dwell, O Bhikkhus, in a certain residence on the day of Uposatha a single Bhikkhu; let that Bhikkhu, O Bhikkhus, sweep the place which the Bhikkhus used to frequent, the refectory, or hall, or place at the foot of a tree; let him (then) provide water and food, prepare seats, put a lamp there, and sit down. If other Bhikkhus come, let him hold Uposatha with them; if they do not come, let him fix his mind upon the thought: “To-day is my Uposatha,” If he does not fix his mind upon this thought, he commits a dukka/a offence.</p>
+<p>10. ‘Now, O Bhikkhus, where four Bhikkhus dwell (together), they must not convey the p4risuddhi* of one (to their assembly), and recite the<sup id="fnref:p326-1"><a class="footnote-ref" href="#fn:p326-1">47</a></sup><sup id="fnref:p326-2"><a class="footnote-ref" href="#fn:p326-2">48</a></sup> Patimokkha by three. If they do, they commit a dukkaéa offence.</p>
+<p>‘Now, O Bhikkhus, where three Bhikkhus dwell (together), they must not convey the parisuddhi of one (to their assembly), and hold p4risuddhiuposatha by two. If they do, they commit a dukkafa offence.</p>
+<p>‘Now, O Bhikkhus, where two Bhikkhus dwell, one of them must not convey the parisuddhi of the other one, and fix'(only) his thoughts (upon the Uposatha). If lie does, he commits a dukka/a offence.’<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">49</a></sup> to an offence; let this Bhikkhu, O Bhikkhus, go to one Bhikkhu, &amp;c. (§ 1), and say: “I feel doubt, friend, with regard to such and such an offence. When I shall feel no doubt, then I will atone for that offence.” Having spoken thus, let him hold Uposatha and hear the Patimokkha. But in no case must there be any hindrance to holding Uposatha from such a cause.’</p>
+<p>3. At that time the XAabbagyiya Bhikkhus confessed in common an offence (shared by them all).</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘You ought not, O Bhikkhus, to confess an offence in common. He who does so, commits a dukka/a offence.’ At that time the X/abbaggiya Bhikkhus accepted the common confession of an. offence (shared by several Bhikkhus). They told this thing to the Blessed One.</p>
+<p>‘You ought not, O Bhikkhus, to accept the common confession of an offence. He who does so, commits a dukkaZa offence.’ 4. At that time a certain Bhikkhu remembered an offence, while Patimokkha was being recited. Now this Bhikkhu thought: ‘The Blessed One has prescribed: “ Uposatha is not to be held by (a Bhikkhu) who is guilty of an-offence.” Now I am guilty of an offence. What am I to do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘In case, O Bhikkhus, there be a Bhikkhu who remembers an offence, while Patimokkha is being recited; let this Bhikkhu, O Bhikkhus, say to his neighbour Bhikkhu: “I have committed such and such an offence, friend; when I have arisen from</p>
+<p>5. ‘In case, O Bhikkhus, there be a Bhikkhu who feels doubt with regard to an offence, while Patimokkha is being recited, &amp;c. (§§ 2, 4).’</p>
+<p>6. At that time the whole Samgha in a certain residence was guilty of a common offence on the day of Uposatha. Now these Bhikkhus thought: ‘The Blessed One has prescribed that offences (shared by many Bhikkhus) are not to be confessed in common, and that the common confession of such offences is not to be accepted. Now this whole Samgha is guilty of a common offence. What are we to do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘In case, O Bhikkhus, the whole Samgha in a certain residence is guilty of a common offence on the day of Uposatha ; let those Bhikkhus, O Bhikkhus, send instantly one Bhikkhu to the neighbouring residence of Bhikkhus (saying), “ Go, friend, and come back when you have atoned for that offence (for yourself); we will (then) atone for the offence before you.”</p>
+<p>7. ‘If they succeed in this way, well and good. If they do not succeed, let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. This whole Samgha is guilty of a common offence. When it shall see another pure, guiltless Bhikkhu, it will atone for the offence before him.” (One of the Bhikkhus) having spoken thus, let them hold Uposatha and recite the Patimokkha. But in no case must there be any hindrance to holding Uposatha from such a cause.</p>
+<p>8. ‘In case, O Bhikkhus, the whole Samgha in a certain residence feels doubt with regard to a common offence on the day of Uposatha; (in this case) let a learned, competent Bhikkhu proclaim the following fatti before the Samgha: “Let the Samgha, reverend Sirs, hear me. This whole Samgha feels doubt with regard to a common offence. When it will feel no doubt, it will atone for that offence.” (One of the Bhikkhus). having spoken thus, &amp;c.</p>
+<p>g. ‘In case, O Bhikkhus, in a certain residence the Samgha that has entered (there) upon vassa is guilty of a common offence. Those Bhikkhus,-O Bhikkhus, are instantly, &amp;c. (§f 6, 7). If they do not succeed, let them send away one Bhikkhu for seven days’ time: “ Go, friend, and come back when you have atoned for that offence (for yourself); we will (then) atone for the offence before you.”’</p>
+<p>ro, At that time the whole Samgha in a certain residence was guilty of a common offence, and did not know the name nor the class to which that offence belonged, Now there arrived (at that place) another Bhikkhu, &amp;c. (see chap. 21. 2), anxious for training. To that Bhikkhu one of the Bhikkhus went, and having gone to him, he said to him: ‘ He who does such and such a thing, friend, what sort of offence does he commit ?’</p>
+<p>11. He replied: ‘He who does such and such a thing, friend, commits such and such an offence. If you have committed such an See, friend, atone for that offence.’ The other replied: ‘ Not I myself alone, friend, am guilty of that offence; this whole Samgha is guilty of that offence.’ He said: ‘What is it to you, friend, whether another is guilty or guiltless? Come, friend, atone for your own offence.’</p>
+<p>12, Now this Bhikkhu, after having atoned for that offence by the advice of that Bhikkhu, went to those Bhikkhus (to his brethren who shared in the same offence); having gone to them, he said to those Bhikkhus: ‘ He who does such and such a thing, friends, commits such and such an offence. As you have committed such an offence, friends, atone for that offence.’ Now those Bhikkhus refused to atone for that offence by that Bhikkhu’s advice.</p>
+<p>They told this thing to,the Blessed One.</p>
+<p>13, 14. ‘In case, O Bhikkhus, the whole Samgha in a certain residence is guilty of a common offence,</p>
+<p>15. ‘If this Bhikkhu, O Bhikkhus, after having atoned for that offence by the advice of that Bhikkhu, goes to those Bhikkhus, and having gone to them, says to those Bhikkhus: “ He who does, &amp;c.,” and if those Bhikkhus, O Bhikkhus, atone for that offence by that Bhikkhu’s advice, well and good ; if they do not atone for it, that Bhikkhu, O Bhikkhus, need not say anything (further) to those Bhikkhus, if he does not like.’.</p>
+<p>End.of the Bhazavara on Kodanavatthu.</p>
+<p>1. At that time there assembled in a certain residence (of Bhikkhus) at the day of Uposatha a number of resident Bhikkhus, four or more. They did not know that there were other resident Bhikkhus absent. Intending to act according to Dhamma and Vinaya, thinking themselves to be complete while (really) incomplete, they held Uposatha and recited the Patimokkha. While they were reciting the Patimokkha, other resident Bhikkhus, a greater number (than the first ones), arrived.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘In case, O Bhikkhus, there assemble in a certain residence at the day of Uposatha, &amp;c. AC) t); while they are reciting the PAtimokkha, other resident Bhikkhus, a greater number, arrive ; let those Bhikkhus, O Bhikkhus, recite the PAtimokkha again; they who have recited it, are free from guilt.</p>
+<p>3. ‘In case, O Bhikkhus, there assemble, &amp;c.; while they are reciting the Patimokkha, other resident Bhikkhus, exactly the same number (as the first ones), arrive; in that case (the part of the Patimokkha) that has been recited, has been correctly recited; let those (who have arrived late), hear the rest; they who have recited it, are free from guilt.</p>
+<p>‘In case, O Bhikkhus, there assemble, &amp;c.; while they are reciting the P&amp;atimokkha, other resident Bhikkhus, a smaller number, arrive, &amp;c.1 4. ‘In case, O Bhikkhus, there assemble, &amp;c.; when they have just finished the recital of the Patimokkha, other resident Bhikkhus, &amp;c.*<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">50</a></sup><sup id="fnref:p332-2"><a class="footnote-ref" href="#fn:p332-2">51</a></sup></p>
+<p>5. ‘In case, O Bhikkhus, there assemble, &amp;c.; when they have just finished the recital of the Patimokkha, and the assembly has not yet risen, other resident Bhikkhus, &amp;c.*</p>
+<p>6. ‘In case, O Bhikkhus, there assemble, &amp;c.; when they have just finished the recital of the Patimokkha, and a part of the assembly has risen, &amp;c.?</p>
+<p>7. ‘In case, O Bhikkhus, there assemble, &amp;c.; when they have just finished the recital of the Patimokkha, and the whole assembly has risen, &amp;c.?’ End of the fifteen cases in’ which there is no offence.</p>
+<p>‘In case, O Bhikkhus, there assemble in a certain residence on the day of Uposatha a number of resident Bhikkhus, four or more; they know that there are other resident Bhikkhus absent; intending to act according to Dhamma and Vinaya, incomplete, conscious of their incompleteness, they hold Uposatha and recite the PAtimokkha, &amp;c,*’</p>
+<p>End of the fifteen cases of the incompletely assembled Bhikkhus who are conscious<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">52</a></sup><sup id="fnref:p333-2"><a class="footnote-ref" href="#fn:p333-2">53</a></sup> ‘In case, O Bhikkhus, there assemble, &amp;c.; they know that there are other resident Bhikkhus absent. Feeling doubt as to whether they are competent to hold Uposatha or not competent, they hold Uposatha and recite the Patimokkha, &amp;c.?’</p>
+<p>End of the fifteen cases of the Bhikkhus who feel doubt.</p>
+<p>SSS ee</p>
+<p>‘In case, O Bhikkhus, there assemble, &amp;c.; they know that there are other resident Bhikkhus absent. (Thinking) : “We are competent to hold Uposatha, we are not incompetent,” they abandon themselves to misbehaviour, hold Uposatha, and recite the Patimokkha, &amp;c.”” End of the fifteen cases of the Bhikkhus abandoning themselves to misbehaviour.</p>
+<p>‘In case, O Bhikkhus, there assemble, &amp;c.; they know that there are other resident Bhikkhus absent. They perish and become ruined*, saying, “ What are those people to us?” arid risking a schism<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">54</a></sup><sup id="fnref:p334-2"><a class="footnote-ref" href="#fn:p334-2">55</a></sup> (among the fraternity), they hold Uposatha and recite the PAtimokkha, &amp;c."’ End of the fifteen cases of the Bhikkhus risking a schism.</p>
+<p>End of the seventy-five® cases,</p>
+<p>‘In case, O Bhikkhus, there assemble in a certain residence on the day of Uposatha a number of resident Bhikkhus, four or more; they know that other resident Bhikkhus are about to enter the boundary. They know that other resident Bhikkhus have entered within the boundary. They see other resident Bhikkhus who are about to enter, &amp;c., who have entered within the boundary. They hear that other resident Bhikkhus are about to enter, &amp;c., have entered within the boundary.’ Thus* a hundred and seventy-five systems of triads are produced which refer to resident and resident<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">56</a></sup><sup id="fnref:p335-2"><a class="footnote-ref" href="#fn:p335-2">57</a></sup><sup id="fnref:p335-3"><a class="footnote-ref" href="#fn:p335-3">58</a></sup><sup id="fnref:p335-4"><a class="footnote-ref" href="#fn:p335-4">59</a></sup> Bhikkhus*. (Then follow the same cases with regard to) resident and incoming Bhikkhus, incoming and resident Bhikkhus, incoming and incoming Bhikkhus. By putting these words (successively) into the peyy4la*, seven hundred triads are produced.</p>
+<p>1. ‘In case, O Bhikkhus, the resident Bhikkhus count the day as the fourteenth (of the pakkha), the incoming Bhikkhus as the fifteenth’; if the number of the resident Bhikkhus is greater, the incoming Bhikkhus ought to accommodate themselves to the resident Bhikkhus. If their number is equal, the incoming Bhikkhus ought to accommodate themselves to the resident Bhikkhus. If the number of the incoming Bhikkhus is greater, the resident Bhikkhus ought to accommodate themselves to the incoming Bhikkhus.</p>
+<p>2. ‘In case, O Bhikkhus, the resident Bhikkhus count the day as the fifteenth, the incoming Bhik-<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">60</a></sup><sup id="fnref:p336-2"><a class="footnote-ref" href="#fn:p336-2">61</a></sup><sup id="fnref:p336-3"><a class="footnote-ref" href="#fn:p336-3">62</a></sup></p>
+<p>3. ‘In case, O Bhikkhus, the resident Bhikkhus count the day as the first (of the pakkha), the incoming Bhikkhus as the fifteenth (of the preceding pakkha); if the number of the resident Bhikkhus is greater, the resident Bhikkhus need not, if they do not like, admit the incoming ones to their communion ; let the incoming Bhikkhus go outside the boundary and hold (there) Uposatha. If their number is equal, &amp;c. (as in the preceding case). If the -number of the incoming Bhikkhus is greater, let the resident Bhikkhus either admit the incoming ones to their communion or go outside the boundary.</p>
+<p>4. ‘In case, O Bhikkhus, the resident Bhikkhus count the day as the fifteenth, the incoming Bhikkhus as the first (of the following. pakkha); if the number of the resident Bhikkhus is greater, let the incoming Bhikkhus either admit the resident Bhikkhus to their communion or go outside the boundary. If their number is equal, &amp;c. (as in the preceding case). Ifthe number of the incoming Bhikkhus is greater, the incoming Bhikkhus need not, if they do not like, admit the resident Bhikkhus to their communion; let the resident Bhikkhus go outside the boundary and hold Uposatha (there).</p>
+<p>5. ‘Incase, O Bhikkhus, the incoming Bhikkhus see the signs, the tokens, the marks, the characteristics of (the presence of) resident Bhikkhus, well prepared beds and chairs and mats and pillows, food and water well provided for, well swept cells ; seeing this, they begin to doubt: “Are there here any resident Bhikkhus or are there not?”— 6. ‘Being doubtful they do not search, having not searched they hold Uposatha: this is a dukka/a, offence. Being doubtful they search, searching they do not see them, not seeing them they hold Uposatha: (in this case) they are free from offence. Being doubtful they search, searching they see them, seeing them they hold Uposatha together: (in this case) they are free from offence. Being doubtful they search, searching they see them, seeing them they hold Uposatha apart: this is a dukka¢a offence. Being doubtful they search, searching they see them, seeing them they perish and become ruined’, saying, “What are those people to us?” and risking a schism, they hold Uposatha : this is a thulla#​#aya (grave) offence.</p>
+<p>7. ‘In case, O Bhikkhus, the incoming Bhikkhus hear the signs &amp;c. of (the presence of) resident Bhikkhus, the sound of their footsteps when they - are walking, the sound of their rehearsal (of the Dhamma), of their clearing the throat and sneezing; hearing this they begin to doubt, &amp;c. (§f 5, 6).</p>
+<p>8. ‘In case, O Bhikkhus, the resident Bhikkhus see the signs &amp;c. of (the presence of) incoming Bhikkhus, unknown bowls, unknown robes, unknown seats, (the traces of) foot-washing, water sprinkled about; seeing this they begin to doubt, &amp;c.</p>
+<p>9. ‘In case,.O Bhikkhus, the resident Bhikkhus hear the signs &amp;c. of (the presence of) incoming Bhikkhus, the sound of their footsteps when they are arriving, the sound of their shakirig out their shoes, clearing the throat, and sneezing; hearing this, &amp;c.</p>
+<p>1o. ‘In case; O Bhikkhus, the incoming Bhikkhus see resident Bhikkhus belonging to a different district; they take them as belonging to the same district; taking them as belonging to the same district<sup id="fnref:p338-1"><a class="footnote-ref" href="#fn:p338-1">63</a></sup> they do not ask; having not asked, they hold Uposatha together: (in this case) they are free from offence. They ask; having asked, they do not go through the matter; having not gone through the matter, they hold Uposatha together; this is a dukkaa offence. They ask, &amp;c. (as in the last case), they hold Uposatha apart: (in this case) they are free from offence.</p>
+<p>11. ‘In case,O Bhikkhus, the incoming Bhikkhus see resident Bhikkhus belonging to the same district. They take them as belonging to a different district; taking them, &amp;c. they do not ask; having not asked, they hold Uposatha together: this is a dukka/¢a offence. They ask; having asked, they go through the matter; having gone through the matter, they hold Uposatha apart: this isa dukka/a offence. They ask, &amp;c. (as in the last case), they hold Uposatha together: (in this case) they are free from offence.</p>
+<p>12. ‘In case, O Bhikkhus, the resident Bhikkhus see incoming Bhikkhus belonging to a different district, &amp;c. (see § 10).</p>
+<p>13. ‘In case, O Bhikkhus, the resident Bhikkhus see incoming Bhikkhus belonging to the same district, &amp;c. (see § 11). 1. ‘You ought not, O Bhikkhus, to go on the day of Uposatha from a residence in which Bhikkhus are, to a residence in which no Bhikkhus are, except with a Samgha’ orin a case of danger*. You ought not,<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">64</a></sup><sup id="fnref:p339-2"><a class="footnote-ref" href="#fn:p339-2">65</a></sup> O Bhikkhus, to go on the day of Uposatha from a residence in which Bhikkhus are, to a non-residence in which no Bhikkhus are, except, &amp;c. You ought not, O Bhikkhus, to go on the day of Uposatha from a residence in which Bhikkhus are, to a residence or non-residence* in which no Bhikkhus are, except, &amp;c.</p>
+<p>2. ‘You ought not, O Bhikkhus, to go on the day of Uposatha from a non-residence in which Bhikkhus are, to a residence, &amp;c., to a non-residence, &amp;c., to a residence or non-residence in which no Bhikkhus are, except, &amp;c,</p>
+<p>3. ‘You ought not, O Bhikkhus, to go on the day of Uposatha from a residence or non-residence in which Bhikkhus are, to a residence, &amp;c., to a non-residence, &amp;c., to a residence or non-residence in ve no Bhikkhus are, except, &amp;c.</p>
+<p>‘You ought not, O Bhikkhus, to go on the day of Uposatha from a residence in which Bhikkhus are, to a residence in which Bhikkhus are, if these Bhikkhus belong to a different district, except, &amp;c.*</p>
+<p>5. ‘You may go, O Bhikkhus, on the day of Uposatha from a residence in which Bhikkhus are, to a residence in which Bhikkhus are, if these Bhikkhus belong to the same district, and if you know: “T can attain that place to-day.” You may, &amp;c.*’ xr. ‘Let no one, O Bhikkhus, recite the Patimokkha in a seated assembly (of Bhikkhus) before a Bhikkhunit. He who does, commits a'dukkaéa<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">66</a></sup><sup id="fnref:p340-2"><a class="footnote-ref" href="#fn:p340-2">67</a></sup> offence. Let no one, O Bhikkhus, recite the Patimokkha in a seated assembly (of Bhikkhus) before a sikkham4n4’, a sAdmazera, a simazert, one who has abandoned the precepts*, one who is guilty of an extreme offence*. He who does, commits a dukka#a offence.</p>
+<p>2. ‘Let no one, O Bhikkhus, recite the P&amp;timokkha in a seated assembly (of Bhikkhus) before a (Bhikkhu) against whom expulsion has been pronounced for his refusal to see an offence (committed by himself), before a (Bhikkhu) against whom expulsion has been pronounced for his refusal to atone for such an offence, or for his refusal to renounce a false doctrine. He who does, is to be treated according to the law*.</p>
+<p>3. ‘Let no one, O Bhikkhus, recite the Patinokkha in a seated assembly (of Bhikkhus) before a eunuch, before one who has furtively attached himself (to the Sasmgha), &amp;c. (see chap. 22. 3), before a hermaphrodite. He who does, commits a dukkaZa offence.<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">68</a></sup><sup id="fnref:p341-2"><a class="footnote-ref" href="#fn:p341-2">69</a></sup><sup id="fnref:p341-3"><a class="footnote-ref" href="#fn:p341-3">70</a></sup></p>
+<p>4. ‘Let no one, O Bhikkhus, hold Uposatha by (accepting) the parisuddhi declaration? of a pArivasika’, except if the assembly has not yet risen (at the time when the pdrisuddhi is declared). And let no one, O Bhikkhus, hold Uposatha on another day than the Uposatha day, except for the sake of (declaring the re-establishment of) concord among the Samgha *!’</p>
+<p>End of the third Bhawavara in the Uposathakhandhaka.<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">71</a></sup><sup id="fnref:p342-2"><a class="footnote-ref" href="#fn:p342-2">72</a></sup><sup id="fnref:p342-3"><a class="footnote-ref" href="#fn:p342-3">73</a></sup></p>
+<p><em>Scan pages 284–342 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vinaya_Texts:_Part_I/nid=2565607">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p284-1">
+<p>One should be inclined to understand that the Paribbigakas assembled twice each half month, on the eighth day of the pakkha and on the fourteenth or fifteenth day, according to the different Jength ofthe pakkha. However, chap. 4 makes it probable that not two days in each pakkha are to be understood, but three. Compare, however, the remark of Buddhaghosa, quoted in the note on chap. 34. 1.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>On the origin and the meaning of the title ‘Patimokkha,’ see our Introduction, p, xxvii.</p>
+<p>(13) . R&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>See chap. 22. If a Bhikkhu is prevented by disease from assisting to the Patimokkha ceremony, he is to charge another Bhikkhu with his pfrisuddhi, i.e. with the solemn declaration that he is pure from the offences specified in the Patimokkha.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>3 These words are evidently the answer of the Bhikkhus then present to the proclamation of the patimokkhuddesaka.&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>See [Skt.] 7.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>[Skt.] 4-8 contain an explanation, word by word, of the formula given in [Skt.] 3. This explanation is a portion of the ancient commentary on the Patimokkha which at the time of the redaction of the Vinaya Pi/aka has been admitted into it in its full extent (see the Introduction, p. xv seq.).&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-3">
+<p>See p. 241, note 1.&#160;<a class="footnote-backref" href="#fnref:p288-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-4">
+<p>See p. 1, note [Skt.]&#160;<a class="footnote-backref" href="#fnref:p288-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>The five classes of offences are, the p&amp;ragika, samgh4disesa, padittiya, p&amp;sidesaniya, dukka/a offences; the seven classes, the p&amp;ragika, samgh4disesa, thullatsaya, p4Aittiya, pasidesaniya, dukka/a, dubbh4sita offences, See, for instance, Kullavagga 1X, 3, 3.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>The Pa&amp;li text has ‘dukka/a.’ We cannot interpret here. dukka/a in the technical sense of a dukka/a offence (see the Introduction, p. xxiv), for intentional falsehood belongs to the class of the p&amp;Aittiya offences, among which it occupies the first place.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-2">
+<p>See the note on I, 78, 5-&#160;<a class="footnote-backref" href="#fnref:p290-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>See chap. 5. 2.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>See the note on I, 30, 4.&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-2">
+<p>Le. to abolish the character of uposathagéra, conferred or the Vihara &amp;c. by the act of sammuti,. ? Uposatha-pamukha (literally, that which has the Uposatha at its head, or, that which is situated in front of the Uposatha) evidently means the place around the uposath4géra, in which the Patimokkha recitation may be heard as well as in the uposathagéra itself.&#160;<a class="footnote-backref" href="#fnref:p296-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>‘Manam vulko ahosi.’ Buddhaghosa: ‘fsakam appattavudkabhavo ahosi. Manam is evidently the equivalent of Sanskrit man&amp;k.&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-2">
+<p>Buddhaghosa’s note on this passage contains some details regarding the way which Mah Kassapa went. Andhakavinda is three gAvuta distant from Ragagaha. There were eighteen (? the MS. reads: a//hara mah4&amp;vih4ra) great Viharas around Ragagaha included by the same boundary which Buddha himself had consecrated. The Uposatha service for this whole district was performed in the Ve/uvana monastery. The river which Mah&amp; Kassapa crossed on his way to the Ve/uvana was the Sappini, . which rises in the Gigghak(fa mountain.&#160;<a class="footnote-backref" href="#fnref:p299-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-1">
+<p>Tidtvarena avippavasa means not parting with the three robes which belong to the usual ‘parikkh4ré&amp;’ (requisites) of a Bhikkhu. Bhikkhus were not allowed to -part with their Aivaras, excepting under special circumstances and fora limited time (see the Pétimokkha, 29th nissaggiya dhamma). Conferring the character of tid4ivarena avippavasa on a boundary means, we believe, to determine that it should be free to Bhikkhus residing within this boundary, to keep a set of robes wherever they liked within the same boundary (excepting in a village, [Skt.] 3), and that such an act should not be considered as parting with the robes.&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>Buddhaghosa observes that this rule applies to Bhikkhus only, and not to Bhikkhunts. For Bhikkhunts reside only in villages; there would be no Aivaraparihfra at all for Bhikkhunfs, if they were to use the kammavfAa given in [Skt.] 4. Buddhaghosa also observes at this occasion that the boundaries of the Bhikkhusamgha and of the Bhikkhunisamgha are quite independent from each other, and that the rules given in chap. 13 do not refer to boundaries the one of which belongs to the Bhikkhusamgha, the other to the Bhikkhunisamgha. -&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-2">
+<p>As to the extent attributed to the ‘gimfpadéara’ (neighbourhood of the village), see the Vibhahga, quoted by Minayeff, Pratim. p. 66, lx.&#160;<a class="footnote-backref" href="#fnref:p301-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-3">
+<p>This formula is identical with that given in [Skt.] 2, The only difference is that after the words ‘the character of ti#ivarena avippavasa,’ the words ‘excepting villages and the neighbourhood: of villages’ are inserted, water all around.’ ? [Skt.] abbhantara=28 hattha (Buddhaghosa and Abhidhinappadipika, v. 197). See Rh. D., ‘Coins and Measures,’ &amp;., p. 15- [13] s&#160;<a class="footnote-backref" href="#fnref:p301-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>Buddhaghosa prescribes to leave an interstice of one hattha, and he adds that the ancient Sinhalese commentaries differ as to the measure required for this interstice: the Kurundt requires one vidatthi, the Mahapaééari four angula. yee eras!&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>For a definition of lawfulness and unlawfulness of the official functions of the Order as well as of completeness and incompleteness of the congregation by which such acts are performed, see 3&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>The introduction (nid&amp;na) of the Patimokkha is the formula given above, chap. 3. 3. *‘Avasesam sutena sivetabbam,’ i.e. it is to be proclaimed: ‘The four paragik&amp; dhammfé, &amp;c., are known to the reverend brethren (literally, have been heard by the reverend brethren),&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-1">
+<p>See [Skt.] 6,7. Read: ‘... I will.answer the questions of N. N. about the Vinaya.’ And,‘...let N.N, answer the questions of N. N. about the Vinaya.’ ,.&#160;<a class="footnote-backref" href="#fnref:p308-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-2">
+<p>See [Skt.] 8. Read: ‘... shall (not) answer questions about the Vinaya...’,&#160;<a class="footnote-backref" href="#fnref:p308-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-1">
+<p>Le. of reciting the Patimokkha himself or causing another Bhikkhu to do so.&#160;<a class="footnote-backref" href="#fnref:p311-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-2">
+<p>Ie, Samanas belonging to other schools. See chap. 1. -&#160;<a class="footnote-backref" href="#fnref:p311-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>else will they know?’ - , * Here follows an exact repetition of the story told in [Skt.] 3, which is given here, of course, in the present tense.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-1">
+<p>This appears to be the meaning of ganamaggena ganetum; Buddhaghosa has no note on this passage.&#160;<a class="footnote-backref" href="#fnref:p314-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-1">
+<p>Enumerations of terms indicating the different cases that come under a Vinaya rule or a dogmatical proposition are called matika; for instance, in discussing the first paragika rule the Vibhanga gives the following méatikapadani: tisso itthiyo manussitthi amanussitthi tiragéhfnagatitthi, tayo ubhatovyafiganaké manussubhatovyafiganako amanussubh. tiratéAfnagatubh., &amp;c. Most of. the works belonging to the Abhidhamma Pi/aka are based on and opened by such m4tika lists.&#160;<a class="footnote-backref" href="#fnref:p318-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-2">
+<p>Or ‘scrupulous,’ in good sense&#160;<a class="footnote-backref" href="#fnref:p318-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p318-3">
+<p>See I, 25, 12, with our note</p>
+<p>(13) T&#160;<a class="footnote-backref" href="#fnref:p318-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-1">
+<p>See [Skt.] x seq, [Skt.] See [Skt.] 3.&#160;<a class="footnote-backref" href="#fnref:p319-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-2">
+<p>Parisuddhi, literally, means purity. He declares that he is&#160;<a class="footnote-backref" href="#fnref:p319-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p319-3">
+<p>pure from the offences specified in the Patimokkha, and charges another Bhikkhu with proclaiming his declaration: before the [Skt.] SS assembled chapter.&#160;<a class="footnote-backref" href="#fnref:p319-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>Literally, on the spot, i.e. without setting out on his way to the assembly.&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-2">
+<p>We have no doubt that this is the correct translation of vibbhamati (see I, 39, 5). The difference between vibbhamati (he - returns to the world) and sikkham pad#sakkh&amp;ti (he abandons the precepts) seems to be that the former is an informal, and the-&#160;<a class="footnote-backref" href="#fnref:p320-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-3">
+<p>Jatter a formal, renunciation of the Order.&#160;<a class="footnote-backref" href="#fnref:p320-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-4">
+<p>The precepts are abandoned (sikkhé pa#dakkhatd hoti) by declaring that one abandons the Buddha, or the Dhamma, or the Samgha, or the Vinaya, &amp;c. By such a declaration a Bhikkhu who wishes to return to a layman’s life, or to go over to a Titthiya sect, gives up his’character as a member of the Buddhist fraternity. The tules about the sikkhapaA#dak khéna are given in the Vibhanga, _in the explanation of the first paragika rule (chap. 8, [Skt.] 2).&#160;<a class="footnote-backref" href="#fnref:p320-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-1">
+<p>Most probably antimavatthu refers to the parfgika offences. which require excommunication..&#160;<a class="footnote-backref" href="#fnref:p321-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-2">
+<p>See the story given in I, 63.&#160;<a class="footnote-backref" href="#fnref:p321-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p322-1">
+<p>The rules given here regarding the 4Aanda (declaration of consent of an absentee) that is required for the performance of official acts are word for word the same as those set out in chap. 22. 1-4, regarding. the pArisuddhi required at the Uposatha service.&#160;<a class="footnote-backref" href="#fnref:p322-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-1">
+<p>See [Skt.] 1, 2,&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p325-1">
+<p>. } The quorum for several official acts of the Order was five or more Bhikkhus; see IX, 4.&#160;<a class="footnote-backref" href="#fnref:p325-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p325-2">
+<p>Uposatha by mytual.declaration of purity from the offences specified in the Patimokkha; see [Skt.] 3 seq.&#160;<a class="footnote-backref" href="#fnref:p325-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p325-3">
+<p>The same phrase is repeated twicé more.&#160;<a class="footnote-backref" href="#fnref:p325-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-1">
+<p>See [Skt.] 3, 4. The fiatti prescribed in the preceding case does not apply to this case.&#160;<a class="footnote-backref" href="#fnref:p326-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-2">
+<p>See chap. 22. 1. At that time a certain Bhikkhu was guilty of an offence on the day of Uposatha. Now this Bhikkhu thought: ‘The Blessed One has prescribed: “Uposatha is not to be held by a Bhikkhu who is guilty of an offence?.” Now I am guilty of an offence. What am I to do?’ They told this thing to the Blessed One. ‘In case, O Bhikkhus, a certain Bhikkhu be guilty of an offence on the day of Uposatha; let that Bhikkhu, O Bhikkhus, go to one Bhikkhu, adjust his upper robe so as to cover one shoulder, sit down squatting, raise his joined hands, and say: “I have committed, friend, such and such an offence; I confess that offence.” Let the other say: “ Do you see it?” “Yes, I see it.” “ Refrain from it in future.” 2. ‘In case, O Bhikkhus, there be a Bhikkhu on the day of Uposatha who feels doubt with regard&#160;<a class="footnote-backref" href="#fnref:p326-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-1">
+<p>See Xullavagga IX, 2. this (assembly), I will atone for that offence.” Having spoken thus, &amp;c. [Skt.] 2).&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>The decision given for the case of a smaller number of Bhikkhus arriving late, is here, and invariably throughout the following exposition, identical with the decision of the case of the number of Bhikkhus being equal on the two sides.&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-2">
+<p>The same three cases are distinguished here as in [Skt.] 2, 3, according as the number of Bhikkhus who are late, is greater, the same, or smaller than that of the other Bhikkhus. The first case is decided by Buddha as above ; in the decision of the second and third cases, instead of ‘let those (who have arrived late) hear the rest,’ read: ‘let those (whd have arrived late) proclaim their es in the presence (of the other brethren).’ of their incompleteness.&#160;<a class="footnote-backref" href="#fnref:p332-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>The three triads of [Skt.] 5, 6, 7 agree exactly with the triad of [Skt.] 4:,&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-2">
+<p>Here follow fifteen cases which are arranged exactly as in chap. 28. Instead of ‘they who have recited it, are free from guilt,’ read; ‘they who have recited it, have committed a dukka/a offence.’&#160;<a class="footnote-backref" href="#fnref:p333-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>The decision of these fifteen cases is the same as in chap. 29.&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-2">
+<p>Le. they destroy their own welfare by their wickedness.</p>
+<p>(13] U&#160;<a class="footnote-backref" href="#fnref:p334-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>The decisions as in chap. 29; only read instead of ‘dukka/a offence,’ ‘thullaksaya offence’ (grave sin),&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-2">
+<p>Five times fifteen cases, in chaps. 28-32.&#160;<a class="footnote-backref" href="#fnref:p335-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-3">
+<p>Remarks like this, which ‘indicate the rules for supplying abbreviated passages, do not belong, strictly speaking, to the text of the Vinaya itself, but form a posterior addition, as is shown also by grammatical peculiarities, In chaps. 28-32 we have seventy-five cases, or twenty-five triads ; all of these triads contain the words:&#160;<a class="footnote-backref" href="#fnref:p335-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-4">
+<p>They know that there are other resident Bhikkhus absent.’ By successively varying these words six times, as is indicated in chap. 33, we obtain a hundred and seventy-five triads. khus as the fourteenth ; if, &amp;c. [Skt.] 1).&#160;<a class="footnote-backref" href="#fnref:p335-4" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>Te. the assembled Bhikkhus as well as the incoming reside in the same vasa.&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-2">
+<p>‘Peyyala’ is identical in meaning and, we believe, etymologically with ‘pariydya.’ See Childers s.v.; H.O.’s remarks in Kuhn’s Zeitschrift fir vergleichende Sprachforschung, vol. xxv, 324; Trenckner, Pali Miscellany, p. 66.&#160;<a class="footnote-backref" href="#fnref:p336-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-3">
+<p>Buddhaghosa: ‘They who count the day as the fifteenth, arrive from a distant kingdom, or they have held the preceding Uposatha on the fourteenth.’ It seems to follow from this remark of Buddhaghosa that after an Uposatha on the fourteenth invariably an Uposatha on the fifteenth must follow, i.e. the Uposatha may not be held on the fourteenth ad libitum, but only in the second pakkha of the short months. Compare chap. 4 and the note on chap. 1. 1.&#160;<a class="footnote-backref" href="#fnref:p336-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-1">
+<p>See chap. 32.&#160;<a class="footnote-backref" href="#fnref:p338-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>T.e. with a number of Bhikkhus sufficient for holding Uposatha.&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-2">
+<p>See chap. 15. 4.&#160;<a class="footnote-backref" href="#fnref:p339-2" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>Probably this means a place the quality of which, Whether residence or non-residence, is doubtful.;&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-2">
+<p>Nine cases are distinguished here quite as in [Skt.] 1-3.&#160;<a class="footnote-backref" href="#fnref:p340-2" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>In the Bhikkhunikhandhaka (Xullav, X, 1, 4) we are told that Buddha, when admitting women to the Order of mendicants, prescribed for them a probationary course of instruction, which should Jast two years, after which time they were to ask for the upasampad&amp; ordination. During these two years the candidates were called sikkhamf&amp;s&amp;s. Childers (Dict. s.v. sikkhati) has misunderstood the Mahfvamsa (p. 37), when he states that in the case of Asoka’s daughter Samghamitt&amp; the training prescribed for the sikkham4n4s was absolved in a single day.&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-2">
+<p>See the note on chap. 22. 3.&#160;<a class="footnote-backref" href="#fnref:p341-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-3">
+<p>The law alluded to most probably is the 69th P&amp;4ittiya rule, which expressly treats only of the conduct towards Bhikkhus refusing to renounce false doctrines, but it may be extended by analogy also to the two other categories of Bhikkhus mentioned in our passage,&#160;<a class="footnote-backref" href="#fnref:p341-3" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>See chap. 22.&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-2">
+<p>J.e.a Bhikkhu subject to the penal discipline of parivasa, the rules of which are discussed at length in the second and third books of the Xullavagga.&#160;<a class="footnote-backref" href="#fnref:p342-2" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-3">
+<p>If a schism among the fraternity has been composed, the reconciled parties hold Uposatha together (X, 5, 14).&#160;<a class="footnote-backref" href="#fnref:p342-3" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="mahavagga.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. MAHAVAGGA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. MAHAVAGGA
+</div>
+</div>
+</a>
+<a href="third-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THIRD KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THIRD KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

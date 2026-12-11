@@ -1,0 +1,877 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565552-text/second-khandhaka.html">
+<link rel="prev" href="kullavagga-first-khandhaka.html">
+<link rel="next" href="note-on-abhihatthum.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. SECOND KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-second-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. SECOND KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vinaya Texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-the-new-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THE NEW EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publisher-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MAHAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kullavagga-first-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. SECOND KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="second-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. SECOND KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-second-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 SECOND KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="note-on-abhihatthum.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON ABHIHATTHUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-second-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 SECOND KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-second-khandhaka">Chapter 8: SECOND KHANDHAKA<a class="headerlink" href="#chapter-8-second-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="81-second-khandhaka">8.1 SECOND KHANDHAKA<a class="headerlink" href="#81-second-khandhaka" title="Permanent link">&para;</a></h2>
+<p>PROBATION AND PENANCE.</p>
+<p>1. Now at that time the Blessed Buddha was staying at Sdvatthi, in the Getavana, Anathapindika’s Grove. And at that time Bhikkhus who had been placed on probation! used to accept reverence and service and salutation and respect from regular Bhikkhus; and to allow them to provide a seat, or a sleeping-place, or water for the feet, or a foot-stool, or a foot-towel for them; and to carry their bowl or their robe, and to shampoo them’.<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">1</a></sup><sup id="fnref:p397-2"><a class="footnote-ref" href="#fn:p397-2">2</a></sup></p>
+<p>Those Bhikkhus who were moderate were annoyed, murmured, and became indignant, saying, ‘How can Bhikkhus who have been placed on probation accept reverence (&amp;c., as above, down to) shampoo th:m ?’</p>
+<p>And those Bhikkhus told this thing to the Blessed One.</p>
+<p>Then the Blessed-One on that occasion, and in that connection, convened a meeting of the Bhikkhu-samgha, and asked the Bhikkhus: ‘Is it true, O Bhikkhus, as they say, that Bhikkhus who have been placed on probation accept reverence (&amp;c., as before, down to) shampoo them ?’</p>
+<p>‘It is true, Lord.’</p>
+<p>The Blessed Buddha rebuked them, saying, ‘How can those Bhikkhus (&amp;c.,as before, down to) shampoo them? This will not conduce, O Bhikkhus (&amp;c., as usual, down to)? turning back of those who have been converted.’ And when he had rebuked them, and had delivered a religious discourse, he addressed the Bhikkhus, saying, ‘A Bhikkhu who has been placed on probation ought not to accept reverence (&amp;c., as before, down to) shampoo them. Whosoever does so, shall be guilty of a dukkaZa offence. I prescribe, O Bhikkhus, to those Bhikkhus who have been placed on probation to do [all the courtesies, duties, and services mentioned above*] for one another, according to their seniority. I prescribe, O Bhikkhus, five things (as permissible) to Bhikkhus who have been placed on probation,<sup id="fnref:p398-1"><a class="footnote-ref" href="#fn:p398-1">3</a></sup><sup id="fnref:p398-2"><a class="footnote-ref" href="#fn:p398-2">4</a></sup> according to their seniority; (that is to say), the Uposatha ceremony, the Pavarawa ceremony, the share in robes for the rainy season, in things dedicated to the Samgha’, and in food. 2, ‘Therefore, O Bhikkhus, do I make known to you a rule of conduct for Bhikkhus who have been placed on probation, according to which they ought to conduct themselves aright. And herein this is the right conduct. He ought not to confer the Upasampada (&amp;c., as above, in I, 1, 5, down to the end), ‘A Bhikkhu who has been placed on probation ought not, O Bhikkhus, to walk in front of, or to sit down in front of, a regular Bhikkhu. Whichever belonging to that company of Bhikkhus shall be the worst seat’, or the worst sleeping-place, or the worst room‘, that shall be given to that Bhikkhu, and there-<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">5</a></sup><sup id="fnref:p399-2"><a class="footnote-ref" href="#fn:p399-2">6</a></sup><sup id="fnref:p399-3"><a class="footnote-ref" href="#fn:p399-3">7</a></sup><sup id="fnref:p399-4"><a class="footnote-ref" href="#fn:p399-4">8</a></sup> with shall he content himself. A Bhikkhu who has been placed under probation ought not, O Bhikkhus, to visit the families who support a regular Bhikkhu (by officiating, in order to do so, as the companion who precedes or follows that regular Bhikkhu)—he ought not to devote himself to a forest life—he ought not to devote himself to living on alms personally received’—he ought not to cause an alms 10 be brought out to him with the object of escaping an extension of his probationary term’, thinking, “ Let them not recoguise me” (as one who has been placed under probation)’,</p>
+<p>‘A Bhikkhu who has been placed on probation ought, O Bhikkhus, to announce the fact of his having been so placed when he arrives at a residence as an incoming Bhikkhu—he ought to announce the fact to an incoming Bhikkhu—he ought to announce the fact at an Uposatha meeting—he ought to announce the fact at a Pavadrawa meeting—and, if he be sick, he ought to announce the fact at such meetings by means of a messenger‘.<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">9</a></sup><sup id="fnref:p400-2"><a class="footnote-ref" href="#fn:p400-2">10</a></sup><sup id="fnref:p400-3"><a class="footnote-ref" href="#fn:p400-3">11</a></sup></p>
+<p>3. ‘A Bhikkhu who has been placed on probation ought not, O Bhikkhus, to go away from a residence in which Bhikkhus are living to a residence in which no Bhikkhus are living, unless with a regular Bhikkhu, or in time of danger. A Bhikkhu who has been placed on probation ought not, O Bhikkhus, to go away from a residence in which Bhikkhus are living to a place which is not a residence and where no Bhikkhus are living, unless with a regular Bhikkhu, or in time of danger. A Bhikkhu (&amp;c., as before) ought not to go away from a residence in which Bhikkhus are living, either to a residence or to a place which is not a residence, and where Bhikkhus are not living, unless (&amp;c., as before)*. . . . from a place which is not a residence, but where Bhikkhus are living, to a place which is a residence, but where Bhikkhus are not living... . from a place which is not a residence, but where Bhikkhus are living, to a place which is not a residence and where Bhikkhus~ are not living.... from a place which jis no residence, but where Bhikkhus are living, either to a place which is not a residence or to a residence where no Bhikkhus are living .... from a place which is either a residence or not a residence, to a place which is a residence, but where no Bhikkhus are living .... from a place which is either a residence or no residence, but where Bhikkhus are living, to a place<sup id="fnref:p401-1"><a class="footnote-ref" href="#fn:p401-1">12</a></sup><sup id="fnref:p401-2"><a class="footnote-ref" href="#fn:p401-2">13</a></sup> which is not a residence and where no Bhikkhus are living .... from a place which is either a residence or not a residence, but where Bhikkhus are living, to a place which is either a residence or not a resid-’ ence, but where no Bhikkhus are living, unless with a regular Bhikkhu or in time of danger.</p>
+<p>‘A Bhikkhu who has been placed on probation ought not, O Bhikkhus, to go away from a residence where Bhikkhus are living to a residence where. Bhikkhus are living, but where there may be Bhikkhus of different communities from -his own (unless, &amp;c., as before). [The same changes as in the last series are here rung upon this inhibition, down to] ....from a place which is either a residence or not a residence, but where Bhikkhus are living, to a place which is either a residence or not a residence, and where Bhikkhus are living, but where there may bé Bhikkhus of different communities from his own (unless, &amp;c., as before).</p>
+<p>‘A Bhikkhu who has been placed on probation ought to go, O Bhikkhus, from a residence where Bhikkhus are living to a residence where Bhikkhus are living, and where there are Bhikkhus of the same community (with himself), if he knows, “This very day I can go there.” [Here follow the same permutations and combinations as in the last two series. ]</p>
+<p>4. ‘A Bhikkhu who has been placed on probatiow ought not, O Bhikkhus, to dwell with a regular Bhikkhu in a residetice under one and the same roof—nor in a place which is not a residence under one and the same roof—nor in a place which is either a residence or not a residence under one and the same roof. On seeing 2 regular Bhikkhu he. ought to rise from his seat'; and he ought to offer his seat to a regular Bhikkhu, He ought not to sit down on one and the same seat with a regular Bhikkhu ; when a regular Bhikkhu is seated on a low seat he ought not to sit down on a high seat?; when a regular Bhikkhu is seated on the ground he ought not to sit down on a seat*; he ought not to walk up and down on the same 4ankama* with a regular Bhikkhu; when a regular Bhikkhu is walking up and down on a low £ankama he ought not to walk up and down on a higher 4ankama; when a regular Bhikkhu is walking up and down on the ground he ought not to walk up and down on a (properly prepared) £ankama.</p>
+<p>‘A Bhikkhu who has been placed on probation ought not, O Bhikkhus, to dwell (&amp;c., all the other acts mentioned in the last paragraph being here repeated down to the end) with a Bhikkhu senior to himself who has been placed on probation... . with a Bhikkhu who has been thrown back to the commencement of his term of probation..., with a Bhikkhu who has rendered himself liable to the Manatta discipline’ . . . . with a Bhikkhu undergoing the MAnatta discipline... . with a Bhikkhu who is in a position to receive rehabilitation‘, ‘If a meeting of four Bhikkhus, of whom one is<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">14</a></sup><sup id="fnref:p403-2"><a class="footnote-ref" href="#fn:p403-2">15</a></sup><sup id="fnref:p403-3"><a class="footnote-ref" href="#fn:p403-3">16</a></sup><sup id="fnref:p403-4"><a class="footnote-ref" href="#fn:p403-4">17</a></sup><sup id="fnref:p403-5"><a class="footnote-ref" href="#fn:p403-5">18</a></sup> probationer, should place a Bhikkhu on probation, or throw him back to the beginning of his probationary course, or subject him to the Manatta discipline—or if a meeting of twenty Bhikkhus, of whom one is a probationer, should rehabilitate a Bhikkhu, that, O Bhikkhus, is an invalid act, and need not be obeyed’</p>
+<p>IIere end the ninety-four duties encumbent on a probationer.</p>
+<p>1. Now the venerable Upali went up to the place where the Blessed One was; and on arriving there, he saluted the Blessed One, and took his seat on one side. And when he was so seated the venerable Upali said to the Blessed One: ‘ Now in what case, Lord, can there be an interruption of the probationary period of a Bhikkhu who has been placed on probation’ ?’ ‘There are three ways of interruption of the probationary period, O Upali, of a Bhikkhu who has been placed on probation; (that is to say), by<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">19</a></sup><sup id="fnref:p404-2"><a class="footnote-ref" href="#fn:p404-2">20</a></sup> dwelling together’, by dwelling alone’, and by not announcing *. ‘These are the three ways of interruption to the probationary period, O Upali, of a Bhikkhu who has been placed under probation.’</p>
+<p>1. Now at that time, since there was a great company of the Bhikkhus gathered together at Savatthi, those Bhikkhus whe had been placed on probation did not know how to carry out their probation correctly. They told this thing to the Blessed One. ‘I prescribe to you, O Bhikkhus, to carry out your probation correctly. Now thus, O Bhikkhus, ought you to postpone® the probation. The Bhikkhu who has been placed on probation is to go up to a single Bhikkhu, and arranging his robe on one shoulder, and squatting down on his heels, and stretching forth his hands with the palms together, he is to say: “I postpone my probation.” Then the probation is postponed. Or he is to say: “I postpone<sup id="fnref:p405-1"><a class="footnote-ref" href="#fn:p405-1">21</a></sup><sup id="fnref:p405-2"><a class="footnote-ref" href="#fn:p405-2">22</a></sup><sup id="fnref:p405-3"><a class="footnote-ref" href="#fn:p405-3">23</a></sup><sup id="fnref:p405-4"><a class="footnote-ref" href="#fn:p405-4">24</a></sup><sup id="fnref:p405-5"><a class="footnote-ref" href="#fn:p405-5">25</a></sup> the duties (i.e. of a probationer).” Then also the probation is postponed.’</p>
+<p>2. Now at that time the Bhikkhus who were at SAvatthi went away hither and thither, and the Bhikkhus who had been placed on probation were not able to carry out their probation correctly’. They told this thing to the Blessed One. ‘I prescribe to you, O Bhikkhus, to take upon yourselves again the probation (which had been postponed). Now thus, O Bhikkhus, ought you to take it upon yourselves again. The Bhikkhu who has been placed under probation is to go up toa single Bhikkhu, and arranging his robe on one shoulder, and squatting down on his heels, and stretching forth his hands with the palms together, he is to say: “I take my probation again upon myself.” Then the probation is resumed. Or he is to say: “I take the duties (i.e. of a probationer) upon myself again.” Then also is the probation resumed.’ Here end the duties encumbent on a probationer.<sup id="fnref:p406-1"><a class="footnote-ref" href="#fn:p406-1">26</a></sup><sup id="fnref:p406-2"><a class="footnote-ref" href="#fn:p406-2">27</a></sup> accept reverence [&amp;c., as before in chapter 1, reading throughout ‘ Bhikkhus liable to be thrown back to the beginning of their probationary course’ for ‘ Bhikkhus who had been placed on probation? ;’ and omitting in chapter 2 the announcements referred to there in our note].</p>
+<p>[In this chapter the same rules are laid down, word for word, as in the last, reading throughout for ‘ Bhikkhus liable to be thrown back to the beginning of their probationary course,’ ‘Bhikkhus liable to be subjected to the Manatta discipline*.’] [In this chapter the same rules for the MAnatta, or Penance, are laid down word for word as those in chapter 1, §§ 1, 2, 3,and 4, for the probation, reading throughout ‘Bhikkhus who are going through the Manatta discipline’ for ‘Bhikkhus who have been placed under probation.’ There are, however, one or two minor points of difference, which are as follows 1. At the end of the announcements (chapter r,<sup id="fnref:p407-1"><a class="footnote-ref" href="#fn:p407-1">28</a></sup><sup id="fnref:p407-2"><a class="footnote-ref" href="#fn:p407-2">29</a></sup> § 2) there is inserted the injunction, ‘He ought to announce the fact every day.’</p>
+<p>2. In the passages about going from one residence to another (chapter 1, § 3) read ‘unless with the Samgha’ instead of ‘unless with a regular Bhikkhu.’}'</p>
+<p>1. Now the venerable Up4li went up to the place where the Blessed One was; and on arriving there, he saluted the Blessed One, and took his seat on one side. And when he was so seated the venerable Upali said to the Blessed One: ‘ Now in what case, Lord, can there be an interruption of the Manatta discipline* of a Bhikkhu who is undergoing that discipline ?’</p>
+<p>‘There are four ways of interruption of the MaAnatta discipline, O Upali, of a Bhikkhu who is undergoing that discipline ; (that is to say), by dwelling togéther®, by dwelling alone*. by not announcing’, and by living with less than four other Bhikkhus‘*, These are the four ways (&amp;c., as before, down to) undergoing that discipline.’<sup id="fnref:p408-1"><a class="footnote-ref" href="#fn:p408-1">30</a></sup><sup id="fnref:p408-2"><a class="footnote-ref" href="#fn:p408-2">31</a></sup><sup id="fnref:p408-3"><a class="footnote-ref" href="#fn:p408-3">32</a></sup><sup id="fnref:p408-4"><a class="footnote-ref" href="#fn:p408-4">33</a></sup> [In this chapter the means of postponing and resuming the MAnatta penance are laid down, word for word, as in chapter 3, reading ‘Bhikkhus who are undergoing the MAnatta discipline’ for ‘ Bhikkhus who have been placed on probation.’] [This chapter is word for word the same as chapter x, reading ‘Bhikkhus who have rendered themselves capable of receiving rehabilitation’ for ‘Bhikkhus who have been placed on probation.’]</p>
+<p>Here ends the Second Khandhaka, called the</p>
+<p>Khandhaka on Probationers, &amp;c,</p>
+<p>THIRD KHANDHAKA.</p>
+<p>PROBATION AND PENANCE (CONTINUED).</p>
+<p>1. Now at that time the Blessed Buddha was staying at Sdvatthi, in the Getavana, Andthapindika’s Grove. And at that time the venerable Udayi committed an offence, to wit, the first Samghadisesa offence, and did not conceal it. He told the Bhikkhus, saying, ‘I have committed an offence—the first Samghadisesa offence—and do not conceal it. What now shall I do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Then, O Bhikkhus, let the Sazgha lay the Manatta penalty on Udayi the Bhikkhu for the space of six days on account of that offence—the first. SamghAdisesa—which he has not concealed.</p>
+<p>2. ‘Now thus, O Bhikkhus, ought it to be laid upon him. Udayi the Bhikkhu ought to go up, O Bhikkhus, before the Samgha; and, arranging his robe on one shoulder, he ought to bow down at the feet of the elder Bhikkhus, and squatting down on his heels, and stretching forth his hands with the palms together, he ought to say as follows ‘“], venerable Sirs, have committed an offencethe first Samghddisesa—which I have not concealed. I ask the Samgha (to impose upon me) the MAnatta penalty for six days on account of this offence—the first Samgh4disesa offence—which I have not concealed,”’</p>
+<p>[This speech is repeated three times.]</p>
+<p>3. ‘Some discreet and able Bhikkhu should then lay the matter before the Samgha, as follows</p>
+<p>‘“Let the venerable Samgha hear me. Udayi the Bhikkhu has committed an offence—the first Samghadisesa offence—which he has not concealed. And he asks the Samgha for the Manatta penalty for six days on account of that offence—the first SamghAdisesa offence—which he has not concealed.</p>
+<p>‘“Tf the time seem meet to the Samgha, let the Samgha impose a MAnatta of six days’ duration on Udayi the Bhikkhu for that one offence—the first Samghadisesa offence—which he has not concealed.</p>
+<p>‘“ This is the motion (#atti).</p>
+<p>‘“The Samgha hereby imposes a Manatta of six days on Udayi the Bhikkhu for that one offencethe first Samgh4disesa offence—which he has not concealed.</p>
+<p>‘* Whosoever of the venerable ones approves of the imposition of a Manatta (&amp;c., as in the last paragraph, down to) not concealed, let him remain silent. Whosoever approves not, let him speak.</p>
+<p>‘“A second time I say the same thing (&amp;c., as before in the last two paragraphs). A third time I say the same thing (&amp;c., as before).</p>
+<p>‘“The Samgha has imposed a MAnatta of six days’ duration (&amp;c., as before, in the words of the motion, down to) not concealed. The Samgha approves thereof. Therefore is it silent. Thus do I understand.”’ 1. When he had done the MAnatta he told the Bhikkhus, saying, ‘ Friends, I committed an offence —the first Samghadisesa offence—which I had not concealed. And I asked the Samgha for a Manatta of six days’ duration for that offence—the first Samghadisesa offence—which 1 had not concealed. The Samgha imposed upon me a Manatta (&amp;c., as before, down to) not concealed. Now I have accomplished that Manatta. What now shall I do ?’ They told this thing to the Blessed One. ‘Then, O Bhikkhus, let the Samgha rehabilitate Udayi the Bhikkhu, 2. ‘Now thus, O Bhikkhus, ought he to be rehabilitated, ‘Udayi the Bhikkhu ought to go up (&amp;c., as in chapter 1, § 2, down to) he ought to say as follows: ‘“T committed, venerable Sirs, an offence—the first Samghddisesa offence—which I did not conceal. I asked the Samgha (to impose upon me) a MAnatta of six days’ duration for that offence—the first Samghadisesa offence—which I had not concealed. The Samgha imposed upon me a MAnatta of .... for.... not concealed. I, having accomplished that Manatta, ask the Samegha for rehabilitation.”’ (This speech is repeated three times.]</p>
+<p>3. ‘Then some discreet and able Bhikkhu [&amp;c., as before in chapter 1, § 2, the rest of the kammava#a bearing the same relation to the petition as it does there].’</p>
+<p>1. Now at that time the venerable Udayi had committed an offence—the first Samghddisesawhich he had for one day concealed.</p>
+<p>He told the Bhikkhus (&amp;c., as before). They told this thing to the Blessed One.</p>
+<p>‘Then, O Bhikkhus, let the Samgha impose a probation of one day on Udayi the Bhikkhu for an offence (&amp;c., as in the first paragraph of this section down to) concealed.</p>
+<p>2. ‘Now thus, O Bhikkhus, ought it to be imposed—.’</p>
+<p>[Here follows the kammav4éa precisely as in chapter 1, §§ 2 and 3, with the necessary changes in the wording, a. of the offence, b. of the penalty.]</p>
+<p>1. When he had passed through the probation he told the Bhikkhus, saying, ‘1 committed, friends, an offence—the first Samgh4disesa—which for one day I concealed. I asked the Samgha to impose upon me a probation of one day for the offence.... concealed. The Samgha imposed... . concealed. I have passed through that probation. What now should I do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Let then the Samgha impose upon Udayi the Bhikkhu a MAnatta of six days’ duration.’</p>
+<p>2, 3. [Here follows the kammavaé4 as in chapter 1, §§ 2, 3, to the end]</p>
+<p>1. When he had accomplished the Manatta he told the Bhikkhus, saying, ‘I committed (&amp;c., as 4. 1, down to) for one day concealed. I asked, &amp;c.... The Samgha imposed a probation, &amp;c. ... When [ passed through that probation the Samgha imposed a Manatta of &amp;c.... for &amp;c....I have accomplished that Manatta. What now shall I do?’</p>
+<p>They told that matter to the Blessed One.</p>
+<p>‘Let then the Samgha, O Bhikkhus, rehabilitate Udayi the Bhikkhu.’</p>
+<p>2, 3. [Here follows the kammav4&amp;a as in chapter 2, §f 2, 3, to the end.]</p>
+<p>[This chapter is the same as chapter 3, reading ‘for two—three—four—five days concealed,’ and ‘probation of two—three—four—five days.’]</p>
+<p>1. Whilst he was undergoing that probation, he committed an offence—the first, &amp;c.—which he did not conceal, He told the Bhikkhus, saying, ‘I committed, &amp;c....I asked the Samgha, &amp;.... The Samgha imposed upon me a probation of two—three—four —five days. Whilst I was undergoing that probation, I committed, &amp;c....’</p>
+<p>(r7] pd They told that matter to the Blessed One. ‘Let then the Samgha, O Bhikkhus, throw back Udayi the Bhikkhu to the commencement (of his probationary course).’</p>
+<p>2, 3. [Here follows the kammavaéd as in chapter 1, with the necessary alterations,]</p>
+<p>rt. When he had undergone that probation, and was liable to the MAnatta, he committed an offencethe first Samghddisesa—which he did not conceal.</p>
+<p>He told the Bhikkhus, saying, &amp;c. . .. They told this matter to the Blessed One.</p>
+<p>‘Let then the Samgha, O Bhikkhus, throw back Udayi the Bhikkhu to the commencement (of his probationary course).’</p>
+<p>2, 3. [Here follows the kammav4é#é in the same form as is given in chapter 1.]</p>
+<p>1. When he had undergone that probation he told, &amp;c....</p>
+<p>They told, &amp;c.... ‘Let then the Samgha, O Bhikkhus, impose upon Udayi the Bhikkhu a MAnatta of six days’ probation for these offences.’</p>
+<p>2,3. [The kammav4éAaé as before.]</p>
+<p>1. While he was undergoing that MAnatta he committed an offence—the first Samghadisesawhich he did not conceal.</p>
+<p>He told the Bhikkhus, saying, ‘I committed, &amp;c. ... Ll asked the Samgha.... The Samgha imposed [&amp;c., going through all that had happened, down to the end of the first paragraph in this chapter].</p>
+<p>They told, &amp;c.</p>
+<p>‘Let then the Samgha, O Bhikkhus, impose upon Udayi the Bhikkhua M 4natta of six days’ duration, throwing him back to the commencement (of his MAnatta),</p>
+<p>(The kammavAa as before.]</p>
+<p>1. When he had accomplished that M4natta, and while he was worthy to be rehabilitated, he committed an offence—the first Samghddisesa offencewhich he did not conceal.</p>
+<p>He told the Bhikkhus [all that had happened from chapter 6 onwards down to this last offence}.</p>
+<p>They told, &amp;c. es ies</p>
+<p>‘Let then the Samgha, O Bhikkhus, impose upon Udayi the Bhikkhu a MAnatta of six days’ duration, for that he when he had (&amp;c., as in first paragraph down to) not conceal, throwing him back to the commencement (of his MAnatta). ‘Now thus, O Bhikkhus, [here follows the kammav4Aa as before. ]</p>
+<p>pd2 1. When he had accomplished that Manatta he told the Bhikkhus [all that had happened]. They told, &amp;c. ‘Let then the Samgha, O Bhikkhus, rehabilitate Udayi the Bhikkhu. ‘Now thus [here follows the kammavasa as before].</p>
+<p>1. Now at that time the venerable Udayi committed an offence—the first Samgh4disesa—and for half a month he concealed it.</p>
+<p>[The rest of this chapter is precisely the same as chapter 3, reading ‘for half a month ’ instead of ‘for one day.’]</p>
+<p>1. Whilst he was undergoing that probation he committed an offence—the first Samghadisesa — which for five days he concealed.</p>
+<p>He told, &amp;c.... ‘I committed, &amp;c.... I asked, &amp;c.... The Samgha imposed a probation of half a month, &amp;c.... Whilst I was undergoing, &amp;c.... What now shall I do?’</p>
+<p>They told, &amp;c.</p>
+<p>‘Let then the Samgha, O Bhikkhus, for that whilst (&amp;c,, as in the first paragraph) throw Udayi the Bhikkhu back to the beginning of his probationary term, and impose upon him an inclusive probation (to include his new offence together) with the former offence’.</p>
+<p>‘Now thus, O Bhikkhus, {here follow two kammavaAAs, one for the throwing back, and one for the additional probation, each of them as in chapter 1.]’</p>
+<p>1, When he had undergone that probation, and while he was liable to the Manatta, he committed an offence—the first Sas#ehddisesa—which for five days he concealed, He told, &amp;c. ... [all that happened, from chapter 13 downwards]. They told, &amp;c. ‘Let then the Samgha, O Bhikkhus, for that he when he had (&amp;c., as in the first paragrapl:) throw Udayi the Bhikkhu back to the commencement of<sup id="fnref:p418-1"><a class="footnote-ref" href="#fn:p418-1">34</a></sup> his probationary term, and impose upon him an inclusive probation (for this and) for the former offence,</p>
+<p>‘Now thus, O Bhikkhus, [here follow two kammavaAAs, as in the last chapter.]’</p>
+<p>1. When he had undergone that probation he told the Bhikkhus, &amp;c. [all that had happened since chapter 13].</p>
+<p>They told, &amp;c.</p>
+<p>‘Let then the Samgha, O Bhikkhus, impose upon Udayi the Bhikkhu a Manatta of six days’ duration for these offences",</p>
+<p>‘Now thus, O Bhikkhus, [here follows one kammava4a in the form given in chapter r.]’</p>
+<p>1. While he was undergoing that Manatta he committed an offence—the first Samghadisesawhich he for four days concealed.</p>
+<p>He told, &amp;c.... [all that had happened, from chapter 13 downwards].</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘Let then the Samgha, O Bhikkhus, for that while (&amp;c., as in the first paragraph) throw Udayi the Bhikkhu back to the commencement (of the probationary term he had already undergone), and impose</p>
+<p>As in chapter 9. upon him an inclusive probation (for this and) for the first offence, and also a MAnatta of six days’ duration. ‘Now thus, O Bhikkhus, [here follow three kammavésas, one for the throwing back, one for the inclusive probation, and one for the new M4natta, each of them on the same form as that given in chapter 1.]’</p>
+<p>1. When he had accomplished that Manatta, and while he was worthy: to be rehabilitated, he committed an offence—the first SamghAdisesa—which for five days he concealed.</p>
+<p>He told, &amp;c. [all that happened, from chapter 13 downwards].</p>
+<p>They told this matter to the Blessed One.</p>
+<p>‘Let then the Samgha, O Bhikkhus, for that when he had (&amp;c., as in the first paragraph) throw Udayi the Bhikkhu back to the commencement (of the probationary term he had already undergone) and impose upon him an inclusive probation for this and for the first offence, and a MAnatta of six days’ duration.</p>
+<p>‘Now thus, &amp;c. ... [Here follow three kammavAk&amp;s as in chapter 17.]’</p>
+<p>1. When he had accomplished the MaAnatta he told the Bhikkhus [all that happened, from chapter 13 downwards]. They told this matter to the Blessed One. ‘Let then the Samgha rehabilitate Udayi the Bhikkhu. ‘Now thus, O Bhikkhus, [here follows the kammavaéAé as in chapter 5.]’</p>
+<p>Here end the proceedings on the breach of the first SamghAdisesa.</p>
+<p>20,.</p>
+<p>1. Now at that time a certain Bhikkhu had committed numerous Samghddisesa offences, one of which he had cpncealed for one day, one for two days, one for three days, [and so on down to] and one for ten days. He told the Bhikkhus, saying, ‘I have committed, (&amp;c., as before, down to) and one for ten days, What now shall I do?’ They told this thing to the Blessed One. ‘Let then the Samgha, O Bhikkhus, impose upon that Bhikkhu an inclusive probation according to one of those offences which has been concealed for ten days'’<sup id="fnref:p422-1"><a class="footnote-ref" href="#fn:p422-1">35</a></sup> {Here follows the kammava4a in the form given at chapter 1, §f 2, 3, to the end.]</p>
+<p>1. Now at that time a certain Bhikkhu had committed numerous Samghidisesa offences, one of which he had concealed for one day, two for two days, three for three days, [and so on down to] and ten for ten days.</p>
+<p>He told, &amp;c.</p>
+<p>They told, &amp;c.</p>
+<p>‘Let then the Samgha, O Bhikkhus, impose upon that Bhikkhu an inclusive probation equal in duration to the longest time during which he has concealed any one or more of those offences'.’ [Then follows the kammava/a as before.]</p>
+<p>1. Now at that time a certain Bhikkhu had committed two Samghddisesa offences which he had concealed for two months. And it occurred to him, ‘Lo! I have committed two Samghadisesa offences which I have concealed for two months. Let me now ask the Samgha for a probation of two months for one offence concealed for two months.’ And he asked the Samgha for a probation of two months for<sup id="fnref:p423-1"><a class="footnote-ref" href="#fn:p423-1">36</a></sup> one offence concealed for two months. And the Samgha imposed upon him a probation (&amp;c., as before, down to) for two months. Whilst he was undergoing that probation, shame overcame him in that he thought, ‘I have committed, &amp;c.... And it occurred to me, &amp;c.... And I asked, &amp;c.... And the Samgha imposed,... And whilst I was undergoing... . (&amp;c., as before, down to) for two months.’</p>
+<p>‘Let me now ask the Samgha for a probation of two months for the other offence concealed for two months.’.</p>
+<p>2. He told the Bhikkhus [all that had happened].</p>
+<p>They told this thing to the Blessed One.</p>
+<p>3. ‘Let then the Samgha, O, Bhikkhus, impose upon that Bhikkhu a probation of two months for that other offence concealed for two months.’</p>
+<p>{Here follows the kammavaA4a as before. ]</p>
+<p>‘Then that Bhikkhu, O Bhikkhus, should undergo probation for two months from that date,’</p>
+<p>1. ‘Now in case, O Bhikkhus, a Bhikkhu have committed two Samghddisesa offences [&amp;c., as before, in the first paragraph of the last chapter down to the end]. And he asks the Samgha for a probation of two months for that other offence concealed for two months. And the Samgha imposes upon him a probation of two months for that other offence<sup id="fnref:p424-1"><a class="footnote-ref" href="#fn:p424-1">37</a></sup> concealed for two months’, That Bhikkhu, O Bhikkhus, ought to continue on probation for two months from that date.</p>
+<p>2. ‘Now in case, O Bhikkhus, a Bhikkhu have committed two Samghddisesa offences, which he has concealed for two months. And he is aware of one offence, but of the other offence he is not aware, And he asks the Samgha for a two months’ probation for that offence of which he is aware, concealed for two months. And the Samgha gives him a probation of two months for an offence concealed for two months. And whilst he is undergoing that probation he becomes aware of the other offence. Then it occurs to him,</p>
+<p>‘“Lo! I have committed two Samghadisesa offences (&amp;c., as in the last paragraph, down to) I became awere of the other offence. Let me now ask the Samgha for a probation of two months for that other offence concealed for two months.”</p>
+<p>‘And he asks the Samgha for a probation of two months for that other offence concealed for two months, And the Samwgha imposes upon him a probation of &amp;c.... for &amp;c.... That Bhikkhu, O Bhikkhus, ought to continue on probation for two months from that date.</p>
+<p>3. ‘ Now in case, O Bhikkhus, a Bhikkhu commit two Samghddisesa offences, which he conceals for two months; and one offence he recollects, but the other offence he does not recollect. And he asks the Samgha (&amp;c., as in the last section, down to the end, reading “recollect” for “be aware of”).<sup id="fnref:p425-1"><a class="footnote-ref" href="#fn:p425-1">38</a></sup></p>
+<p>4. ‘Now in case, O Bhikkhus, a Bhikkhu commit two Samghadisesa offences, which he conceals for two months; and of one offence he is not doubtful', but of the other offence he is doubtful. And he asks the Samgha (&amp;c., as in the last section, reading “js doubtful” for “ does not recollect”),</p>
+<p>5. ‘ Now in case, O Bhikkhus, a Bhikkhu commit two Samyhddisesa offences, which he concéals for two months; and one offence he conceals wittingly, but the other offence he conceals unwittingly. And he asks the Samgha for a probation of two months for those two offences concealed for two months. And the Sagha imposes upon him a probation of two months for those two offences concealed for two months. And whilst he is undergoing that probation there arrives a Bhikkhu who is versed in the traditions, acquainted with the tradition, a custodian of the Dhamma, of the Vinaya, and of the Ma&amp;tik4s?’, clever, discreet, wise, modest, sensitive, willing to learn. And he speaks thus:</p>
+<p>‘« What has this Bhikkhu, O friends, been guilty of, and why is he on probation ?”</p>
+<p>‘And they reply: “This Bhikkhu, O friend, has committed two Samghadisesa offences, which he concealed for two months; and one offence he concealed wittingly, and one offence he concealed unwittingly. He asked the Samgha for a probation of two months for those two offences concealed for two months. And the Samgha imposed upon him a probation of two months for those two offences con-<sup id="fnref:p426-1"><a class="footnote-ref" href="#fn:p426-1">39</a></sup><sup id="fnref:p426-2"><a class="footnote-ref" href="#fn:p426-2">40</a></sup> cealed for two months. Therein, O friend, is this Bhikkhu guilty, and therefore is he on probation.”</p>
+<p>‘And he rejoins : “ The offence which he wittingly concealed, O friends, for that the imposition of a probation is valid, and by reason of its validity it takes effect’, But the offence which he unwittingly concealed, O friends, for that the imposition of a probation is invalid, and by reason of its invalidity it does not take effect. For this offence, O friends, the Bhikkhu is liable to a MAnatta.”</p>
+<p>6. ‘In case, O Bhikkhus, a Bhikkhu commit two Samgh4disesa offences, which he conceals for two months. And one offence he conceals recollecting it, but the other offence he conceals without recollecting it.’</p>
+<p>[Here follow the same remarks as in the last section, down to the end, reading ‘recollecting it’ for ‘ wittingly.’]</p>
+<p>t. Now at that time a certain Bhikkhu committed two Samghddisesa offences which he concealed for two months. And it occurred to him, ‘Lo! I have committed, &amp;c.... for two months. ‘Let me now ask the Samgha for a probation of one month for &amp;c....’ He asked the Samgha for a probation of one month for &amp;c.... The Samgha imposed upon him a probation of one month for &amp;c. . .. Whilst he was undergoing that probation, shame (for the way<sup id="fnref:p427-1"><a class="footnote-ref" href="#fn:p427-1">41</a></sup> in which he had acted) overcame him. ‘Let me now ask the Samgha for a (further) probation of one month for the two Samghddisesa offences concealed for two months.’</p>
+<p>2. He told the Bhikkhus [all that had happened, in the words of § 1, and asked them], ‘What now shall I do?’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>3. ‘Let then the Samgha, O Bhikkhus, impose upon that Bhikkhu a probation for a further month for those two Samgh&amp;disesa offences concealed for two months.’</p>
+<p>[Here follows the kammava#a in the form given in chapter 1, §§ 2, 3.]</p>
+<p>‘Thus that Bhikkhu, O Bhikkhus, should undergo probation for two months from that date’.’</p>
+<p>1. ‘In case, O Bhikkhus, a Bhikkhu commit two SamghAdisesa offences which he conceals for two months. And it occurs to him (&amp;c., as in last chapter)... . And he asks... . And the Samgha imposes .. .. And whilst he is undergoing that probation, shame (&amp;c.) overcomes him, &amp;c.... And he asks the Samgha for a probation of a further month for those two SamghAdisesa offences concealed for two months. And the Samgha imposes upon him _ a further probation, &amp;c. . . . Then, O Bhikkhus, that * Bhikkhu should from that date undergo that further<sup id="fnref:p428-1"><a class="footnote-ref" href="#fn:p428-1">42</a></sup> probation of one month for those two SamghAdisesa offences concealed for two months’.</p>
+<p>2, 3. ‘ Now in case, O Bhikkhus, a Bhikkhu have committed two Samghadisesa offences, which he conceals for two months. And of one month he is aware, but of the other month he is not aware.... one month he recollects, but the other month he does not recollect ....one month he wittingly conceals, but the other month he unwittingly conceals,’</p>
+<p>[This chapter is word for word the same as chapter 23, reading ‘month’ for ‘ offence.’]</p>
+<p>1. Now at that time a certain Bhikkhu had committed numerous Samghd4disesa offences ; but he was not aware of the degree of the offences’, and was not aware of the duration of the times?; or he did not recollect the degree of the offences, and did not recollect the duration of the times; or he was uncertain as to the degree of the offences, and was uncertain as to the duration of the times.</p>
+<p>He told the Bhikkhus, saying, ‘I have committed, &amp;c. ... but I am not aware, &amp;c. ... I do not recollect, &amp;c.... I am uncertain, &amp;c. . . . What now shall I do?’ They told this thing to the Blessed One. ‘Then let the Samgha, O Bhikkhus, impose upon that Bhikkhu a probation of complete purifi-<sup id="fnref:p429-1"><a class="footnote-ref" href="#fn:p429-1">43</a></sup> cation (that is to say, a probation for as many days as have elapsed since the date of his upasampada)1. 2.‘Now thus, O Bhikkhus, should it be imposed.’... [Here follows the kammava44a in the same form as is given in chapter 1.] 3. ‘In the following cases, O Bhikkhus, is the probation of complete purification to be imposed; and in the following cases is the (ordinary) probation to be imposed. Now in what cases is the probation of complete purification to be imposed? When he is not aware of the degree of the offences, nor of the duration of the times ; when he does not recollect the degree of the offences, nor the duration of the times; and when he is not certain as to the degree of the offences, nor as to the duration of the times—then is the probation of complete purification to be imposed. ‘When he is aware of the degree of the offences, but not of the duration of the times; when he does recollect the degree of the offences, but not the duration of the times ; when he is certain as to the degree of the offences, but not as to the duration of the times—then is the probation of complete purification to be imposed. ‘When he is aware....recollects....iscertain.... of the degree of some, but not of others of the offences, and is not aware of....does not recollect ....is not certain of the duration of the times*— then &amp;c. ‘When he is not aware.... does not recollect...<sup id="fnref:p430-1"><a class="footnote-ref" href="#fn:p430-1">44</a></sup><sup id="fnref:p430-2"><a class="footnote-ref" href="#fn:p430-2">45</a></sup> is not certain. ... of the degree of the offences, and is aware. ...recollects....is certain....of the times of some, but not of the times of the others—then, &amp;c.</p>
+<p>‘When he is aware....recollects.... is certain of the degree of the offences, and is aware.... recollects .... is certain of the times of some, but not of the times of others—then, &amp;c.</p>
+<p>‘When he is aware....recollects....is certain of the degrees of some of the offences, but not of others; and is aware....recollects ..,. is certain of the times of some, but not of the times of others—then, &amp;c.</p>
+<p>‘In these cases, O Bhikkhus, is the probation of complete purification to be imposed. 4. ‘And in what cases, O Bhikkhus, is the (ordinary) probation to be imposed? When he is aware ....recollects .... is certain of the degree of the offences, but is not aware.... does not recollect .... is not certain of the duration of the times—then is the (ordinary) probation to be imposed. ‘When he is not aware.,.. does not recollect.... is not certain of the degree of the offences, but is aware.... recollects ....is certain of the duration of the times—then &amp;c..... ‘When he is aware.... recollects ....is certain of the degree of some of the offences, but not of others; and is aware .... recollects ....is certain of the duration of the times—then &amp;c..... ‘In these cases, O Bhikkhus, is the (ordinary) probation fo, be imposed’.’</p>
+<p>Here ends the probation.<sup id="fnref:p431-1"><a class="footnote-ref" href="#fn:p431-1">46</a></sup></p>
+<p>1. Now at that time a certain Bhikkhu, whilst he was under probation, threw off the robes. Afterwards he came back again, and asked the Bhikkhus for upasampada. They told this thing to the Blessed One.</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu throws off the robes whilst he is under probation, there can follow no probation to him, O Bhikkhus, so long as he is out of the Order, If he afterwards receive the upasampada, the original probation (previously imposed upon him, still remains obligatory) upon him. A probation once imposed, is imposed for good; a probation once undergone, is undergone for good; if any (portion of the time) remain over, the probation must be again undergone (from the beginning).</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu, whilst he is undergoing probation, becomes a SAmazera. There can happen no probation to him, O Bhikkhus, so long as he is a Sdmamera, If he afterwards receives the upasampada (&amp;c., as in the last paragraph, down to the end).</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu, whilst he is undergoing probation, goes out of his mind... . becomes weak in his mind... . diseased in his sensations ....is suspended for not acknowledging an<sup id="fnref:p432-1"><a class="footnote-ref" href="#fn:p432-1">47</a></sup> offence .. .. for not atoning for an offence... . for not recanting a sinful doctrine’—there can happen no probation to him, O Bhikkhus, so long as he is out of his mind. ... weak in his mind .... suspended, &amp;c. If he afterwards becomes not out of his mind.... becomes not weak in his mind... . is restored from the suspension, the original probation is still obligatory upon him. A probation once imposed (&amp;c., as in the first paragraph, down to the end),</p>
+<p>2. ‘In case, O Bhikkhus, a Bhikkhu, whilst he is liable to be thrown back to the commencement of his probation, throws off the robes (&amp;c., as in all the paragraphs of section 1, reading “ liable to be thrown back,” for “undergoing probation”).’</p>
+<p>3. [The same for a Bhikkhu who throws off the robes, or becomes any of the seven things specified, whilst he is liable to be subjected to the Manatta discipline;</p>
+<p>4. Or is undergoing the MAnatta discipline;</p>
+<p>5. Or is fit to be rehabilitated.] Here end the forty® cases (of interruption to a major disciplinary proceeding from a change of state in the person undergoing that discipline).</p>
+<p>1. ‘In case, O Bhikkhus, whilst a Bhikkhu is undergoing probation, he commit numerous Samgha-<sup id="fnref:p433-1"><a class="footnote-ref" href="#fn:p433-1">48</a></sup><sup id="fnref:p433-2"><a class="footnote-ref" href="#fn:p433-2">49</a></sup> disesa offences, definite?, but not concealed, that Bhikkhu is to be thrown back to the commencement of his prubation.</p>
+<p>2. ‘In case, O Bhikkhus, whilst a Bhikkhu is undergoing probation, he commit numerous Samghddisesa offences, definite, and concealed, that Bhikkhu is to be thrown back to the commencement of his probation, and an inclusive probation is to be imposed upon him according to the duration of time since the first of the offences which he has thus concealed.</p>
+<p>‘In case, O Bhikkhus, whilst a Bhikkhu is undergoing probation, he commit numerous Samghadisesa offences, grievous, and some of them concealed, some of them not concealed, that Bhikkhu must (as in the last paragraph to the end).</p>
+<p>‘In case, O Bhikkhus, whilst a Bhikkhu is undergoing probation, he commit numerous Samghddisesa offences, not definite, and not concealed .... not definite, and concealed?.... not grievous, and some of them concealed, others not concealed... . some definite, and some not definite and not concealed.... some definite, and some not definite and (all) concealed .... some definite, and some not definite, some concealed, some not concealed—then that Bhikkhu is to be thrown back, and an inclusive probation is to be imposed upon him, according to the duration of<sup id="fnref:p434-1"><a class="footnote-ref" href="#fn:p434-1">50</a></sup><sup id="fnref:p434-2"><a class="footnote-ref" href="#fn:p434-2">51</a></sup> the time since the first of the offences which he had concealed.’ [The same if the offences are committed whilst he is liable to the MAnatta discipline, or undergoing the MAnatta discipline, or pending his rehabilitation.] Here end the thirty-six cases (of fresh offences being committed whilst under probation)".</p>
+<p>1. ‘{n case, O Bhikkhus, a Bhikkhu who has committed numerous Samgh4disesa offences, but has not concealed them, throw off the robes, and he, having afterwards again received the upasampada, does not conceal them. A MAnatta, O Bhikkhus, is to be imposed upon that Bhikkhu. ‘In case, O Bhikkhus, a Bhikkhu (&amp;c., as before, down to) throw off the robes, and he, having after- ' wards again received the upasampada, does conceal them,—on that Bhikkhu, O Bhikkhus, a probation is to be imposed according to the duration of the time during which he has concealed any offence in the batch of offences thus afterwards concealed?; and<sup id="fnref:p435-1"><a class="footnote-ref" href="#fn:p435-1">52</a></sup><sup id="fnref:p435-2"><a class="footnote-ref" href="#fn:p435-2">53</a></sup></p>
+<p>‘In case, O Bhikkhus, a Bhikkhu who has committed numerous Samghadisesa offences, and has concealed them, throw off the robes, and he, after having again received the upasampada, does not conceal them,—on that Bhikkhu, O Bhikkhus, a probation is to be imposed according to the duration of the time during which he has concealed any offence in the batch of offences thus previously concealed ?; and after that a Manatta is to be imposed upon him.</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu who has committed numerous Samghadisesa offences, and has concealed them, throw off the robes, and, after again receiving the upasampad4, he does conceal them, —on that Bhikkhu, O Bhikkhus, a probation is to be imposed corresponding to the duratioif of the time during which he has concealed any offence either in the first or in the batch of offences thus afterwards concealed; and after that a MAnatta is to be imposed upon him. #2. ‘{In case, O Bhikkhus, a Bhikkhu have com-<sup id="fnref:p436-1"><a class="footnote-ref" href="#fn:p436-1">54</a></sup><sup id="fnref:p436-2"><a class="footnote-ref" href="#fn:p436-2">55</a></sup><sup id="fnref:p436-3"><a class="footnote-ref" href="#fn:p436-3">56</a></sup><sup id="fnref:p436-4"><a class="footnote-ref" href="#fn:p436-4">57</a></sup> mitted numerous Samghddisesa offences, and some of his offences have been concealed, and some not concealed ; and he, having thrown off the robes, and again received the upasampad§, does not afterwards conceal those offences which he had previously concealed, and does not afterwards conceal those offences which previously he had not concealed,— on that Bhikkhu [the penalty is to be the same as in section I, paragraph 4].]</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu [&amp;c., as in last paragraph, down to] does not afterwards conceal those offences which he had previously concealed, and does conceal those offences which previously he had not concealed,—on that Bhikkhu [the penalty is to be the same as in section 1, paragraph 4].</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu (&amp;c., as in last paragraph, down to) does afterwards conceal those offences which he had previously concealed, and does not afterwards conceal those offences which previously he had not concealed,—on that Bhikkhu [the penalty is to be the same as in section 1, paragraph 4}</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu (&amp;c., as in last paragraph, down to) does afterwards conceal those offences which he had previously concealed, and does afterwards conceal those offences which previously he had not concealed,—on that Bhikkhu [the penalty is to be the same as in section 1, paragraph 4]. 3. ‘In case, O Bhikkhus, a Bhikkhu have com- . mitted numerous SamghAdisesa offences, and of some cases mentioned in the title at the close of chap. 30 ; but the first is altogether omitted in the text, and the others are not properly discriminated. We have supplied the first in brackets, and corrected the others accordingly. of them he is aware, but of some of them he is not aware; and he conceals those offences of which he is aware, but does not conceal those offences of which he is not aware; after having thrown off the robes, and again received the upasampada, those offences of which he had previously been aware, and which he did then conceal, of them, afterwards, he is still aware, and he does not conceal them ; and those offences of which previously he had not been aware and did not then conceal, of them, afterwards, he becomes aware, and does not conceal them,—on that Bhikkhu [the penalty is the same as in section 1, paragraph 3].</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu (&amp;c., as in the last paragraph, down to) and again received the upasam padé, those offences of which he had previously been aware, and which he did then conceal, of them, afterwards, he is still aware, and he does not conceal them ; and those offences of which previously he had not been aware, and did not then conceal, of them, afterwards, he becomes aware, and does conceal them,—on that Bhikkhu [the penalty is the same as in section 1, paragraph 4].</p>
+<p>‘In case, O Bhikkhus, a Bhikkhu (&amp;c., as in the last paragraph, down to) which he did then conceal, of them, afterwards, he is still aware, and does conceal them ; and of those offences of which previously he had not been aware, and did not then conceal, of them, afterwards, he becomes aware, and does not conceal them,—on that Bhikkhu [the penalty is the same as in section 1, paragraph 4]. ‘In case, O Bhikkhus, a Bhikkhu (&amp;c., as in the last paragraph, down to) which he did then conceal, of them, afterwards, he is still aware, and does conceal them; and of those offences of which previously he had not been aware, and did not then conceal, of them, afterwards, he becomes aware, and does conceal them,—on that Bhikkhu [the penalty is the same as in section 1, paragraph 4}.’</p>
+<p>4. [This section is the same as the last, reading ‘he recollects’ for ‘he is aware, and ‘he does not recollect’ for ‘he is not aware.’]</p>
+<p>5. [This section is again the same as section 3, reading ‘he is certain’ for ‘he is aware,’ and ‘he is not certain’ for ‘he is not aware.’]</p>
+<p>1. [The whole of the last chapter is ‘repeated in the case of a Bhikkhu who, having committed offences, becomes a SAmaxera, goes out of his mind, or becomes weak in his mind}, and the text then goes on] ‘He becomes diseased in his sensations. His offences are some of them concealed, some not concealed, Of some offences he is aware, of some he is not aware. Some offences he recollects, some he does not recollect. Of some offences he is certain, of some he is not certain. Those offences of which he was not certain, those he conceals; those offences of which he was certain, those he does not conceal. Then he becomes diseased in his sensations, When he has recovered power over his sensations, those offences of which he previously had. been certain and had concealed, of those he is afterwards still certain, but does not conceal them; and those offences of which he previously had been<sup id="fnref:p439-1"><a class="footnote-ref" href="#fn:p439-1">58</a></sup> uncertain and had not concealed, of those he became certain but did not conceal them. Those offences of which he previously had been certain and had concealed, of those he was afterwards still certain and did not conceal; while those offences of which he previously had been uncertain, and had not concealed, of those offences he afterwards became certain and did conceal them. Those offences of which previously he had been certain, and had concealed, of those offences he was afterwards still certain and did conceal them; while those offences of which he previously had been uncertain and had not concealed, of those offences he afterwards became certain, and did not conceal them. Those offences of which he previously had been certain, and had concealed them, of those offences he was afterwards still certain and did conceal them; whilst those offences of which he previously had been uncertain and did not conceal them, of those offences he afterwards became certain and did conceal them,—on that Bhikkhu, O Bhikkhus, [the same penalty is to be imposed as in chapter 29, section 1, paragraph 4.]’ Here end the hundred cases! in which a Manatta</p>
+<p>(is to be imposed after a change of state in the guilty Bhikkhu),<sup id="fnref:p440-1"><a class="footnote-ref" href="#fn:p440-1">59</a></sup></p>
+<p>1. Incase, O Bhikkhus, a Bhikkhu who is undergoing probation is guilty meanwhile of a number of Samghadisesa offences, and without concealing them then throws off the robes, and he, when he has again received the upasampada, does not conceal those offences—that Bhikkhu ought to be thrown back to the commencement (of his term of probation).</p>
+<p>‘And in case, O Bhikkhus, a Bhikkhu (&amp;c., as before, down to) and he, when he has again received the upasampada, does conceal those offencesthat Bhikkhu ought to be thrown back to the commencement (of his term of probation), and an inclusive probation ought to be imposed upon him (corresponding to the time which has elapsed since) the first offence among those offences which he has concealed.</p>
+<p>‘And in case, O Bhikkhus, a Bhikkhu who is undergoing probation is guilty meanwhile of a number of Samgh4disesa offences, and, concealing them, throws off the robes; and he, when he has again received the upasampada, does not conceal those offences—that Bhikkhu ought to be thrown back to the commencement of his term of probation, and an inclusive probation ought to be imposed upon him (corresponding to the period which has elapsed since) the first offence among those offences which he has concealed.’ [The same judgment if he has concealed the offences before he throws off the robes, and also after he has again received the upasampada.]}}<sup id="fnref:p441-1"><a class="footnote-ref" href="#fn:p441-1">60</a></sup></p>
+<p>2. ‘And in case, O Bhikkhus, a Bhikkhu who is undergoing probation is guilty meanwhile of a number of Samghidisesa offences, and some of them he has concealed and some of them he has not concealed ; and after he has thrown off the robes and again received the upasampada, he does not afterwards conceal those offences which previously he had concealed, and he does not afterwards conceal those offences which previously he had not concealed—[the judgment is the same as in the last paragraph of § 1].</p>
+<p>[In the same case down to] he does not afterwards conceal those offences which previously he had concealed, and he does afterwards conceal those offences which previously he had not concealed [the judgment is the same].</p>
+<p>[In the same case, down to] he does afterwards conceal those offences which previously he had concealed, and he does not afterwards conceal those offences Which previously he had not concealed [the judgment is the same].</p>
+<p>[In the same case, down to] he does afterwards conceal those offences which previously he had concealed, and he does afterwards conceal those offences which previously he had not concealed [the judgment is the same].</p>
+<p>3. ‘And in case, O Bhikkhus, a Bhikkhu who is undergoing probation is guilty meanwhile of a number of Samghddisesa offences, and he is aware of some of those offences, and not aware of others; and he conceals those offences of which he is aware, but does not conceal those offences of which. he is<sup id="fnref:p442-1"><a class="footnote-ref" href="#fn:p442-1">61</a></sup> not aware. After having thrown off the robes and again received the upasampada, those offences of which he had previously (&amp;c., as in chapter 29, section 3, down to] on that Bhikkhu [the penalty is the same as in the last section, chapter 31, § 2].</p>
+<p>[The rest of this chapter corresponds exactly to chapter 29, §§ 4, 5,and chapter 30; the penalty being always the same.]</p>
+<p>1. ‘And in case, O Bhikkhus, a Bhikkhu who has rendered himself liable to the MAnatta discipline, or is undergoing the M4natta discipline, or is fit to be rehabilitated, is guilty meanwhile of a number of Samghadisesa offences which he does not conceal; and he then throws off the robes, and again receives the upasampad4,—then with regard to the Bhikkhu so liable to the MAnatta discipline, or undergoing the MAnatta discipline, or fit to be rehabilitated, the same rules are to apply as in the case of a Bhikkhu so acting while undergoing probation‘. ‘And in case, O Bhikkhus, a Bhikkhu who is fit to be rehabilitated? is guilty meanwhile of a number of Samgh4disesa offences which he does not conceal; and he then becomes a SAmanera, goes out of his mind, becomes weak in his mind, or becomes dis-<sup id="fnref:p443-1"><a class="footnote-ref" href="#fn:p443-1">62</a></sup><sup id="fnref:p443-2"><a class="footnote-ref" href="#fn:p443-2">63</a></sup> concealed, some of them not concealed .... [and so on, as in chapter 30, down to the end, excepting that the penalty is here the same as it is in the previous chapters 31 and 32].’</p>
+<p>1, ‘And in case, O Bhikkhus,a Bhikkhu is guilty of a number of Sam:gh4disesa offences, definite, and not concealed—not definite, and not concealed—of one designation, and not concealed—of various designations, and not concealed—similar, and not concealed—dissimilar, and not concealed—connected?, and not concealed—disconnected, and not concealed —and then throws off the robes*®.’...<sup id="fnref:p444-1"><a class="footnote-ref" href="#fn:p444-1">64</a></sup><sup id="fnref:p444-2"><a class="footnote-ref" href="#fn:p444-2">65</a></sup></p>
+<p>1. ‘Two Bhikkhus have been guilty of a Samghadisesa offence, and as touching that Samghddisesa offence they are of opinion that it is a Samghddisesa offence’. One of them conceals, the other does not conceal it. He who has concealed it should be compelled to confess himself guilty of a dukka/a offence, and a probation cortesponding to the period during which he has concealed it having been im- ‘posed upon him, a M4natta should be imposed upon them both. ‘Two Bhikkhus have been guilty of a Samghadisesa offence, and as touching that Samghddisesa offence they are in doubt. One of them conceals, the other does not conceal it. [The penalty is the same. ]? ‘Two Bhikkhus have been guilty of a Samghadisesa offence, and as touching that Samghddisesa offence they are of opinion that it is a mixed offence’. One of them conceals, the other does not conceal it. [The penalty is the same.]* ‘Two Bhikkhus have been guilty of a mixed offence, and as touching that mixed offence they are<sup id="fnref:p445-1"><a class="footnote-ref" href="#fn:p445-1">66</a></sup><sup id="fnref:p445-2"><a class="footnote-ref" href="#fn:p445-2">67</a></sup><sup id="fnref:p445-3"><a class="footnote-ref" href="#fn:p445-3">68</a></sup> them conceals, the other does not conceal it. [The penalty is the same.]}?</p>
+<p>‘Two Bhikkhus have been guilty of a mixed offence, and as touching that mixed offence they are of opinion that it is a mixed offence. One of them conceals, the other does not conceal it. [The penalty is the same.]</p>
+<p>‘Two Bhikkhus have been guilty of a minor offence?; and as regarding that minor offence they are of opinion that it is a Samghddisesa offence. One of them conceals, the other does not conceal it. He who has. concealed it should be compelled to confess himself guilty of a dukka/Za offence, and both of them should be dealt with according to law.</p>
+<p>‘Two Bhikkhus have been guilty of a minor offence, and as touching that minor offence they are of opinion that it is a minor offence. One of them conceals, the other does not conceal it. He who has concealed it should be compelled to confess himself guilty of a dukka¢a offence, and both of them should be dealt with according to law.</p>
+<p>2. ‘Two Bhikkhus have been guilty of a Samgh4disesa offence, and as touching that Samgh4disesa offence they are of opinion that it is a SamghAdisesa. One of them thinks : “I will tell (the Samgha of it).” The other thinks: “I will not tell (the Sasmgha ofit);” and during the first watch of the night he conceals it, and during the second watch of the night he conceals<sup id="fnref:p446-1"><a class="footnote-ref" href="#fn:p446-1">69</a></sup><sup id="fnref:p446-2"><a class="footnote-ref" href="#fn:p446-2">70</a></sup> it, and during the third watch of the night he conceals it. After the sun has arisen the offence is a concealed one. He who has concealed it [&amp;c.; the penalty is the same as in section 1, paragraph 1].</p>
+<p>‘Two Bhikkhus have been guilty of a Samghédisesa offence, and as touching that Samghadisesa offence they are of opinion that it is a Samghddisesa offence, They set out, intending to tell (the Samgha of it). On the way there springs up in one of them a desire to conceal it; and during the first watch of the night he conceals it, and during the second watch of the night he conceals it, and during the third watch of the night he conceals it. After the sun has arisen the offence is a concealed one. He who has concealed it [&amp;c.; the penalty is the same as before].</p>
+<p>‘Two Bhikkhus have been guilty of a Samghadisesa offence, and as touching that Samyhadisesa offence they are of opinion that it is a Samghadisesa offence. They go out of their mind ; and afterwards when they have recovered their senses one of them conceals, the other does not conceal it. He who has concealed it [&amp;c.; the penalty is the same as before] *.</p>
+<p>‘Two Bhikkhus have been guilty of a Samghadisesa offence. When the Patimokkha is being recited they say thus: “ Now do we come to perceive it; for this rule they say has been handed down in the Suttas, is contained in the Suttas, and comes into recitation every half month.” As touching that Samghadisesa offence, they (thus) come to be of<sup id="fnref:p447-1"><a class="footnote-ref" href="#fn:p447-1">71</a></sup> opinion that it is a Sawghddisesa offence. One of them conceals, the other does not conceal it. He who has concealed it [&amp;c.; the penalty is the same as before}.’</p>
+<p>1, ‘And in case, O Bhikkhus, a Bhikkhu is guilty of a number of Samghddisesa offences—definite, and not definite—of one designation, and of various designations—similar to each other, and dissimilar —connected with each other, and disconnected’. He asks the Samgha for an inclusive probation on account of those offences*. The Samgha imposes upon him an inclusive probation on account of those offences. He undergoing that probation is guilty meanwhile of a number of Samghadisesa offences, definite ones, which he does not conceal. He asks the Samgha to throw him back on account of those intervening offences to the commencement (of his term of probation). The Samgha [does so] by a lawful proceeding that cannot be quashed’, and fit —<sup id="fnref:p448-1"><a class="footnote-ref" href="#fn:p448-1">72</a></sup><sup id="fnref:p448-2"><a class="footnote-ref" href="#fn:p448-2">73</a></sup> for the occasion; and it also imposes a MAnatta upon him, but by an unlawful proceeding, and then by an unlawful proceeding rehabilitates him. That Bhikkhu, O Bhikkhus, is not purified from those offences,</p>
+<p>‘ And in case, O Bhikkhus, a Bhikkhu is guilty of a number of Samghadisesa offences—definite, and not definite—of one designation, and of various designations—similar to each other, and dissimilar—connected with each other, and disconnected. And he asks the Samgha for an inclusive probation on account of those offences, The Samgha imposes upon him an inclusive probation on account of those offences. He undergoing that probation is guilty meanwhile of a number of Samgh4disesa offences, definite ones, which he does conceal. He asks the Samgha to throw him back on account of those intervening offences to the commencement (of his term of probation), The Samgha [does so] by a lawful proceeding that cannot be quashed, and fit for the occasion ; and it also imposes upon him an inclusive probation by a lawful proceeding, and imposes upon him a MAnatta, but by an unlawful proceeding, and by an unlawful proceeding it rehabilitates him. That Bhikkhu, O Bhikkhus, is not purified from those offences.’ [The same decision is given if, of the intervening offences, all of ‘which are definite, some have been concealed, and some not concealed. }</p>
+<p>2. [The same if the intervening offences have been not definite and not concealed, or not definite and concealed, or all not definite but some concealed and some not concealed, or all not concealed but some definite and some not definite, or all concealed but some definite and some not definite, or some definite and some not definite and some concealed and some not concealed.] - Here end the nine principal cases (which serve as a basis for the variations in the following chapter) in which a Bhikkhu is not purified (by undergoing a term of probation).</p>
+<p>1. [The same nine cases of the throwing back is carried by unlawful proceeding, though the M4natta and the rehabilitation are by a lawful proceeding. }</p>
+<p>2. ‘And in case, O Bhikkhus, a Bhikkhu is guilty of a number of Samgh4disesa offences—definite, and not definite—of one designation, and of various designations—similar to each other, and dissimilarconnected with each other, and disconnected’. He asks the Samgha for an inclusive probation on account of those offences. The Samgha imposes upon him an additional probation on account of those offences. He undergoing that probation is guilty meanwhile of a number of Samghadisesa offences, definite ones, which he does conceal. He asks the Samgha to throw him back on account<sup id="fnref:p450-1"><a class="footnote-ref" href="#fn:p450-1">74</a></sup> of those intervening offences to the commencement of his term of probation. The Samgha [does so] by an unlawful proceeding that is liable to be quashed, and unfit for the occasion; and it also imposes an inclusive probation upon him, but by an unlawful proceeding. He thinking, “I am undergoing that probation,” is guilty meanwhile of a number of Samghdisesa offences, definite ones, which he does conceal. When he has arrived at this condition he calls to mind the other offences committed while the first offences were being committed, and he calls to mind also the other offences committed while the latter offences were being committed,</p>
+<p>‘Then it occurs to him, “I have been guilty of a number of SamghAdisesa offences (&amp;c., as in the whole of the section from the beginning to the end of the last paragraph, down to) and I called to mind also the other offences committed while the Jatter offences were being committed. Let me now ask the Samgha to throw me back on account of those offences committed while the former offences, and while the latter offences, were being committed, to the commencement of my term of probation, by a lawful proceeding that cannot be quashed, and is fit for the occasion; and let me ask for an inclusive probation to be imposed by a lawful proceeding, and for a Manatta to be imposed by a lawful proceeding, and then for rehabilitation by a lawful proceeding.”</p>
+<p>‘And he asks the Samgha [accordingly], and the Samgha [does so]. That Bhikkhu, O Bhikkhus, is purified from those offences.’</p>
+<p>[The same if some of the offences in each case have been concealed and some not concealed.] 3, 4. [The Bhikkhu is not purified from such intervening and remembered offences as are specified in the last section, if the Samgha has proceeded, as in the first section of this chapter, by an unlawful proceeding. }</p>
+<p>Here ends the Third Khandhaka, on the</p>
+<p>Accumulation of Offences. erg. irs eee eae PRI</p>
+<p><em>Scan pages 397–452 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vinaya_Texts:_The_Mahâvagga,_V-X._The_Kullavagg.../nid=2565552">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p397-1">
+<p>There are four principal kinds of probation; the first of which was required when the follower of another of the reforming sects was received into the Buddhist Order, and is described in Mahavagga I, 38. The other three, which follow on the commission of a Samghfdisesa offence, are more particularly described below in the third Khandhaka. The Pali names of these four are respectively apafééhanna-parivasa, pa/idéianna-parivasa, suddhanta-parivasa, and samodh4na-parivasa, No conclusion should be drawn against this statement from the passage above at I, 9, 1; though Seyyasaka’s conduct, as there described, would not have rendered him liable to any one of these four principal probationary proceedings. For he is said to have been guilty of many offences (&amp;patti-bahulo). The accompanying enumeration must be taken, not as a description of those offences, but as additional to them. And the probation imposed upon him must have been for concealing one or more of the many offences not particularly specified.&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-2">
+<p>All these expressions recur above, I, 27, r.&#160;<a class="footnote-backref" href="#fnref:p397-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-1">
+<p>See I, 1, 2, down to the end.&#160;<a class="footnote-backref" href="#fnref:p398-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-2">
+<p>That is, in the lists recurring in the previous Pessgraphas and given in fall at I, 27, 1.</p>
+<p>(17) ce&#160;<a class="footnote-backref" href="#fnref:p398-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-1">
+<p>Onoganam, which the Samanta Pasdika explains by ‘ visagganam.’ Compare the use of onogesi at Dipavamnsa XIII, 29. The etymology of the word is unknown to us,&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-2">
+<p>The Samanta Pasfidika has here the following note on savakaniyam, which should be compared with the shorter note on the same word given above, I,1, 5: Na savadaniyam katabban ti palibodhatthaya pakkosanatthfya va savataniyam na kitabbam. Palibodhatthaya hi karonto, aham fyasmantam imasmim vatthusmim savakaniyam karomi, imamha fvisi ekapadam pi m4 pakkami yfva na tam adhikaranam vipasantam hotiti; evam karoti. Pakkosanatthaya karonto, aham te savataniyam karomi, chi maya saddhim vinaya-dharanam sammukhibhavam gatshama ti: evam karoti,&#160;<a class="footnote-backref" href="#fnref:p399-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-3">
+<p>Buddhaghosa says here, Asanapariyanto bhattaggédisu samgha-navak-fsanam vutkati, svassa ditabbo. Pariyanta is used here in the same sense as in the 22nd Nissaggiya. t&#160;<a class="footnote-backref" href="#fnref:p399-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-4">
+<p>Vihara. In later times this word is no doubt always, or almost always, used to designate the whole of a building in which several or many Bhikkhus resided. In the older literature it always, or almost always, denotes the dwelling-place, the private apartment, of a single Bhikkhu. } That is, to refrain from salaka-bhatta, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p399-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>The Samanta Pfs&amp;dik&amp; says, Tappadsay€ ’ti niha/abhatto hutva vihfren’ eva [Skt.] bhufiganto vatliyo ganayissfimi gaé- Akato me bhikkht disva anfrofentassa rattitthedo (cap. 2) siya ti imina kfranena pindap&amp;to na niharapetabbo.&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-2">
+<p>Ma mam ganimsQ ’ti mi mam ekabhikkhu pi ganatQ ‘ti 4a imina agghasayena vihfre smanerehi pakipetva bhufigitum labbhati, G&amp;mam pindaya pavisitabbam eva. Gilinassa pana navakamman akariyipagghayakissadipasu (sic) tassa va vihfre yeva atthitum vaé/ati. Safe pi game anekasata bhikkhd vitaranti na sakka hou froketum gimakavasam gantva sabhiga//hine vasitum vaffati.&#160;<a class="footnote-backref" href="#fnref:p400-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-3">
+<p>This paragraph, it will be seen, is omitted in three out of the four following cases, which are otherwise similar in every respect, as regards the right conduct which is laid down for them, to the present case of the Bhikkhus who have been placed on probation.&#160;<a class="footnote-backref" href="#fnref:p400-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-1">
+<p>The Samanta Pasidikaé says, (Abhikkhuko 4v4so) na hi tattha vuttharattiyo gaanupiké honti, pakatattena pana saddhim va/fati, Anfviso nima fetiyagharam bodhigharam sammafiganiaflako d&amp;ruas/ako piniyamf/o vatkakuA dvarakos/hako ’ti evamadi,&#160;<a class="footnote-backref" href="#fnref:p401-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-2">
+<p>In the text read &amp;vaso va an&amp;vaso vi&#160;<a class="footnote-backref" href="#fnref:p401-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-1">
+<p>This recurs in Khandhaka I, chapter 27.&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-2">
+<p>Compare the 69th Sekhiya.&#160;<a class="footnote-backref" href="#fnref:p403-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-3">
+<p>Compare the 68th Sekhiya.&#160;<a class="footnote-backref" href="#fnref:p403-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-4">
+<p>A narrow space of open ground, levelled and cleared of jungle, for the purpose of being used to walk up and down upon when meditating. See our note on Mah4vagga V, 1, 4.&#160;<a class="footnote-backref" href="#fnref:p403-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-5">
+<p>On these disciplines and or rehabilitation, see the following Khandhaka,&#160;<a class="footnote-backref" href="#fnref:p403-5" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>Compare Mahavagga IX, 4, 1.&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-2">
+<p>Literally, ‘ breaking of the nights.’ The time of probation was reckoned, not by days, but by nights; and in either of the three cases which follow the reckoning was interrupted, and had to begin afresh.&#160;<a class="footnote-backref" href="#fnref:p404-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-1">
+<p>Buddbaghosa explains this to mean when the probationer has done any of the things forbidden in II, 1, 4.&#160;<a class="footnote-backref" href="#fnref:p405-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-2">
+<p>That is, when the probationer has done any of the things forbidden in II, 1, 3.&#160;<a class="footnote-backref" href="#fnref:p405-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-3">
+<p>That is, when the probationer has omitted to make any of the announcements prescribed at the end of II, r, 2.&#160;<a class="footnote-backref" href="#fnref:p405-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-4">
+<p>This chapter is repeated below, chap. 8, in reference to Bhikkhus undergoing the M4natta discipline.,&#160;<a class="footnote-backref" href="#fnref:p405-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-5">
+<p>That is, if it should be impossible during the time immediately succeeding the imposition of probation to fulfil all the thereto necessary duties, then a Bhikkhu might postpone the fulfilment to some more convenient season, x, Now at that time Bhikkhus, who had rendered themselves liable to be thrown back to the commencement (of their probationary course)*, used to&#160;<a class="footnote-backref" href="#fnref:p405-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-1">
+<p>The Samanta Pasidik&amp; here says, Evam vattam samédiyitva parivutta-parivasassa mAnattam ganhato puna vatta-sam4dina-kitkam n’ atthi samfdinna-vatto yeva hi esa. Tasmassa AAdrattam manattage d&amp;tabbam, Ainna-mfnatto abbhetabbo, evam anfpattiko hutv4 suddhante pati//Aito tisso sikkha pfretva dukkhass’ antam karissatiti.&#160;<a class="footnote-backref" href="#fnref:p406-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-2">
+<p>This is fully explained in the next Khandhaka.&#160;<a class="footnote-backref" href="#fnref:p406-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p407-1">
+<p>In the text alter the words ‘Instead of samghena parivaso dinno hoti read samghena mfilaya pa/ikassanfraho kato hoti’ into ‘ Instead of parivasika bhikkhf read mfilaya pa/ikassanarahé bhikkha’&#160;<a class="footnote-backref" href="#fnref:p407-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p407-2">
+<p>This is fully explained in the next Khandhaka.&#160;<a class="footnote-backref" href="#fnref:p407-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-1">
+<p>It will be seen, therefore, that there is very little, one might almost say no practical, difference between the Parivasa, which we have rendered ‘probation,’ and the Manatta, which we have usually left untranslated, and sometimes rendered ‘penance.’ Neither the one nor the other are at present enforced anywhere among the Buddhists.&#160;<a class="footnote-backref" href="#fnref:p408-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-2">
+<p>See chapter 2, note 1.&#160;<a class="footnote-backref" href="#fnref:p408-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-3">
+<p>See the notes-abdve on chapter 2.&#160;<a class="footnote-backref" href="#fnref:p408-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-4">
+<p>The Samanta Pas&amp;dika says, ine gave ti Aattro va atireka va.&#160;<a class="footnote-backref" href="#fnref:p408-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p418-1">
+<p>1Samodhana-parivasa. It is clear from the next chapter that this probation did not affect the M4natta to which he was liable for that first offence. The Manatta always lasted six days, and was preceded by «probation equal in length to the time during which the offence had been concealed. If now, during that probation, another offence was committed and concealed, the penalties for this new offence and for the old one were not accumulative but concurrent. The offender lost the advantage of the probation he had already undergone, he was thrown back to the commencement of his term of probation, and had to begin again. But the new term of probation—equal in length to whichever was the longest of the two periods during which he had concealed the two offencessatisfied both the concealments, and the Manatta which still, as it would have done before, followed at the end of the probation, satisfied both the offences. See our note below on chapter 20.&#160;<a class="footnote-backref" href="#fnref:p418-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-1">
+<p>Now thus, O Bhikkhus, ought it to be imposed.’ ? From this and what follows it is clear that however many are the offences, and however various the periods of concealment, the probation is only to last for the same period as the longest of the concealments has lasted. Thus the Samanta Pas&amp;diké says here: agghasamodh&amp;no nfma sambahulasu Apattisu ya ek&amp; va dve va tisso va sambahul&amp; va fpattiyo sabbatirapaAsshannfyo thsam agghena samodhfya tisam [Skt.] avasesinam [Skt.] patikkhannanam fpattinam pariviso diyyati. Yassa pana satam Apattiyo dasfhapa#kkhannf, aparam pi satam fpattiy. daséhapasikkhanna ti, evam dasakkhattum katva Apattisahassam divasasatapasikkhannam hoti, tena kim katabban ti? Sabbam samodhfpetva dasa divase parivasitabbam, evam eken’ eva dasahena divasasatam pi parivasitam eva hoti. Vuttam pi # etam:</p>
+<p>dasasatam rattisatam &amp;pattiyo Asddayitvana</p>
+<p>dasarattiyo vasitvana mufseyya parivasiko.&#160;<a class="footnote-backref" href="#fnref:p422-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-1">
+<p>Literally, ‘ according to the value of whichever offences among those offences have been the longest concealed.’&#160;<a class="footnote-backref" href="#fnref:p423-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-1">
+<p>Tadupfdaya; see chapters 23. r and 2, 24. 3.&#160;<a class="footnote-backref" href="#fnref:p424-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p425-1">
+<p>This is merely repeated to lay a basis for the following variations. See below, chapter 25.&#160;<a class="footnote-backref" href="#fnref:p425-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p426-1">
+<p>In chapter 34, [Skt.] 1, dis/Af, instead of nibbematiko, is put in opposition to vematiko.&#160;<a class="footnote-backref" href="#fnref:p426-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p426-2">
+<p>See our note above, on Mahfvagga II, 21, 2, and compare VII, x, 7; VIII, 32,1; X, 1,9; Kullavagga I, rr, tr.&#160;<a class="footnote-backref" href="#fnref:p426-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p427-1">
+<p>This expression recurs below, chaps. 25, 27, &amp;c. Compare the use of rihati at Mahavagga VI, 14, 5.&#160;<a class="footnote-backref" href="#fnref:p427-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p428-1">
+<p>See above, chap. 22. 3-&#160;<a class="footnote-backref" href="#fnref:p428-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p429-1">
+<p>This repetition of the last chapter is again only to afford a basis for the succeeding variations, as above, in chap. 23. ? That these are plurals, and not singulars, is clear from [Skt.] 3, below,&#160;<a class="footnote-backref" href="#fnref:p429-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p430-1">
+<p>Suddhanta-parivaso, The Samanta Pasadika says, Tam gahetv’ gahita-divasato yava upasampadi-divaso tava rattiyo ganetva parivasitabbam.&#160;<a class="footnote-backref" href="#fnref:p430-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p430-2">
+<p>This and the following sentences are given in the text in full, as in the last paragraph.</p>
+<p>(t7] Ee&#160;<a class="footnote-backref" href="#fnref:p430-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p431-1">
+<p>That is to say, shortly; if the guilty Bhikkhu can determine the time during which the offence has been concealed (on which the length of the probation depends), then he is to undergo the corresponding probation. If not, he is to undergo the so-called&#160;<a class="footnote-backref" href="#fnref:p431-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p432-1">
+<p>probation of complete purification,’ which, as it is computed from the date of his ordination, is quite certain to be as long as the time of the longest concealment of any offence.</p>
+<p>Ee2&#160;<a class="footnote-backref" href="#fnref:p432-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p433-1">
+<p>"The text has a separate paragraph for each of these cases.&#160;<a class="footnote-backref" href="#fnref:p433-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p433-2">
+<p>‘That is, on any of the above eight events occurring in any of the above five cases,&#160;<a class="footnote-backref" href="#fnref:p433-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p434-1">
+<p>Parimfn4, the meaning of which is open to much doubt. The Samanta Pasfdika merely says, Antara samb&amp;hula Apattiyo Apaggati parimana pasikshannfyo ti Adisu Apatti-pariéésedavase parimfwayo # eva appa/ikAhanniyo 44’ti attho. The only conclusion to be drawn from this is that the word is acc, fem. plur., and not an adverb. Compare chap. 33, belaw.&#160;<a class="footnote-backref" href="#fnref:p434-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p434-2">
+<p>The text has a full paragraph for each of these cases. after that a MAnatta is to be imposed.&#160;<a class="footnote-backref" href="#fnref:p434-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p435-1">
+<p>This chapter is repeated below, chap. 33, for the cases in which a new ordination has followed after the offences have been committed,&#160;<a class="footnote-backref" href="#fnref:p435-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p435-2">
+<p>The Samanta Pisfidika says, Pakkhimasmim &amp;pattikkhandhe ti eko ’va so 4pattikkhandho; [Skt.] pana patkhimasmim fipattikkhandhe ti vuttam. Purimasmin ti etthdpi es’ eva nayo,&#160;<a class="footnote-backref" href="#fnref:p435-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p436-1">
+<p>See the close of the last note.&#160;<a class="footnote-backref" href="#fnref:p436-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p436-2">
+<p>This section should correspond to chap. 31, section 2, but as noted by H. O. in his edition of the text, p. 312, there is very great confusion in the [Skt.] We ought to have four cases of which the distinctions are as under. Those offences</p>
+<p>{ concealed before are afterwards not concealed ] + —</p>
+<p>not concealed before » not 4 --</p>
+<p>concealed before = not , + =— a 1 act concealed before » concealed —</p>
+<p>concealed before a concealed +t +&#160;<a class="footnote-backref" href="#fnref:p436-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p436-3">
+<p>{ not concealed before = not concealed - =</p>
+<p>concealed before » concealed + +&#160;<a class="footnote-backref" href="#fnref:p436-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p436-4">
+<p>{ not concealed before on concealed — + All these four cases are required to make up the one hundred&#160;<a class="footnote-backref" href="#fnref:p436-4" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p439-1">
+<p>See above, chap. 27, and Mahavagga II, 22, 3; IX, 4, 7.&#160;<a class="footnote-backref" href="#fnref:p439-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p440-1">
+<p>‘Phe hundred cases are made up thus: Chap. 29, [Skt.] 1, 2, 3, 4,5 contain each of them four cases (after our correction of 29. 2); so that chap. 29 gives altogether twenty cases. Then in chap. 30, each of these twenty cases is repeated in the four other cases there given;"so that chap. 30 gives altogether eighty cases. Of these eighty cases, as usual, at the end of a repetition, the last (four cases) are set out in full.&#160;<a class="footnote-backref" href="#fnref:p440-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p441-1">
+<p>This section corresponds to chap. 29, section 1.&#160;<a class="footnote-backref" href="#fnref:p441-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p442-1">
+<p>This section corresponds to chap. 29, section 2. eased in his sensations ; his offences are some of them&#160;<a class="footnote-backref" href="#fnref:p442-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p443-1">
+<p>As Jaid down in chap. 31.&#160;<a class="footnote-backref" href="#fnref:p443-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p443-2">
+<p>This includes, of course, the two other cases of a Bhikkhu who has rendered himself liable to, or'is undergoing the Manatta discipline,&#160;<a class="footnote-backref" href="#fnref:p443-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p444-1">
+<p>On the opposition of vavatthita and sambhinna, compare Minayeff Patimokkha, p. 29, where these two expressions are used of language.&#160;<a class="footnote-backref" href="#fnref:p444-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p444-2">
+<p>The chapter is translated as it stands. To supply the implications involved, the words ‘a Bhikkhu’ at the beginning should be understood as ‘a Bhikkhu undergoing probation, or liable to the Manatta discipline, or undergoing the M4natta discipline, or fit to be rehabilitated.’ And the conclusion should be supplied as in chap. 28, except that the penalty in each case is not an additional probation, but a probation corresponding in length to the period which has elapsed since the first of those offences which the re-ordained Bhikkhu has concealed (either before or after the second ordination). The details are only worked out, in chap. 28, of the first of the several pairs here enumerated, and are intended to be supplied here for each of the other pairs in a similar way. All the pairs recur in chaps. 35, 36. of opinion that it is a Saweghddisesa offence. One of&#160;<a class="footnote-backref" href="#fnref:p444-2" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p445-1">
+<p>Compare chap. 23, [Skt.] 4.&#160;<a class="footnote-backref" href="#fnref:p445-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p445-2">
+<p>The concluding words of the last paragraph are here repeated.&#160;<a class="footnote-backref" href="#fnref:p445-2" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p445-3">
+<p>The Samanta P&amp;sfdika says, Missakan ti thullathayadtbi missitam; that is an act which involves not only a Samghfdisesz, but also some one or other of the lesser offences. Compare the use of missaka at Gataka II,420, 433, and at Mahd-parinibbina Sutta, ed. Childers, p. 22.&#160;<a class="footnote-backref" href="#fnref:p445-3" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-1">
+<p>The concluding words of the last paragraph are here repeated.&#160;<a class="footnote-backref" href="#fnref:p446-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-2">
+<p>That is, any offence less than a Samghfdisesa. The Samanta Pasadik&amp; says, Suddhakan ti Samgh&amp;disesam vini lahukApattikkhandham eva.</p>
+<p>{r7) rf&#160;<a class="footnote-backref" href="#fnref:p446-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p447-1">
+<p>It is probably to be understood that a like rule is to apply in the other similar cases mentioned in the last paragraph of chap. 32.&#160;<a class="footnote-backref" href="#fnref:p447-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p448-1">
+<p>See chap. 33 for this list. ? In accordance with the rule laid down in chap. 28, which shows that by ‘a Bhikkhu’ must be understood ‘a Bhikkhu who is under probation ;’ and the offences he has committed must have been concealed by him.&#160;<a class="footnote-backref" href="#fnref:p448-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p448-2">
+<p>Akuppa. The technical term kammas kopeti is not to revoke the valid decision of a kamma regularly held, but to show that the kamma by reason of some irregularity was no real kamma, and its whole proceedings therefore void. One may compare akupp&amp; me 4eto-vimutti spoken by the Buddha immediately after he had attained Nirvana under the Bo Tree (Ariyapariyosina Sutta in H. 0.’s ‘Buddha,’ p. 429) and the opposite idea in Sutta Nip&amp;ta IV, 3, 5.</p>
+<p>Ff2&#160;<a class="footnote-backref" href="#fnref:p448-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p450-1">
+<p>These offences must be understood to be offences committed while under probation, and concealed. See the note on chap. 35, [Skt.] 3.&#160;<a class="footnote-backref" href="#fnref:p450-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="kullavagga-first-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. KULLAVAGGA. FIRST KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</div>
+</div>
+</a>
+<a href="note-on-abhihatthum.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTE ON ABHIHATTHUM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTE ON ABHIHATTHUM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

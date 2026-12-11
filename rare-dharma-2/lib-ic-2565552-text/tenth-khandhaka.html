@@ -1,0 +1,715 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565552-text/tenth-khandhaka.html">
+<link rel="prev" href="ninth-khandhaka.html">
+<link rel="next" href="kullavagga-first-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. TENTH KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-tenth-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. TENTH KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vinaya Texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-the-new-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THE NEW EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publisher-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MAHAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. TENTH KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="tenth-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. TENTH KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-tenth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 TENTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="kullavagga-first-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECOND KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-abhihatthum.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON ABHIHATTHUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-tenth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 TENTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-tenth-khandhaka">Chapter 6: TENTH KHANDHAKA<a class="headerlink" href="#chapter-6-tenth-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="61-tenth-khandhaka">6.1 TENTH KHANDHAKA<a class="headerlink" href="#61-tenth-khandhaka" title="Permanent link">&para;</a></h2>
+<p>(SCHISMS AMONG THE SAMGHA.)</p>
+<p>1. At that time the blessed Buddha dwelt at Kosambt in the Ghositérama. At that time a certain Bhikkhu had committed an offence which he considered as an offence, while the other Bhikkhus considered that offence as no offence. Afterwards he began to consider that offence as no offence, and the other Bhikkhus began to consider that offence as an offence.</p>
+<p>Now those Bhikkhus said to that Bhikkhu: ‘ You have committed an offence, friend; do you see that offence ?’</p>
+<p>(He replied): ‘ There is no offence, friends, which I should see.’</p>
+<p>Then those Bhikkhus, bringing about unanimity (of the fraternity for their sentence) pronounced expulsion against that Bhikkhu for his refusal to see that offence..</p>
+<p>2. Now that Bhikkhu was erudite; he had studied the Agamas ; he knew the Dhamma, the Vinaya, the Matika'; he was wise, learned, intelligent, modest, conscientious, anxious for training.</p>
+<p>And that Bhikkhu went to his companions and friends among the Bhikkhus, and said to them:<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">1</a></sup><sup id="fnref:p298-2"><a class="footnote-ref" href="#fn:p298-2">2</a></sup> Iam offenceless; I am not guilty of an offence; I am unexpelled and have not been expelled; the sentence by which I have been expelled is unlawful, objectionable, and invalid. May the venerable ones be my partisans according to Dhamma and Vinaya.’</p>
+<p>Thus that Bhikkhu got his companions and friends among the Bhikkhus on his side.</p>
+<p>And he sent also a messenger to his companions and friends among the Bhikkhus of the whole country (with the following message): ‘This is no offence, friends; this is not an offence (&amp;c., down to:). May the venerable ones be my partisans according to Dhamma and Vinaya.’</p>
+<p>Thus that Bhikkhu got also his companions and friends among the Bhikkhus of the whole country on his side,</p>
+<p>3. Now those Bhikkhus who were partisans of the expelled Bhikkhu, went to the place where those who had expelled him, were. Having approached them, they said to the Bhikkhus who had expelled him: ‘ This is no offence, friends ; this is not an offence. This Bhikkhu is offenceless; this Bhikkhu is not guilty of an offence. This Bhikkhu is unexpelled; this Bhikkhu has not been expelled. The sentence by which he has been expelled is unlawful, objectionable, and invalid,’</p>
+<p>When they had spoken thus, the Bhikkhus who had expelled that Bhikkhu, said to the partisans of the expelled one: ‘This is an offence, friends; this is not no offence. This Bhikkhu is an offender; this Bhikkhu is not offenceless. This Bhikkhu is expelled; this Bhikkhu is not unexpelled. The sentence by which he has been expelled is lawful, unobjectionable, and valid. Do not stand, O venerable ones, on the side of this expelled Bhikkhu; do not follow him.’</p>
+<p>But the partisans of the expelled Bhikkhu, thougn they were spoken to thus by the Bhikkhus who had expelled him, persevered nevertheless on the side of that expelled Bhikkhu and followed him.</p>
+<p>4. And a certain Bhikkhu went to the place where the Blessed One was. Having approached him and respectfully saluted the Blessed One, he sat down near him. Sitting near him that Bhikkhu said to the Blessed One: ‘A certain Bhikkhu, Lord, had committed an offence which he considered as an offence (&amp;c., as in §f 1-3, down to:). But the partisans, Lord, of the expelled Bhikkhu, though they were spoken to thus by the Bhikkhus who had expelled him, persevered nevertheless on the side of that expelled Bhikkhu and followed him.’</p>
+<p>5. Then the Blessed One (exclaimed): ‘The Bhikkhu Samgha is divided! The Bhikkhu Samgha is divided!’—and he rose from his seat and went to the place where the Bhikkhus were who had pronounced that sentence of expulsion. Having approached them, he sat down on the seat they had prepared. Sitting there the Blessed One said to the Bhikkhus who had pronounced expulsion against that Bhikkhu: ‘Do not think, O Bhikkhus, that you are to pronounce expulsion against a Bhikkhu whatever be the facts of the case, saying, “ It occurs to us to do so; it occurs to us to do so.”</p>
+<p>6. ‘In case, O Bhikkhus, a Bhikkhu has committed an offence which he considers as no offence, while the other Bhikkhus consider it as an offenceif, O Bhikkhus, those Bhikkhus know with regard to that Bhikkhu: “This venerable brother is erudite; he has studied the Agamas; he knows the Dhamma, the Vinaya, the Matika; he is wise, learned, intelligent, modest, conscientious, anxious for training. Should we pronounce expulsion against this Bhikkhu for his refusal to see that offence, and should we not hold Uposatha with that Bhikkhu, but hold Uposatha without that Bhikkhu, this matter will cause among the Samgha altercations, contentions, discord, quarrels, divisions among the Samgha, disunion among the Samgha, separations among the Samgha, schisms among the Samgha,”—in that case, O Bhikkhus, let those Bhikkhus, standing in awe of causing divisions, not pronounce expulsion against that Bhikkhu for his refusal to see his offence.</p>
+<p>7. ‘In case, O Bhikkhus, a Bhikkhu has committed (&amp;c., as above, down to:). “Should we pronounce expulsion against this Bhikkhu for his refusal to see that offence, and should we not hold Pavérav4 with that Bhikkhu, but hold Pavaraz&amp; without that Bhikkhu, and not perform official acts with that Bhikkhu, but perform official acts without that Bhikkhu, and not sit down on our seats with that Bhikkhu, but sit down on our seats without that Bhikkhu, and not sit down to drink rice-milk with that Bhikkhu, but sit down to drink rice-milk without that Bhikkhu, and not sit down in the dining-hall with that Bhikkhu, but sit down in the dining-hall without that Bhikkhu, and not dwell under one roof with that Bhikkhu, but dwell under one roof without that Bhikkhu, and not perform with that Bhikkhu, according to seniority, the duties of respectfully saluting each other, rising from our seats, raising the joined hands before each other, and all proper duties, but perform without that Bhikkhu, according to seniority, the duties, &amp;c.,—this matter will cause among the Samgha (&amp;c., as in § 6, down to the end),’</p>
+<p>8. And the Blessed One, having spoken thus to the Bhikkhus who had pronounced that sentence of expulsion, rose from his seat, and went to the place where the partisans of the expelled Bhikkhu were. Having approached them, he sat down on the seat they had prepared. Sitting there the Blessed One said to the partisans of the expelled Bhikkhu: ‘Do not think, O Bhikkhus, if you have committed an offence, that you need not atone for that offence, (saying to yourselves): “We are without offence.” Tn case, O Bhikkhus, a Bhikkhu has committed an offence which he considers as no offence, while the other Bhikkhus consider it as an offence—if, O Bhikkhus, that Bhikkhu knows with regard to those Bhikkhus: “ These venerable brethren are erudite (&amp;c., down to:) anxious for training. It is impossible that they should, on my account, or on account of anybody else, abandon themselves to walking in longing, in malice, in delusion, in fear. Should these Bhikkhus pronounce expulsion against me for my refusal to see that offence, and should they not hold Uposatha with me, but hold Uposatha without me, and should they not hold Pavaraz4 with me, but hold Pavarama without me (&amp;c., as in § 7), this matter will cause, &amp;c., schisms among the Samgha,” —in that case, O Bhikkhus, let that Bhikkhu, standing in awe of causing divisions, acknowledge that offence on the authority of his brethren*’ And the<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">3</a></sup> Blessed One, having spoken thus to the partisans of the expelled Bhikkhu, rose from his seat and went away. _g. At that time the Bhikkhus who were partisans of that expelled Bhikkhu, held Uposatha and performed official acts at that same place, within the boundary. On the other hand the Bhikkhus who had pronounced expulsion against him, went outside the boundary and there held Uposatha, and performed official acts.</p>
+<p>Now a certain Bhikkhu of those who had expelled that Bhikkhu, went to the place where the Blessed One was; having approached him and having respectfully saluted the Blessed One, he sat down near him. Sitting near him that Bhikkhu said to the Blessed One: ‘Lord, those Bhikkhus who are partisans of that expelled Bhikkhu, hold Uposatha, and perform official acts, at that same place, within the boundary. On the other hand, we who have pronounced expulsion against him, have gone outside the boundary and there hold Uposatha and perform official acts.’</p>
+<p>(Buddha replied) : ‘ If those Bhikkhus, O Bhikkhu, who are partisans of that expelled Bhikkhu, will hold Uposatha, and perform official acts, at that same place, within the boundary, according to the rules laid down by me about #atti and anussAvand, these official acts which they perform will be lawful, unobjectionable, and valid. And if you, O Bhikkhus, who have expelled that Bhikkhu, will hold Uposatha, and perform official acts, at that same place, within the boundary (&amp;c., down to :) and valid.</p>
+<p>to. ‘And why is this so? These Bhikkhus belong to another communion than that to which you belong, and you belong to another communion than that to which they belong.,</p>
+<p>‘There are two cases, O Bhikkhu, in which a Bhikkhu (though he dwell within the same boundary) is considered as belonging to another communion :— either he himself makes himself belong to another communion?, or the Samgha in a complete congregation pronounces expulsion against him for his refusal to see (an offence committed by himself), or to atone (for such an offence), or to renounce (a false doctrine). These, O Bhikkhu, are the. two cases in which a Bhikkhu is considered as belonging to another communion.</p>
+<p>‘There are two cases, O Bhikkhu, in which a Bhikkhu (belonging to either of the categories mentioned) reacquires the belonging to the same communion (with his brethren within the same boundary): either he himself makes himself belong (again) to that same communion’, or the Samgha, having expelled him for his refusal to see (an offence), or to atone (for an offence), or to renounce (a false doctrine), restores him in a complete congregation. These, O Bhikkhu, are the two cases in which a Bhikkhu reacquires the belonging to the same communion.<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">4</a></sup><sup id="fnref:p304-2"><a class="footnote-ref" href="#fn:p304-2">5</a></sup> improperly towards each other in gesture and word, and came to blows.</p>
+<p>The people were annoyed, murmured, and became angry (saying), ‘How can these Sakyaputtiya Samazas, when altercations, contentions, and quarrels have arisen among them, &amp;c., and come to blows ?’ Some Bhikkhus heard those people that were annoyed, murmured, and had become angry. The moderate Bhikkhus were annoyed, murmured, and became angry (saying), ‘How can the Bhikkhus, when altercations, &amp;c., ?’</p>
+<p>These Bhikkhus told the thing to the Blessed One.</p>
+<p>‘Is it true, O Bhikkhus, &amp;c. ?’</p>
+<p>‘It is true, Lord.’</p>
+<p>Having rebuked them, and delivered a religious discourse, he thus addressed the Bhikkhus: ‘ When divisions have arisen among the Samgha, O Bhikkhus, and when unlawful conduct and unfriendliness prevail among the Bhikkhus, then you ought to sit down on your seats (separately, saying to yourselves): “At least we will not behave improperly towards each other in gesture or word, and will not come to blows.” When divisions have arisen among the Samgha, O Bhikkhus, and when lawful conduct and friendliness prevail among the Bhikkhus, then you may sit down (together), one by one from each side.’</p>
+<p>2. At that time the Bhikkhus, among whom altercations, contentions,and quarrels had arisen, wounded each other with sharp words in the assemblies, and were unable to settle that question.<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">6</a></sup></p>
+<p>Then a certain Bhikkhu went to the place where the Blessed One was; having approached him and respectfully saluted him, he stationed himself near him. Stauding near him, that Bhikkhu said co the Blessed One: ‘Lord, the Bhikkhus among whom altercations, contentions, and quarrels have arisen, wound each other with sharp words in the assemblies, and are unable to settle that question. Pray, Lord, may the Blessed One go to those Bhikkhus out of compassion towards them.’</p>
+<p>And the Blessed One expressed his consent by remaining silent.</p>
+<p>Then the Blessed One went to the place where those Bhikkhus were; having approached them, he sat down on the seat they had prepared. Sitting there the Blessed One thus addressed those Bhikkhus: ‘Enough, O Bhikkhus, no altercations, no contentions, no disunion, no quarrel !’</p>
+<p>When he had spoken thus, a certain Bhikkhu, an adherer of the party who were wrong, said to the Blessed One: ‘ Lord, may the Blessed One, the king of Truth, be patient! Lord, may the Blessed One quietly enjoy the bliss he has obtained already in this life! The responsibility for these altercations and contentions, for this disunion and quarrel will rest with us alone.’ And for the second time the Blessed One thus addressed those Bhikkhus: ‘ Enough, O Bhikkhus, &amp;c.’ And for the second time that Bhikkhu who adhered to the party wko were wrong, said to the Blessed One: ‘Lord, may the Blessed One, &amp;c.’ Then the Blessed One spoke thus to those Bhikkhus: 3. ‘In former times, O Bhikkhus, there lived at Benares a king of K4si, Brahmadatta by name, wealthy, rich in treasures, rich in revenues, rich in troops and vehicles, the lord over a great realm, with full treasuries and storehouses. And there was also a king of Kosala, Dighiti by name, not wealthy, poor in treasures, poor in revenues, poor in troops and vehicles, the lord over a small] realm, with empty treasuries and storehouses.</p>
+<p>‘And king Brahmadatta, O Bhikkhus, of Kasi, having set the four hosts of his army in array, went out to war with king Dighiti of Kosala.</p>
+<p>‘And king Dighiti of Kosala heard, O Bhikkhus “King Brahmadatta of Kasi, having set the four hosts of his army in array, has gone out to war with me.” Then king Dightti of Kosala thought, O Bhikkhus : “ King Brahmadatta of K4si is wealthy, tich in treasures, &amp;c.; and I am not wealthy, poor in treasures, &amp;c. Iam not able to stand against even one attack of king Brahmadatta of Kasi. What if I were to flee from the town beforehand.”</p>
+<p>‘And king Dtghiti of Kosala, O Bhikkhus, took his queen-consort with him and fled from the town beforehand.</p>
+<p>‘Then king Brahmadatta of Kasi, O Bhikkhus, conquered the troops and vehicles, the realm, the treasuries and storehouses of king Dighiti of Kosala, and took possession of them.</p>
+<p>‘And king Dightti of Kosala,O Bhikkhus, together with his consort, went forth to Benares. Wandering from place to place he came to Benares, and there at Benares, O Bhikkhus, king Dighiti of Kosala dwelt, together with his consort, at a certain place<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">7</a></sup></p>
+<p>4. ‘And ere long, O Bhikkhus, the queen-consort of king Dighiti of Kosala became pregnant. And there came upon her the longing of pregnant women; and she desired, at sunrise, to see an army, with its four hosts set in array, clad in armour, standing on auspicious ground, and to drink the water in which the swords were washed.</p>
+<p>‘And the queen-consort, O Bhikkhus, of king Dighiti of Kosala said to king Dighiti of Kosala: “I am pregnant, Lord, and the longing of pregnancy has come upon me; and I desire, at sunrise, &amp;c.”</p>
+<p>‘(The king replied): Whence shall come, O queen, to people in distress like us, an army with four hosts set in array, clad in armour, standing on auspicious ground, and the water in which the swords are washed ?”</p>
+<p>‘(The queen said): “If I do not obtain it, Lord, I shall die.”</p>
+<p>5. ‘Now at that time, O Bhikkhus, the Brahmana who was domestic chaplain to king Brahmadatta of Kasi, was a friend of king Dightti of Kosala. And king Dighiti of Kosala, O Bhikkhus, weht to the place where that Brahmama, the domestic chaplain to king Brahmadatta of KAsi, was; having approached him he said to that Brahmawa, the domestic chaplain to king Brahmadatta of KAsi: “ Your ladyfriend, my beloved, is pregnant, and the longing of pregnant women has come upon her; and she desires (&amp;c., as above).”</p>
+<p>‘(The Brahmana replied): “ Well, O king, let us see the queen also.”</p>
+<p>‘Then, O Bhikkhus, the queen-consort of king Dighiti of Kosala went to the place where that Brahmana, the domestic chaplain to king Brahmadatta of Kasi, was. And, O Bhikkhus, that Brahmaza, the domestic chaplain to king Brahmadatta of KAsi, saw’the queen-consort of king Dighiti of Kosala coming from afar. On seeing her he rose from his seat, adjusted his upper robe so as to cover one shoulder, raised his joined hands to the queen-consort of king Dighiti of Kosala, and three times uttered this exclamation: “Verily a Kosala king dwells in thy womb! Verily a Kosala king dwells in thy womb!” (And further he said) “Do not despond, O queen, you will obtain the sight at sunrise of an army with its four hosts set in array, clad in armour, standing on auspicious ground, and you will obtain the drinking of the water in which the swords are washed.”</p>
+<p>6. ‘And, O Bhikkhus, that Brahmama, the domestic chaplain to king Brahmadatta of KAsi, went to the place where king Brahmadatta of K4si was. Having approached him, he said to king Brahmadatta of Kasi: “Lord, the signs that appear are such, that to-morrow at sunrise an army with four hosts, set in array, clad in armour, must station itself on auspicious ground, and the swords must be washed.”</p>
+<p>‘Then, O Bhikkhus, king Brahmadatta of Kasi gave order to his attendants : “Do, my friends, what the Brahmama, my domestic chaplain, tells you.”</p>
+<p>‘Thus, O Bhikkhus, the queen-consort of king Dighiti of Kosala obtained the sight at sunrise, &amp;c., and the drinking of the water in which the swords were washed.</p>
+<p>‘And, O Bhikkhus, the queen-consort of king Dightti of Kosala, when the child in her womb had reached maturity, gave birth toa boy. They called him Dighavu (“ Longeval”), And ere long, O Bhikkhus, young Digh4vu came to the years of discretion.</p>
+<p>7. ‘And king Dighiti of Kosala, O Bhikkhus, thought: “This king Brahmadatta of K4si has done much harm to us. By him we have been robbed of our troops and vehicles, our realm, our treasuries and storehouses, Should he find us out here, he will have us all three killed. What if I were to cause young Dighdvu to dwell outside the town.”</p>
+<p>‘Then king Dightti of Kosala, O Bhikkhus, caused young Dighavu to dwell outside the town. And young Dighavu, O Bhikkhus, dwelling outside the town, ere long learnt all arts.</p>
+<p>8. ‘At that time, O Bhikkhus, the barber of king Dighiti of Kosala dwelt at the court of king Brahmadatta of Kasi. Now, O Bhikkhus, this barber of king Dighiti of Kosala saw king Dighiti of Kosala dwelling, together with his consort, at Benares, at a certain place near the town, in a potter's dwelling, in disguise, in the guise of a wandering ascetic. When hé had seen him, he went to the place where king Brahmadatta of KAsi was, and having approached him, he said to king Brahmadatta of Kasi: “King Dightti of Kosala, Your Majesty, dwells, together with ‘his consort, at Benares, at a certain place near the town, in a potter's dwelling, in disguise, in the guise of a wandering ascetic.”</p>
+<p>g. ‘Then, O Bhikkhus, king Brahmadatta of K4si gave order to his attendants: “ Well, my friends, bring king Dighiti of Kosala and his consort before me.”</p>
+<p>‘And those people, O Bhikkhus, accepted this order of king Brahmadatta of K4si (by saying), “Yes, Your Majesty,” and brought king Dightti of Kosala and his consort before him.</p>
+<p>‘Then, O Bhikkhus, king Brahmadatta of Kasi gave order to his attendants: “ Well, my friends, bind king Dighiti of Kosala and his consort firmly with strong ropes, tie their arms to their backs, have them close shaven, lead them around with loud beatings of drums from road to road and from cross-way to cross-way, then lead them out of the town by the southern gate, hew them in four pieces to the south of the town, and throw the pieces away to the four quarters,”</p>
+<p>‘And those people, O Bhikkhus, accepted this order of king Brahmadatta of Kasi (by saying), “Yes, Your Majesty,” bound king Dighiti of Kosala and his consort firmly with strong ropes, tied their arms to their backs, had them close shaven, and led them around with loud beatings of drums from road to road and from cross-way to cross-way.</p>
+<p>10. ‘ Now, O Bhikkhus, young Digh4vu thought “For a long time I have not seen my father and mother. What if I were to go and see my father and mother.” And young Dighavu, O Bhikkhus, entered Benares, and saw: his father and mother, bound firmly with strong ropes, their arms tied to their backs, close shaven, and being léd around with loud beating of drums from road to road and from cross-way to cross-way. When he saw that, he went up to his father and mother.</p>
+<p>‘And king Dightti of Kosala, O Bhikkhus, saw young Dighavu coming from afar; seeing young Dighavu he sad to him: “Do not look long, my dear Digh4vu, and do not look short’. For not by<sup id="fnref:p311-1"><a class="footnote-ref" href="#fn:p311-1">8</a></sup> hatred, my dear Digh4vu, is hatred appeased; by not-hatred, my dear Digh4vu, hatred is appeased.”</p>
+<p>1. ‘When he had spoken thus, O Bhikkhus, the people said to king Dighiti of Kosala: “ This king Dighiti of Kosala is mad and raves. What has this Dighavu to do with him? Who is he to whom he says: ‘ Do not look long, &amp;c. ?’” (Dightti replied): “Tam not mad, my friends, nor do I rave. He who is clever will understand it.”</p>
+<p>‘ And for the second time, &amp;c. And for the third time, O Bhikkhus, king Dighiti of Kosala said to young Dighavu, &amp;c. And for the third time said the people (&amp;c., down to:) “ He who is clever will understand it.”</p>
+<p>‘Then those people, O Bhikkhus, having led king Dighiti of Kosala and his consort around from road to road and from cross-way to cross-way, led them out of the town by the southern gate, hewed them in four pieces to the south of the town, threw the pieces away to the four quarters, stationed there a troop of soldiers, and went away.</p>
+<p>12, ‘Then young Dtghavu, O Bhikkhus, went to Benares, got strong drink there, and made those soldiers drink it. When they were drunk and had fallen down, he gathered the pieces (of the two bodies), made a funeral pile, put his father’s and his mother’s bodies on that pile, set it on fire, and raising his clasped hands he three times circum-: ambulated the funeral pile. ‘Now at that time, O Bhikkhus, king Brahmadatta of K4si had gone up on to the terrace of his splendid palace. And king Brahmadatta of Kasi, O Bhikkhus, saw young Dighavu, who, raising his clasped hands, three times circumambulated the funeral pile. When he saw that, he thought: “Doubtless this man is a relation or kinsman of king Dightti of Kosala. Alas for my misfortune, that nobody will tell me (what this means)!”</p>
+<p>13. ‘And young Dighévu, O Bhikkhus, went to the forest. There he cried and wept to his heart's content. Then he wiped his tears, entered the town of Benares, went to the elephant stables near the royal palace, and said to the elephant trainer: “I wish to learn your art, master.”</p>
+<p>‘“ Well, my good young man, learn it.”</p>
+<p>‘And young Dighavu, O Bhikkhus, arose in the night, at dawn’s time, and sung in the elephant stables in a beautiful voice, and played upon the lute. And king Brahmadatta of Kasi, O Bhikkhus, having risen in the night, at dawn, heard that singing in a beautiful voice and that playing upon the lute in the elephant stables, On hearing that he asked his attendants: “Who is it, my friends, who has risen in the night, at dawn’s time, and has sung in the elephant stables in so beautiful a voice, and has played upon the lute ?”</p>
+<p>14. ‘(The attendants replied): “A young pupil, Your Majesty, of such and such an elephant trainer, has risen in the night, at dawn, and has sung in the elephant stables in so beautiful a voice, and has played upon the lute.” ‘(The king said): “Well, my friends, bring that young man to me.” ‘Those people acceptec, O Bhikkhus, that order of king Brahmadatta of Kasi (by saying), “ Yes. Your Majesty,” and brought young Dighavu to him. *“Ts it you, my good young man, who has risen in the night, &amp;c. ?”</p>
+<p>*“ Yes, Your Majesty.”</p>
+<p>‘Well, my good young man, sing and play upon the lute (also before me).”</p>
+<p>‘Young Dighavu, O Bhikkhus, accepted this order of king Brahmadatta of Kasi (by saying), “ Yes, Your Majesty,” and in order to win (the king’s) favour he sung in a beautiful voice and played upon the lute.</p>
+<p>‘And king Brahmadatta of Kasi, O Bhikkhus, said to young Dighavu: “Be my attendant, my good young man,”</p>
+<p>‘Young Digh4vu, O Bhikkhus, accepted this order of king Brahmadatta of Kasi (by saying), “ Yes, Your Majesty.” And young Dighavu, O Bhikkhus, became (a servant) of king Brahmadatta of Kasi, rising before him, lying.down after him, willingly obeying all his commands, agreeable in his conduct, pleasing in his words. And ere long, O Bhikkhus, king Brahmadatta of K4si gave to young Dighavu an intimate position of trust.</p>
+<p>15. ‘And king Brahmadatta of K4si, O Bhikkhus, said to young Dighavu: “ Well, my young friend, put the horses to the chariot; we will go a-hunting.” And young Dighavu, O Bhikkhus, accepted this order of king Brahmadatta of KaAsi (by saying), “Yes, Your Majesty,” put the horses to the chariot, and said to king Brahmadatta of Kasi: “ The horses have been put to your chariot, Your Majesty; you may do now as you think fit.”</p>
+<p>‘And king Brahmadatta of Kasi, O Bhikkhus, ascended the chariot, and young Digh4vu drove the chariot: and he drove the chariot in such a way that the hosts (of the royal retinue) went one way, and the chariot went another way.</p>
+<p>‘And after a long drive, O Bhikkhus, king Brahmadatta of K4si said to young Dighavu: “ Well, my young friend, stop now the chariot. I am tired; I would lie down.”</p>
+<p>‘Young Dighavu, O Bhikkhus, accepted this order of king Brahmadatta of Kasi (by saying), “Yes, Your Majesty,” stopped the chariot, and sat down on the ground cross-legged. And king Brahmadatta of Kasi, O Bhikkhus, lay down, laying his head in the lap of young Dighavu; and as he was tired, he fell asleep in a moment.</p>
+<p>16, ‘And young Dighavu thought, O Bhikkhus “This king Brahmadatta of Kasi has done much harm to us. By him we have been robbed of our troops and vehicles, our realm, our treasuries and storehouses. And he has killed my father and mother. Now the time has come to me to satisfy my hatred,”—(thinking thus) he unsheathed his sword, Then, O Bhikkhus, young Dighavu thought: “My father said to me in the hour of his death: ‘Do not look long, my dear DighdAvu, and do not look short. For not by hatred, my dear Digh4vu, is hatred appeased; by not-hatred, my dear Digh4vu, hatred is appeased.’ It would not become me to transgress my father's word,’— (thinking thus) he put up his sword.</p>
+<p>‘And for the second time . . . . and for the third time young Dighavu thought, O Bhikkhus: “ This king Brahmadatta of K4si has done much harm to us” (&amp;c., down to :)—(thinking thus) he put up his sword.</p>
+<p>‘At that moment, O Bhikkhus, king Brahmadatta of Kasi, frightened, terrified, full of anguish, and alarmed, suddenly arose. ‘And young Dighavu, O Bhikkhus, said to king Brahmadatta of Kasi: “Why do you arise so suddenly, O king, frightened, terrified, full of anguish, and alarmed ?”</p>
+<p>‘(The king replied): “I dreamt, my young friend, that young Dighavu, the son of king Dightiti of Kosala, came upon me with his sword; therefore have I arisen so suddenly, frightened, terrified, full of anguish, and alarmed.”</p>
+<p>17. ‘Then, O Bhikkhus, young Dtghavu, stroking with his left hand the head of king Brahmadatta of Kasi, and with his right hand unsheathing his sword, said to king Brahmadatta of Kasi: “I am that young Dighavu, O king, the son of king Dighiti of Kosala. You have done much harm to us. By you we have been robbed of our troops and vehicles, our realm, our treasuries and storehouses. And you have killed my father and mother. Now the time has come to me to satisfy my hatred.”</p>
+<p>‘Then, O Bhikkhus, king Brahmadatta of KAsi fell down before young Digh4vu, inclining his head to his feet, and said to young Dighavu: “Grant me my life, my dear Dighavu! Grant me my life, my dear Dighavu !”</p>
+<p>‘“ How can I grant you your life, O king? It is you, O king, who should grant me my life!”</p>
+<p>‘“ Well, my dear Dighavu, then grant me my life, and I will grant you your life.”</p>
+<p>‘Thus, O Bhikkhus, king Brahmadatta of KaAsi and young Digh4vu granted each other their lives and took each other’s hands and swore an oath not to do any harm to each other.</p>
+<p>‘And king Brahmadatta of Kasi, O Bhikkhus, said to young Dighavu: “ Well, my dear Dighavu, put now the horses to the chariot ; we will go.”</p>
+<p>‘And young Digh4vu, O Bhikkhus, accepted this order of king Brahmadatta of Kasi (by saying), “Yes, Your Majesty,” put the horses to the chariot, and said to king Brahmadatta of KAsi: “ The horses have been put to your chariot, Your Majesty; you may do now as you think fit.”</p>
+<p>‘And king Brahmadatta of Kasi, O Bhikkhus, ascended the chariot, and young Dighavu drove the chariot; and he drove the chariot in such a way that they soon reached again the hosts (of the royal retinue),</p>
+<p>18. ‘And king Brahmadatta of K4si,O Bhikkhus, having entered Benares, convoked his ministers and counsellors and said to them: “If you should see, my good Sirs, young Dighavu, the son of king Dightti _ of Kosala, what would you do to him ?”</p>
+<p>‘Some (of the ministers) replied: “We would cut off his hands, Your Majesty ;” (others said): “We would cut off his feet”—‘* We would cut off his hands and feet"—‘ We would cut off his ears "— “We would cut off his nose” —“ We would cut off his ears and his nose”—“ We would cut off his head.”</p>
+<p>‘“This is young Dtghavu, Sirs, the son of king Dighiti of Kosala. It is not permitted to do anything to him; he has granted me my life, and I have granted him his life.”</p>
+<p>19. ‘And king Brahmadatta of Kasi, O Bhikkhus, said to young Dighavu: “Why did your father say to you in the hour of his death: ‘ Do not look long, &amp;c,’—what did your father mean by that?”</p>
+<p>‘“What my father said, O king, in the hour of his death: ‘Not long’—(means): ‘Let not your hatred last long ;’ this did my father mean when he said in the hour of his death: ‘Not long.’ And what my father said, O king, in the hour of his death: ‘Not short’—(means): ‘Do not be hasty to fall out with your friends ;’ this did my father mean when he said in the hour of his death: ‘Not short.’ And what my father said, O king, in the hour of his death: ‘For not by hatred, my dear Dighavu, is hatred appeased; by not-hatred, my dear Dighavu, is hatred appeased’—(means this): ‘ You have killed my father and mother, O king. If I should deprive you therefore of life, O king, then your partisans, O king, would deprive me of life; my partisans again would deprive those of life. Thus by hatred that hatred would not be appeased. But now, O king, you have granted me my life, and I, O king, have granted you your life; thus by not-hatred hatred has been appeased.’ This did my father mean when he said in the hour of his death: ‘ For not by hatred, &amp;c,’”</p>
+<p>20. ‘Then king Brahmadatta of K4si, O Bhikkhus, chought : “ O wonderful! O marvellous! How clever is this young Digh4vu, that he understands in its full extent the meaning of what his father spoke so concisely,"—-and he gave him back his father’s troops and vehicles, his realm, his treasuries and store- - houses, and he gave him his daughter.</p>
+<p>‘ Now, O Bhikkhus, if such is the forbearance and mildness of kings who wield the sceptre and bear the sword, so much more, O Bhikkhus, must you so let your light shine before the world that you, having embraced the religious life according to so well-taught a doctrine and a discipline, are seen to be forbearing and mild.’ And for the third time! the Blessed One thus</p>
+<p>1 See § 2.</p>
+<p>(t7] , x addressed those Bhikkhus: ‘Enough, O Bhikkhus, no altercations, no contentions, no disunion, no quarrels |’</p>
+<p>And for the third time that Bhikkhu who adhered to the party who were wrong, said to the Blessed One: ‘Lord, may the Blessed One, the king of Truth, be patient! Lord, may the Blessed One quietly enjoy the bliss he has obtained already in this life! The responsibility for these altercations and contentions, for this disunion and quarrel will rest with us alone. And the Blessed One thought: ‘Truly these fools are infatuate; it is no easy task to administer instruction to them,’—~and he rose from his seat and went,away.</p>
+<p>End of the first Bhamavara, which contains the story of Dighavu.</p>
+<p>And.in the forenoon the Blessed One, having put on his under-robes, took up his alms-bowl and his Atvara, and entered the town of Kosamb! for alms. Having collected alms in Kosambt, after his meal, when he had returned from his alms-pilgrimage, he put his resting-place in order, took up his alms-bowl and his Atvara, and standing in the midst of the assembly he pronounced the following stanzas ‘Loud is the noise that ordinary men make. Nobody thinks himself a fool, when divisions arise in the Samgha, nor do they ever value another person higher (than themselves).</p>
+<p>‘ Bewildered? are (even) the clever words of him who is versed in the resources of eloquence. As wide as they like they open their mouth. By whom they are lead they do not see.</p>
+<p>‘“ He?# has reviled me, he has beaten me, he has oppressed me, he has robbed me,”—in those who nurse such thoughts, hatred will never be appeased.</p>
+<p>‘“'He has reviled me, he has beaten me, he has oppressed me, he has robbed me,”—in those who do not nurse such thoughts, hatred is appeased.</p>
+<p>‘For not by hatred is hatred ever appeased; by not-hatred it is appeased; this is an eternal law.</p>
+<p>‘The others* do not know that we must keep ourselves under restraint here; but those who know it, their quarrels are appeased. ‘They whose bones are broken (by their foes), who destroy lives, who rob cows, horses, and treasures, who plunder realms,—even these may find conciliation. How should you not find it? ‘If* a man find a wise friend, a companion who<sup id="fnref:p320-1"><a class="footnote-ref" href="#fn:p320-1">9</a></sup><sup id="fnref:p320-2"><a class="footnote-ref" href="#fn:p320-2">10</a></sup><sup id="fnref:p320-3"><a class="footnote-ref" href="#fn:p320-3">11</a></sup><sup id="fnref:p320-4"><a class="footnote-ref" href="#fn:p320-4">12</a></sup> lives righteously, a constant one, he may walk with him, overcoming all dangers, happy and mindful’. ‘If he find no wise friend, no companion who lives righteously, no constant one, let him walk alone, like a king who leaves his conquered realm behind *, like an elephant in the elephant forest *.</p>
+<p>‘It is better to walk alone; with a fool there is no companionship. Let a man walk alone ; let him do no evil, free from cares, like an elephant in the elephant forest *,’</p>
+<p>1. And the Blessed One, having pronounced these stanzas standing in the midst of the assembly, went forth to Balakalonakéra-gama (or, to Balaka, the salt-maker’s village).</p>
+<p>At that time the venerable Bhagu dwelt at Bala~ kalomakara-gama. And the venerable Bhagu saw the Blessed One coming from afar; seeing him he prepared a seat, brought water for the washing of his feet, a foot-stool, and a towel, went forth to meet him, and: took his: bowl and his robe. The Blessed One sat down on the seat he had prepared; and<sup id="fnref:p321-1"><a class="footnote-ref" href="#fn:p321-1">13</a></sup><sup id="fnref:p321-2"><a class="footnote-ref" href="#fn:p321-2">14</a></sup><sup id="fnref:p321-3"><a class="footnote-ref" href="#fn:p321-3">15</a></sup> when he was seated, the Blessed One washed his feet. And also the venerable Bhagu, having respectfully saluted the Blessed One, sat down near him. When he was sitting near him, the Blessed One said’ to the venerable Bhagu: ‘Is it all well with you, O Bhikkhu? Do you find your living? Do you get food without too much trouble ?’</p>
+<p>‘It is all well with me, Lord; I find my living, Lord; I get food, Lord, without too much trouble.’</p>
+<p>And the Blessed One, having taught, incited, animated, and gladdened the venetable Bhagu by religious discourse, rose from his seat and went forth to the Eastern Bambi Park (PAétna-vamsa-daya).</p>
+<p>2. At that time the venerable Anuruddha and the venerable Nandiya and the venerable Kimbila dwelt at Pasina-vamsa-daya. And the park-keeper saw the Blessed One coming from afar; seeing him he said to the Blessed One: ‘Do not enter this park, O Samana; here dwell three noble youths accustomed to comfort and ease; you must not annoy them.’ And the venerable Anuruddha heard what the park-keeper was saying to the Blessed One; hearing that he said to the park-keeper: ‘Do not keep off the Blessed One, my good park-keeper; our teacher, the Blessed One, has arrived.’ And the venerable Anuruddha went to the place where the venerable Nandiya and the venerable Kimbila were; having approached them, he said to the venerable Nandiya and to the venerable Kimbila: ‘Come here, my venerable friends ! Come here, my venerable friends! Our teacher, the Blessed One, has arrived.’ 3. And the venerable Anuruddha, the venerable Nandiya, and the venerable Kimbila went forth to meet the Blessed One; one took the bowl and the a seat, the third one brought water for the washing of his feet, a foot-stool, and a towel. Then the Blessed One sat down on the seat they had prepared; and when he was seated, the Blessed One washed his feet. And also those venerable persons, having respectfully saluted the Blessed One, sat down near him. When the venerable Anuruddha was sitting near him, the Blessed One said to him: ‘Is it all well with you, O Anuruddhas'? Do you find your living? Do you get food without too much trouble ?’ ‘It is all well with us, Lord; we find our living, Lord ; we get food, Lord, without too much trouble.’ ‘And do you live, O Anuruddhas, in unity and concord, without quarrels, like milk and water (mixed together)*, and looking at each other with friendly eyes ?’ ‘Certainly, Lord, do we live in unity and concord (&amp;c., down to:) and looking at each other with friendly eyes.’ ‘And in whac way, O Anuruddhas, do you live in unity and concord, &amp;c.?’ 4. ‘I think, Lord: “It is all gain to me indeed, it is high bliss for me indeed, that I live in the companionship of brethren like these,” Thus, Lord, do I exercise towards these venerable brethren friendliness in my actions, both openly and in secret; I<sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">16</a></sup><sup id="fnref:p323-2"><a class="footnote-ref" href="#fn:p323-2">17</a></sup> exercise (towards them) friendliness in my words, and friendliness in my thoughts, both openly and in secret. And I think thus, Lord: “ What if I were to give up my own will and to live only according to the will of these venerable brethren.” Thus, Lord, I give up my own will and live only according to the will of these venerable brethren. Our bodies, Lord, are different, but our minds, I think, have become one'.’</p>
+<p>And also the venerable Nandiya....and also the venerable Kimbila ... . said to the Blessed One: ‘I think also, Lord: “It is all gain to me” (&amp;c., down to:) have become one.</p>
+<p>‘In this way, Lord, do we live in unity and concord, without quarrels, like milk and water (mixed together), and looking at each other with friendly eyes,’</p>
+<p>5. ‘And do you live, O Anuruddhas, in earnestness, zeal, and resolvedness ?’.</p>
+<p>‘Certainly, Lord, do we live in earnestness, zeal, and resolvedness,’</p>
+<p>‘And in what way, O Anuruddhas, do you live in earnestness, zeal, and resolvedness ?’ ‘He? who first of us comes back, Lord, from the village, from his alms-pilgrimage, prepares seats, gets water for washing feet, a foot-stool, and a towel, cleans the slop-basin, and gets it ready, and puts there (water to) drink and food. He who comes back last from the village, from his alms-pilgrimage, eats, if there is any food left (from the dinner of the others) and if he desires to do so; and if he does<sup id="fnref:p324-1"><a class="footnote-ref" href="#fn:p324-1">18</a></sup> not desire (to eat), he throws it away at a place free from grass, or pours it away into water in which no living things are; takes away the seat, puts away the water for washing the feet, the foot-stool, and the towel, cleans the slop-basin and puts it away, puts the water and the food away, and sweeps the dining-room. He who sees a water-pot, or a bowl for food, or an easing-chair, empty and void, puts it (into its proper place), and if he is not able to do so single-handed, he calls some one else, and thus we put it (into its place) with our united effort, but we do not utter a word, Lord, on that account. And every five days, Lord, we spend a whole night, sitting together, in religious discourse. In this way, Lord, do we live in earnestness, zeal, and resolvedness,’.</p>
+<p>6. And the Blessed One, having taught, incited, animated, and gladdéned the venerable Anuruddha and the venerable Nandiya and the venerable Kimbila by religious discourse, rose from his seat, and went forth to Parileyyaka. Wandering from place to place he came to Parileyyaka. There the Blessed One dwelt at Parileyyaka, in the Rakkhita grove, at the foot of the Bhaddasdla tree. Then in the mind of the Blessed One, who was aloné, and had retired into solitude, the following thought arose: ‘ Formerly I did not live at ease, being troubled by those litigious, contentious, quarrelsome, disputatious Bhikkhus of Kosambt, the constant raisers of questions before the Samgha. But now, being alone and without a companion, I live pleasantly and at ease, re- » mote from those litigious, contentious, quarrelsome, disputatious Bhikkhus of Kosambt, the constant raisers of questions before the Samgha.’ And there dwelt also a noble elephant, who was surrounded by a crowd of elephants, she-elephants, elephant-calves, and young elephants; the grass blades he ate had their tips broken; the.branches he broke down (the other elephants) ate; the water he drank was turbid; and when he waded into the river and plunged down, the she-elephants came and rubbed up their bodies against him,- Now that noble elephant thought: ‘I am surrounded by a crowd of elephants (&amp;c., down to:) and rub up their bodies against me. What if I were to live alone, far away from those crowds.’</p>
+<p>7. And that noble elephant left the herd behind, and went to Parileyyaka, to the Rakkhita grove, to the foot of the BhaddasAla tree, to the place where the Blessed One was. Having approached him, he administered with his trunk to the Blessed One (water to) drink and food, and removed the grass from that place. And that noble elephant thought ‘Formerly I did not live at ease, surrounded by that crowd of elephants (&amp;c., down to:) and rubbed up their bodies against me. But now, being alone and without a companion, I live pleasantly and at ease, remote from those elephants, she-elephants, elephant-calves, and young elephants.’</p>
+<p>Then the Blessed One, both regarding his own retirement, and understanding by the power of his mind the thoughts which had arisen in the mind of that noble elephant, on this occasion pronounced this solemn utterance ‘Thus the noble one and the noble, the elephant tusked with tusks like cart poles! (and the noble<sup id="fnref:p326-1"><a class="footnote-ref" href="#fn:p326-1">19</a></sup> One among men)—the mind of the one and the mind of the other harmonise in this, that they take delight in dwelling alone in the forest.’</p>
+<p>1. And the Blessed One, having dwelt at Parileyyaka as long as he thought fit, went forth to Savatthi. .Wandering from place to place he came to SAvatthi. There the Blessed One dwelt at SAvatthi, in the Getavana, the garden of Anathapimdika. And the lay-devotees of Kosambt thought: ‘These venerable Bhikkhus of Kosambt have brought much misfortune to us; worried? by them the Blessed One is gone. Well, let us neither salute the venerable Bhikkhus of Kosambt, nor rise from our seats before them, nor raise our hands before them, nor perform the proper duties towards them, nor honour and esteem and revere and support them, nor give them food when they come on their walks for alms; thus, when. they are not honoured, esteemed, revered, supported, and hospitably received by us, they will go away, or return to the world, or propitiate the Blessed One.’</p>
+<p>2. Thus the lay-devotees of Kosambi did not salute any more the Bhikkhus of Kosambt, nor did they rise from their seats before them (&amp;c., down to:) nor gave them food when they came on their walks for alms. Then the Bhikkhus of Kosambt, when they were no more honoured (&amp;c., down to:) and hospitably<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">20</a></sup> received by the lay-devotees of Kosambt, said to each other: ‘Well, friends, let us go to SAvatthi and let us settle there that question before the Blessed One.’ And the Bhikkhus of Kosambt put their resting-places in order, took up their alms- ° bowls and their robes, and went forth to SAvatthi.</p>
+<p>3. And the venerable S4riputta heard: ‘ Those litigious, contentious, quarrelsome, disputatious Bhikkhus of Kosambl, the constant raisers of questions before the Samgha, are coming to SAvatthi.’ And the venerable Sariputta went to the place where the Blessed One was; having approached him and respectfully saluted the Blessed One, he sat down near him. Sitting near him the venerable Sariputta said to the Blessed One: ‘Lord, those litigious, contentious (&amp;c., down to:) are coming to Savatthi. How am I to behave, Lord, towards those Bhikkhus ?’</p>
+<p>‘Well, Sariputta, you must side with those who are right according to the Dhamma.’</p>
+<p>‘ But how shall I discern, Lord, what is right and what is wrong?’ 4. ‘There are eighteen things, Sdériputta, by which you may conclude that a Bhikkhu is wrong according to the Dhamma. In case, Sdriputta, a Bhikkhu declares what is not Dhamma to be Dhamma, or declares what is Dhamma not to be Dhamma, or declares what is not Vinaya to be Vinaya, or declares what is Vinaya not to be Vinaya, or declares what has not been taught and spoken by the Tathagata to have been taught and spoken by the Tathagata, or declares something taught and spoken by the Tathagata not to have been taught and spoken by the Tathagata, or declares what has not been practised by the Tathagata to have been practised by the Tathagata, or declares something practised by the Tathagata not to have been practised by the Tathagata, or declares what has not been ordained by the Tathdgata to have been ordained by the Tathagata, or declares something ordained by the Tathagata not to have been ordained by the Tathégata, or declares what is no offence to be an offence, or declares an offence to be no offence, or declares a slight offence to be a grievous offence, or declares a grievous offence to be a slight offence, or declares (a rule regarding) an offence to which there is an exception to be without an exception, or declares (a rule regarding) an offence to which there is no exception to admit of exceptions’, or declares a grave offence* to be a not grave offence, or declares an offence that is not grave to be a grave offence, —these are the eighteen things, Sdériputta, by which you may conclude that a Bhikkhu is wrong according to the Dhamma. 5. ‘And there are eighteen things, Sariputta, by which you may conclude that a Bhikkhu is right according to the Dhamma. In case, Sdriputta, a Bhikkhu declares what is not Dhamma to be not’<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">21</a></sup><sup id="fnref:p329-2"><a class="footnote-ref" href="#fn:p329-2">22</a></sup> Dhamma,or declares what is Dhamma to be Dhamma (&amp;c., down to:), or declares a grave offence to be a grave offence, or declares an offence that is not grave to be not grave,—these are the eighteen things, Sariputta, by which you may conclude that a Bhikkhu is right according to the Dhamma.’</p>
+<p>6. And the venerable Mahamoggallana heard (&amp;c., as in §§ 3-5)—and the venerable Mahdkassapa heard, &amp;c.—and the venerable Mahaka#éana heard, &amp;c.—and the venerable Mahakoé¢Aita’ heard, &amp;c.—and the venerable Mahakappina heard, &amp;c.— and the venerable Mahdéunda heard, &amp;c,—and the venerable Anuruddha heard, &amp;c.—and the venerable Revata heard, &amp;c.—and the venerable Upali heard, &amp;c.—and the venerable Ananda heard, &amp;c.—and the venerable Rahula heard (&amp;c., as above).</p>
+<p>7. And Mahapagapati Gotamt heard: ‘Those litigious, contentious, quarrelsome, disputatious Bhikkhus of Kosambt, the constant raisers of questions before the Samgha, are coming to Savatthi.” And Mahdpagapati Gotamf went to the place where the Blessed One was; having approached him and respectfully saluted the Blessed One, she stationed herself near him. Standing near him Mahapagapati Gotamt said to the Blessed One: ‘Lord, those litigious, contentious (&amp;c., down to:) are coming to Savatthi. How am I to behave, . Lord, towards those Bhikkhus?’</p>
+<p>‘Well, Gotamt, hear the Dhamma on both sides. When you have heard the Dhamma on both sides,<sup id="fnref:p330-1"><a class="footnote-ref" href="#fn:p330-1">23</a></sup> then accept the opinion and the belief and the doctrine and the cause of those Bhikkhus who are right according to the Dhamma ; and whatever the Bhikkhuntsamgha has to apply for to the Bhikkhusamgha’, for all that you must apply to the party of those who are right.’</p>
+<p>8 And Anéatha-pizdika the householder heard (&amp;c., as in § 3, down to:). ‘How am I to behave, Lord, towards those Bhikkhus ?’</p>
+<p>‘Well, householder, bestow gifts on both sides; having bestowed gifts on both sides, hear the Dhamma on both sides. When you have heard the Dhamma on both sides, then accept the opinion and the belief and the doctrine and the cause of those Bhikkhus who are right according to the Dhamma.’</p>
+<p>g. And Visékha Migéramaté heard, &amp;c.?</p>
+<p>10. And the Bhikkhus of Kosambt in due course came to Sdvatthi. And the venerable Sériputta went to the place where the Blessed One was; having approached him and respectfully saluted the Blessed One, he sat down near him. Sitting near him the venerable Sériputta said te the Blessed One: ‘Lord, those litigious, contentious, quarrelsome, disputatious Bhikkhus of Kosambtf, the constant raisers of questions before the Samgha, have arrived at Savatthi. How are we, Lord, to arrange the dwelling-places of those Bhikkhus ?’ ‘Well, Sariputta, assign separate dwelling-places to them.’,<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">24</a></sup><sup id="fnref:p331-2"><a class="footnote-ref" href="#fn:p331-2">25</a></sup></p>
+<p>‘And if there be no separate dwelling-places, what are we to do then, Lord?’</p>
+<p>‘Then, Sériputta, you must separate (some dwelling-places from the rest) and then assign them (to those Bhikkhus). But in no wise, Sariputta, do I say that the dwelling-place of a senior Bhikkhu must be taken from him. He who does that, commits a dukka/a offence.’</p>
+<p>‘And how are we to act, Lord, regarding (the distribution of) material gifts} ?’</p>
+<p>‘Material gifts, Sdériputta, must be distributed among all in equal parts.’</p>
+<p>11. And that Bhikkhu against whom expulsion had been pronounced, pondering over both Dhamma and Vinaya, came to the following conclusion: ‘ This is an offence; this is not no offence. I am an offender; I am not offenceless. I am expelled; I am not unexpelled. The sentence by which I have been expelled is lawful, unobjectionable, and valid.’ Then that expelled Bhikkhu went to the expelled Bhikkhu’s partisans; having approached them, he said to the partisans of the expelled Bhikkhu: ‘This is an offence, friends; this is not no offence, &amp;c. Come now, my venerable brethren, and restore me.’ , 12, Then the partisans of that expelled Bhikkhu took with them the expelled Bhikkhu, and went to the place where the Blessed One was; having approached him and respectfully saluted the Blessed One, they sat down near him. Sitting near him those Bhikkhus said to the Blessed One: ‘Lord, this Bhikkhu, against whom expulsion has been pronounced, says, “ This is an offence, friends (&amp;c.,<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">26</a></sup> down to:) and restore me.” What are we to do here, Lord ?’</p>
+<p>‘This is an offence, O Bhikkhus; this is not no offence. This Bhikkhu is an offender; this Bhikkhu is not offenceless. This Bhikkhu is expelled; he is not unexpelled; the sentence by which he has been expelled is lawful, unobjectionable, and valid. But since this Bhikkhu, O Bhikkhus, having committed an offence, and having been sentenced to expulsion, sees (his offence), restore now that Bhikkhu, O Bhikkhus,’,</p>
+<p>13. And the partisans of that expelled Bhikkhu, having restored that expelled Bhikkhu, went to the Bhikkhus who had sentenced him to expulsion; having approached them, they said to the Bhikkhus who had pronounced that sentence: ‘As regards that matter, friends, which gave origin to altercations among the Samgha, to contentions, discord, quarrels, divisions among the Samgha, to disunion among the Samgha, to separations among the Samgha, to schisms among the Samgha,—that Bhikkhu (who was concerned in that matter), having committed an offence, and having been sentenced to expulsion, has seen (his offence) and has been restored. Come, friends, let us declare now the re-establishment of concord among the Samgha in order to-bring that matter to an end.’ Then the Bhikkhus who had pronounced that sentence of expulsion, went to the place where the Blessed One was; having approached him and trespectfully saluted the Blessed One, they sat down near him; sitting near him those Bhikkhus said to the Blessed One: ‘Lord, those partisans of the expelled Bhikkhu have said to us: “As regards that matter (&amp;c., down to:) in order to bring that matter to an end.” What are we to do here, Lord?’</p>
+<p>14. ‘Since this Bhikkhu, O Bhikkhus, having committed an offence, and having been sentenced to expulsion, has seen (his offence) and has been restored, let the Samgha, O Bhikkhus, declare the re-establishment of concord in order w bring that matter to an end, And this declaration is to be performed in this way: Let all brethren assemble together, both the sick and the healthy; no one is allowed to send-his declaration of £#anda* (and to stay away). When you have assembled, let a learned, competent Bhikkhu proclaim the following #atti before the Samgha: “Let the Samgha, reverend Sirs, hear me. As regards that matter which gave origin to altercations among the Samgha, to contentions, discord, quarrels, divisions among the Samgha, to disunion among the Samgha, to separations among the Samgha, to schisms among the Samgha,—that Bhikkhu (concerned in that matter), having committed an offence, and having been sentenced to expulsion, has seen (his offence) and has been restored. Ifthe Samglia is ready, let the Samgha declare the re-establishment of concord in order to bring that matter to an end. This is the #atti. Let the Samgha, reverend Sirs, hear me (&amp;c.*, down to:) the re-establishment of concord, in order to bring that matter to an end, has been declared by the Samgha; the division that existed among the Samgha has been settled; the disunion that existed<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">27</a></sup><sup id="fnref:p334-2"><a class="footnote-ref" href="#fn:p334-2">28</a></sup> among the Samgha has been settled. The Samgha is in favour (of this declaration); therefore you are silent; thus I understand.” Then let the Samgha hold Uposatha and proclaim the Patimokkha.’</p>
+<p>1. And the venerable Upali' went to the place where the Blessed One was. Having approached him and respectfully saluted the Blessed One, he sat down near him. Sitting near him the venerable Upali said to the Blessed One: ‘ Lord, if the Samgha, regarding a matter which has given origin to altercations (&amp;c., down to :) to schisms among the Samgha, declares the re-establishment of concord, without having inquired into that matter and without having got to the bottom of it, is this declaration, Lord, lawful ?’</p>
+<p>‘Ifthe Samgha, Upali, regarding a matter (&amp;c., down to :) declares the re-establishment of concord, without having inquired into that matter and without having got to the bottom of it,—this declaration, Upéli, is unlawful.’ ‘ But if the Samgha, Lord, regarding a matter (&amp;c., down to:) declares the re-establishment of concord, after having inquired into that matter and after having got to the bottom of it,—is this declaration, Lord, lawful ?’ ‘If the Samgha, Upali, (&amp;c., down to:) declares the re-establishment of concord, after having inquired<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">29</a></sup> nto that matter and after having got to the bottom of it,—this declaration, Upili, is lawful.’</p>
+<p>2. ‘How many kinds are there, Lord, of the re-establishment of concord among a Sémgha ?’</p>
+<p>‘There are the following two kinds, Upali, of re-establishment of concord among a Samgha: Concord may be re-established, Updli, in the letter, but not in the spirit, and concord may be re-established both in the spirit and in the letter.</p>
+<p>‘And in what case, U pili, is concord re-established in the letter, but not in the spirit? If the Samgha, Upili, (&amp;c., as above) declares the re-establishment of concord, without having inquired:into that matter and without having got to the bottom of it,—in this case, Upali, concord is said to have been re-established in the letter, but not in the spirit.</p>
+<p>‘ And in what case, Upili, is concord re-established both in the spirit and in the letter? If the Samgha, Upili, (&amp;c., as above) declares the re-establishment of concord, after having inquired into that matter and after having got to the bottom of it,—in this case, UpAli, concord is said to have been re-established both in the spirit and in-the letter. These, Upali, are the two kinds of re-establishment of concord among a Samgha.’</p>
+<p>3. And the venerable Upali rose from his seat, adjusted his upper robe so as to cover one shoulder, bent his clasped hands towards the Blessed One, and addressed the Blessed One in the following stanzas</p>
+<p>In the affairs of the Sawgha and in its consultations, in the business that arises and in trials, what sort of man is then most wanted? what Bhikkhu is then most worthy of the leadership ?’</p>
+<p>yY2</p>
+<p>‘ Above all he who is blameless in his moral conduct, who watches over his behaviour, whose senses are well controlled, whom his rivals do not reprove according to the law,—for there is nothing for which they could censure him,—</p>
+<p>‘Such a man, who abides in blameless conduct, is well versed (in the doctrine), and mighty are his words, He is not perplexed, nor does he tremble, when he enters an assembly’. He does not disparage his cause by vain talk.</p>
+<p>‘So also when he is asked questions in the assemblies, he does not hesitate, and is not troubled. By his timely words, that solve the questions, the clever man gladdens the assembly of the wise. ‘Full of reverence for elder Bhikkhus, well versed in what his teacher has taught him, able to find out (the right), a master of speech, and skilled in making: his rivals fail,—</p>
+<p>‘By whom his rivals are annihilated, by whom many people receive instruction,—he does not forsake the cause he has taken up, (nor does he become tired) of answering questions and putting questions without hurting others ;— ‘If he is charged with a mission, he takes it upon himself properly, and in the business of the Samgha (he does) what they tell him?;—when a number of Bhikkhus despatches him (somewhere), he obeys<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">30</a></sup><sup id="fnref:p337-2"><a class="footnote-ref" href="#fn:p337-2">31</a></sup> “It is I who do this ;"—</p>
+<p>‘In what cases a Bhikkhu commits an offence, what an offence is, and how it is atoned for, both these expositions are well known to him!; he is versed in the rules about offence and atonement ;—</p>
+<p>‘ By what deeds a Bhikkhu brings expulsion upon himself, in what cases one has been expelled, and the rehabilitation of a person who has undergone that penance,—all this he also knows, well versed in the Vibhangas ;—</p>
+<p>‘Full of reverence for elder Bhikkhus, for the young, for the Theras, for the middle-aged, bringing welfare to many people, a clever one:—such a Bhikkhu is the one who is then worthy of the leadership.’ End of the tenth Khandhaka, which contains the story of the Bhikkhus of Kosambi.</p>
+<p>End of the Mahdvagga.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0339.jpg" alt="Page 339 of the scan: a picture, a plate or a page with little text." loading="lazy" width="569" height="903">
+<figcaption><strong>Scan page 339.</strong> Page 339 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0340.jpg" alt="Page 340 of the scan: a picture, a plate or a page with little text." loading="lazy" width="561" height="903">
+<figcaption><strong>Scan page 340.</strong> Page 340 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0341.jpg" alt="Page 341 of the scan: a picture, a plate or a page with little text." loading="lazy" width="569" height="903">
+<figcaption><strong>Scan page 341.</strong> Page 341 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 298–341 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vinaya_Texts:_The_Mahâvagga,_V-X._The_Kullavagg.../nid=2565552">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p298-1">
+<p>This is no offence, friends; this is not an offence.&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-2">
+<p>See Xullavagga I, xx, 1, with our note,&#160;<a class="footnote-backref" href="#fnref:p298-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>In the text sandh&amp;ya must be corrected into saddhaya; see Xullavagga XI, 1, ro.&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>1. At that time the Bhikkhus, among whom altercations, contentions, and quarrels had arisen, in the dining-hall and amidst the houses, behaved&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-2">
+<p>By associating with expelled Bhikkhus.</p>
+<p>? By giving up his connection with expelled Bhikkhus.&#160;<a class="footnote-backref" href="#fnref:p304-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>Asanantarikaya, Buddhaghosa: ‘ Ekekam 4sanam antaram katva nisfditabbam.’&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>near the town, in a potter’s dwelling, in disguise, in the guise of a wandering ascetic.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-1">
+<p>This enigmatic phrase will be found explained below, [Skt.] 19.&#160;<a class="footnote-backref" href="#fnref:p311-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-1">
+<p>Parimus/ha. Buddhaghosa: ‘ Parimu//A&amp; ti mu//hassatino.’ Mué/Aassati cannot be connected with m@/Aa, as Childers supposes, but it is evidently mushitasmriti (Kath&amp;sarits. 56, 289 ; compare satisammosa, Mil. Pasha, p. 266). Thus it appears that parimu//ha must be derived also from the root mush.&#160;<a class="footnote-backref" href="#fnref:p320-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-2">
+<p>These verses are inserted in the Dhammapada, vv. 3-6.&#160;<a class="footnote-backref" href="#fnref:p320-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-3">
+<p>That is to say, those who do not follow the Buddha’s teaching. On this meaning of pare €ompare-parappavad4 at Mah&amp;-parinibbana Sutta V, 62. Professor Max Miller, who in the first edition of his translation of the Dhammapada (Buddhaghosa’s Parables, p. lvi) has ‘Some do not know that we must all come to an end here,’ in the revised edition (Sacred Books of the East, vol. x) renders the phrase,‘The world does not know that we must all come to an end here.’&#160;<a class="footnote-backref" href="#fnref:p320-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p320-4">
+<p>The following three verses have also been inserted in the Dhammapada, vv. 328-330. The two first recur in the Khaggavisina-sutta of the Sutta Nip&amp;ta, vv. 11, 12.</p>
+<p>XxX 2&#160;<a class="footnote-backref" href="#fnref:p320-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-1">
+<p>On the juxtaposition of happiness with mindfulness, see the constantly repeated phrase occurring, for instance, in the Tevigga Sutta I, 49 (at the end). It would perhaps be better to read satimé in the text, as Fausbdll has done, metri causé.&#160;<a class="footnote-backref" href="#fnref:p321-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-2">
+<p>That is, who abdicates, and devotes himself in the forest to a hermits life. This is given as the crucial instance of a happy life ini the Gataka Story, No. 10.&#160;<a class="footnote-backref" href="#fnref:p321-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p321-3">
+<p>Professor Fausbdll reads in both verses mAtahgarafisio _instead of matahgarafifie.&#160;<a class="footnote-backref" href="#fnref:p321-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-1">
+<p>We have here the plural Anuruddha, meaning Anuruddha and his friends. So in Xullavagga I, 13, 6 Sariputt&amp; means Sériputta and Moggallana.&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-2">
+<p>Khtrodakibhit&amp; can scarcely contain an allusion to the Milk Ocean (see Childers, s.v. khirodaka). Milk and water is frequently chosen by the Indian poets as a type of the most perfect union. ? Compare the last poem in the Sutta ‘Nipata, and especially [Skt.] 1143.&#160;<a class="footnote-backref" href="#fnref:p323-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-1">
+<p>Compare IV, t&#160;<a class="footnote-backref" href="#fnref:p324-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-1">
+<p>? ts&danta; see Bohtlingk-Roth. sub voce fsh4.&#160;<a class="footnote-backref" href="#fnref:p326-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-1">
+<p>Ubba/ha; see Gataka I, 300, and Mahavagga III, 9, r. ae od&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-1">
+<p>? Our translation of sivasesa and anavasesa is entirely conjectural. By the exceptions alluded to here we believe that such clauses must be understood as, for instance, in the sixth Nissaggiya Rule the words: ‘Except at the right season;—here the right season means when the Bhikkhu has been robbed of his robe, or when his robe has been destroyed. This is the right season in this connection,’&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-2">
+<p>The term ‘ Du//hull4 patti’ is used also in the ninth P&amp;tittiya Rule, and the Old Commentary there states that by ‘ grave offences’ those belonging to the P&amp;aragika and Samghidisesa classes are understood,&#160;<a class="footnote-backref" href="#fnref:p329-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-1">
+<p>The name of this Thera is spelt in the [Skt.] Mah&amp;ko//hita and Mahako//hika. In the Northern Buddhist works he is called Mahakaush/Ailya. In the Lalita Vistara (p. x, ed. Calc.) Kaundilya is a misprint.&#160;<a class="footnote-backref" href="#fnref:p330-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>See Xullavagga X, 1, 4, and the soth P&amp;éittiya Rule in the Bhikkhuni-patimokkha.&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-2">
+<p>As in [Skt.] Instead of ‘ Well, householder,’ read ‘Well, Vis&amp;kha.’&#160;<a class="footnote-backref" href="#fnref:p331-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>Such as food, robes, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>Se II, 23.&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-2">
+<p>Here follows the repetition of the fiatti and the other solemn formulas belonging to a fiattidutiya kamma in the usual way.</p>
+<p>(t7] Y&#160;<a class="footnote-backref" href="#fnref:p334-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>See the note at IX, 6, 1.&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-1">
+<p>The same idea is put into the Buddha’s mouth in the Mahéparinibbina Sutta I, 23, 24.&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-2">
+<p>We propose to read fhu nam yath&amp;. This seems more satisfactory than the reading and the explanation found in Buddhaghosa’s A//Aakathi: ‘ yathi nfima ahunam éhutipindam samuggazhanti (sic) evam api so somanassagiten’ eva Aetasi samghassa kiskesu samuggaho.’ For ‘Exposition’ the text has vibhanga, about the technical meaning of which see our Introduction, pp. xv seq. ‘ Both’ refers to the Bhikknuvibhahga and Bhikkhunivibhahga. In the text, ubhayassa must be corrected into ubhay’ assa, i.e, ubhaye assa.&#160;<a class="footnote-backref" href="#fnref:p337-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ninth-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. NINTH KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. NINTH KHANDHAKA
+</div>
+</div>
+</a>
+<a href="kullavagga-first-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. KULLAVAGGA. FIRST KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

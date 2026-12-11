@@ -1,0 +1,850 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565552-text/mahavagga.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="sixth-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. MAHAVAGGA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-mahavagga" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. MAHAVAGGA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vinaya Texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-the-new-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THE NEW EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publisher-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. MAHAVAGGA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="mahavagga.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. MAHAVAGGA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-mahavagga" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 MAHAVAGGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kullavagga-first-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECOND KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-abhihatthum.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON ABHIHATTHUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-mahavagga" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 MAHAVAGGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-mahavagga">Chapter 1: MAHAVAGGA<a class="headerlink" href="#chapter-1-mahavagga" title="Permanent link">&para;</a></h1>
+<h2 id="11-mahavagga">1.1 MAHAVAGGA<a class="headerlink" href="#11-mahavagga" title="Permanent link">&para;</a></h2>
+<p>(RULES FOR FOOT-CLOTHING, SEATS, VEHICLES, ETC.)</p>
+<p>1. At that time the blessed Buddha dwelt at Ragagaha at the Vulture’s Peak.</p>
+<p>Now at that time Seniya Bimbisara, the king of Magadha, held rule and sovranty over eighty thousand townships. And at that time there was at Kampa a Se/thi’s son named Sona Kodivisa*, delicately nurtured, on the soles of whose feet hair had grown.</p>
+<p>Now when Seniya Bimbisdra, the king of Magadha, was holding an assembly of the eighty thousand overseers over those townships, he sent a message to Sona Ko/ivisa on some matter of business, saying, ‘Let Sona come hither. I desire Sowa’s presence!’</p>
+<p>2. Then spake the parents of Sova Ko/ivisa to him thus: ‘The king, dear Sowa, wishes to see thy feet. But stretch not out thy feet, dear Sowa, towards the<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">2</a></sup> king. Take thy seat cross-legged before the king, that the king may see thy feet as thou sittest there.’ And they carried Sova Ko/ivisa in a palankeen (to R4égagaha).</p>
+<p>And Sona Ko/ivisa went to the place where Seniya Bimbisfra, the king of Magadha, was. And when he had come there, and had bowed down before Seniya Bimbisdra, the king of Magadha, he took his seat cross-legged before the king. And Seniya Bimbisara, the king of Magadha, saw that hair had grown on the soles of the feet of Sona Ko/ivisa. 3. Now after Seniya Bimbisdra, the king of Magadha, had instructed the eighty thousand overseers over those townships in the things of this world he exhorted them, saying, ‘Ye have now received from me instruction in the things of this world. Go now, and wait upon the Blessed One. The Blessed One himself shall instruct you in the things of etcrnity.’ Then the eighty thousand overseers over those townships went on to the Vulture’s Peak. 4. Now at that time the venerable Sagata was the attendant on the Blessed One. And the eighty thousand overseers over those townships went to the place where the venerable Sagata was, And -when they were come there they spake thus to the venerable Sagata</p>
+<p>‘The eighty thousand overseers over the townships are come here, Sir, to visit the Blessed One. It were well, Sir, that we should be granted an audience of the Blessed One.’</p>
+<p>‘Then do you, Sirs, stay here yet a moment, while I let the Blessed One know.’</p>
+<p>5. Then the venerable Sagata disappeared down the steps* from before the very eyes of the eighty thousand overseers over those townships, and appeared before the Blessed One, and spake to the Blessed One, and said:</p>
+<p>‘Lord, the eighty thousand overseers over the townships are come here to visit the Blessed One. Let the Blessed One do as seemeth to him fit,’</p>
+<p>‘Do thou then, Sagata, make a seat ready in the shade of the house *,’</p>
+<p>6. ‘Even so, Lord!’ said the venerable Sagata, in assent, to the Blessed One. And taking a chair, he disappeared from before the Blessed One, and reappeared up the steps before the very eyes of those eighty thousand overseers over those townships, and made «ready a seat in the shade of the house.</p>
+<p>And the Blessed One came out of the house and sat down on the seat made ready in the shade thereof.</p>
+<p>7. Then those eighty thousand overseers over the townships went up to the place where the Blessed One was. And when they had come there they bowed down before the Blessed One and took their seats on one side, But those eighty thousand overseers over the townships paid more respect in their hearts to the venerable Sdgata than to the Blessed One’,</p>
+<p>And the Blessed One perceived by his mind the thoughts of the minds of those eighty thousand<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">3</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">4</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">5</a></sup> overseers over the townships; and he addressed the venerable Sagata, and said: ‘ Show them now, Sagata, a still greater wonder, beyond the power of men.’</p>
+<p>‘Even so, Lord!’ said the venerable Sagata, in assent, to the Blessed One. And rising up into the air he walked, and stood, and sat, and lay down, and gave forth smoke and fire, and disappeared in the sky.</p>
+<p>8. Then the venerable Sdgata, when he hac shown in the open sky wonders of various kinds beyond the power of men, fell down with his head at the feet of the Blessed One, and said to the Blessed One:</p>
+<p>‘My teacher, Lord, is the Blessed One; and I am the disciple. My teacher, Lord, is the Blessed One; and I am the disciple.’</p>
+<p>Then those eighty thousand overseers over the townships thinking, ‘Wonderful is it, most marvellous! If even the pupil be so mighty and so powerful, how much more then the master |’ paid more respect in their hearts to the Blessed One than to the venerable Sagata. g. Then the Blessed One perceived by his mind the thoughts of the minds of those eighty thousand overseers over the townships, and held to them a discourse in due order; that is to say, he spake to them of giving, of righteousness, of heaven, of the danger, the worthlessness, the depravity of lusts, and of the advantages of renunciation. And when the Blessed One perceived that they had become pliant, softened; unprejudiced, upraised and believing in heart, then he proclaimed that which is the special</p>
+<p>Just as a clean cloth, from which all stain has been washed away, would readily take the dye, just even so did those eighty thousand overseers over the townships obtain, even while sitting there, the ‘pure and spotless Eye of the Truth; (that is to say, the knowledge that) whatsoever has a beginning, in that is inherent also the necessity of dissolution.</p>
+<p>1o. .And having seen the Truth, having mastered the Truth, having understood the Truth, having penetrated the Truth, having overcome uncertainty, having dispelled all doubts, having gained full knowledge, dependent on nobody else for the knowledge of the doctrine of the Teacher, they said to the Blessed One: ‘Glorious, Lord! glorious, Lord! Just as if one should set up, Lord, what had been overturned, or should reveal what had been hidden, or should point out the way to one who had lost his way, or should bring a lamp into the darkness, in order that those who had eyes might see visible things, thus has the Blessed One preached the doctrine in many ways. We take our refuge, Lord, in the Blessed One, and in the Dhamma, and in the fraternity of Bhikkhus ; may the Blessed One receive us from this day forth while our life lasts as his disciples who have taken their refuge in Him.’</p>
+<p>11. And Soma Ko/ivisa thought: ‘As I understand the Dhamma proclaimed by the Blessed One, it is not easy to a person living as a layman to lead a wholly perfect and pure and altogether consummate? life of holiness. What if I were to cut off my hair and beard, and to put on yellow robes, and give up<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">6</a></sup></p>
+<p>And those eighty thousand overseers over the townships, having expressed their joy and delight at the words of the Blessed One, rose from their seats, respectfully saluted the Blessed One, and passing round him with their right sides towards him, went away.</p>
+<p>12. And Soma Kodivisa, soon after those eighty thousand overseers over the townships had departed, went to the place where the Blessed One was. And when he had come there he bowed down before the Blessed One and took his seat on one side. Sitting on one side Soma Ko/ivisa. said to the Blessed One? ‘As I understand the Dhamma proclaimed by the Blessed One (&amp;c., as in § 11, down to:) and go forth into the houseless state. I desire, Lord, to cut off my hair and beard, and to put on yellow robes, and to give up the world, and to go forth into the houseless state. May the Blessed One, Lord, ordain me.’</p>
+<p>Thus Sova Ko/ivisa received from the Blessed One the pabbagg4 and upasampada ordinations. And the venerable Sova, soon after his upasampada, dwelt in the Sttavana grove.</p>
+<p>13. As he, with eager determination, was walking up and down there, his feet were injured, and the place in which he walked became covered with blood, like a slaughter-house for oxen, Then in the mind of ‘the venerable Sona, who had gone apart and was plunged in meditation, there sprung up this thought</p>
+<p>‘Though I have become one of those disciples of the Blessed One who live in the exercise of strenuous determination, yet my heart has not been set free from the Asavas through absence of craving. And there is much wealth laid up. for me at home. It is possible both to enjoy that wealth, and to do good deeds. Let me now, then, returning to the lower state ?, enjoy my wealth and do good deeds.’</p>
+<p>14. Now the Blessed One perceived in his mind the thought of the heart of the venerable Soma; and as quickly as a strong man can stretch forth his arm, or can draw it back again when it has been stretched forth, he disappeared from the hill of the Vulture’s Peak, and appeared in the Sitavana grove. And the Blessed One, as he was passing through the sleeping-places (of the Bhikkhus), came up, with a multitude of Bhikkhus, to the place where the venerable Sova had walked up and down.</p>
+<p>When the Blessed One saw that the place where the venerable Sova had walked up and down was covered with blood, he addressed the Bhikkhus, and said: ‘Whose walking-place* is this, O Bhikkhus, which is covered with blood, like a slaughter-house for oxen ?’</p>
+<p>‘As the venerable Sova, Lord, was walking up and down here with eager determination, his feet were injured; and so this place has become covered with blood, like a slaughter-house for oxen,’</p>
+<p>15. Then the Blessed One went on to the house in which the venerable Soma was living, and sat down there on a seat made ready for him. And the venerable Sova bowed down before the Blessed<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">7</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">8</a></sup> One, and took his seat on one side. And when he was thus seated, the Blessed One addressed the venerable Soma, and said: ‘Is it not true, Soma, that in your mind, when you had gone apart and were plunged in meditation, there sprung up this thought “Though I have become (&amp;c., as in § 13, down to the end)?”’</p>
+<p>‘Even so, Lord!’ ‘Now what think you, Soma,—you were skilled, were you not, when you formerly lived in the world, in the music of the lute ?’ ‘ That was so, Lord!’ ‘Now what think you, Sova,—when the strings of your lute + were too much stretched, had your lute then any sound, was it in a fit state to be played upon ?’ ‘Not so, Lord!’</p>
+<p>16. ‘Now what think you, Sova,—when the strings of your lute were too loose, had your lute then any - . sound *, was it in a fit state to be played upon ?’ ‘Not so, Lord!’ ‘Now what think you, So#a,—when the strings of your lute were neither too much stretched nor too loose, but fixed in even proportion, had your lute sound then, was it then in a fit state to be played upon ?’ ‘Yes, Lord!’<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">9</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">10</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">11</a></sup> mination to sloth. [17.] Do thou, therefore, O Sona, be steadfast in evenness of determination, press through to harmony of your mental powers. Let that be the object of your thought !!’</p>
+<p>‘Even so, Lord!’ said the venerable Sona, and hearkened to the word of the Blessed One.</p>
+<p>And when the Blessed One had exhorted the ’ venerable Sona with this exhortation, then, as quickly as a strong man can stretch forth his arm, or can draw it back again when it has been stretched forth, he vanished from the presence of the venerable Soma in the Sttavana grove, and reappeared on the hill of the Vulture’s Peak.</p>
+<p>18. Thenceforward the venerable Soma was steadfast in evenness of determination, he pressed through to harmony of his mental powers, that did he take as the object of his thought. And the venerable Sona remaining alone and separate, earnest, zealous, and resolved, attained ere long to that supreme goal of the higher life for the sake of which noble youths go out from all and every household gain and comfort to become houseless wanderers—yea, that supreme goal did he, by himself, and while yet in this visible world, bring himself to the knowledge of, and continue to realise, and to see face to face! And he became conscious that rebirth was at an end, that the higher life had been fulfilled, that all that should be done had been accomplished, and that after this present life there would be no beyond!​<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">12</a></sup></p>
+<p>So the venerable Sova became yet another among the Arahats.</p>
+<p>19. Now when the venerable Sona had attained to Arahatship there occurred to him the thought: ‘Let me now make known my Insight in the presence of the Blessed One'!’</p>
+<p>Then the venerable Sova went to the place where the Blessed One was, and bowed down before the Blessed One, and took his seat on one side. And when he was thus seated, the venerable Sona said to the Blessed One:</p>
+<p>20. ‘Whatsoever Bhikkhu, Lord, is an Arahat whose Asavas are rooted out, who has lived the life, who has accomplished the task, who has laid aside every burden, who has gained the end he had in view, who has quite broken the fetter of a craving for (future) existence, who is completely set free by insight, six things doth he reach up unto *—unto renunciation, unto the love of solitude, unto kindness of heart, unto the destruction of craving, unto the destruction of thirst, unto the getting free from delusions,</p>
+<p>21. ‘Now it may be, Lord, that it might occur, regarding this matter, to some brother, thus: “ For the sake of faith merely * hath this brother attained</p>
+<p>It is often represented in the Péli Pifakas to have been a customary thing for any one who thought he had attained to Arahatship to deliver a discourse in the presence of Gotama, as a kind of proof, or test, of his emancipation; and to receive the decision of Gotama thereupon. Buddhaghosa says: Aviviam vyakareyyan ti: araha ahan ti ginfpeyyam. Compare Gataka I, 140; I, 333.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">13</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">14</a></sup> unto renunciation.” But not thus, Lord, should this matter be regarded. For the Bhikkhu in whom the Asavas are rooted out, who has lived the life, who has accomplished the task, he looks not upon himself as one who has anything yet to do, or to gather up, of (the fruit of his past) labour; but he attaineth to renunciation by the destruction of lust, by the very condition of the absence of lust; he attaineth to renunciation by the destruction of ill-will, by the very condition of the absence of ill-will; he attaineth to renunciation by the destruction of delusions, by the very condition of the absence of delusions.</p>
+<p>22. ‘Now it may be, Lord, that it might occur, regarding this matter, to some brother, thus: “ Seeking after gain, hospitality, and fame hath this brother attained to the love of solitude.” But not thus (&amp;c., as in § 21, down to the end, substituting “love of solitude” for “ renunciation”).</p>
+<p>23. ‘Now it may be, Lord, that it might occur, regarding this matter, to some brother, thus: “ Returning, verily, to the dependence upon works, as if that were the true essence (of spiritual welfare), hath this brother attained to kindness of heart.” But not thus (&amp;c., as in § 21, down to the end, substituting “ kindness of heart” for “ renunciation”).</p>
+<p>24. ‘He attaineth to the destruction of craving by the destruction of lust (&amp;c., as in § 21, down to the end, substituting “absence of craving” for “ renunciation”). He attaineth to the absence of thirst (&amp;c.; as in § 21). He attaineth to the absence _of delusions (&amp;c., as in § 21, down to the end).</p>
+<p>25. ‘Whena Bhikkhu, Lord, has thus become fully emancipated in heart, even though many objects visible to the sight should enter the path of his eye', yet they take not possession of his mind: undefiled is his mind, firm, immovable; and he sees into the (manner which that impression) passes away*—even though many objects audible to the ear, smellable to the nostrils, tastable to the tongue, feelable by the body, sensible to the intellect should enter the path of the ear, the nose, the-tongue, the skin, the intellect, yet they take not possession of his mind: undefiled is hjs mind, firm, immovable, and he sees into the (manner in which that impression) passes away.</p>
+<p>26. ‘Just, Lord, as if there be a mountain of rock, undivided, solid, one mass, and much wind and rain should fall upon it from the direction of the East, or of the West, or of the North, or of the South, yet they would not make it shake, or tremble, or quake; just so, Lord, when a Bhikkhu has thus become fully emancipated in heart (&amp;c., as in § 25, down to the end). 27. ‘He who has attained to renunciation, to solitude of heart, who has attained to kindness, and to the rooting out of craving,— ‘He who has attained to the rooting out of thirst, tothe absence of delusions from the mind, he sees the source of sensations, his mind is quite set free. ‘To such a Bhikkhu, so emancipated, and with calmness in his heart, there is no gathering up of . what is done, nothing to be done ‘still remains. ‘As a rock, all of one mass, is not shaken by<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">15</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">16</a></sup> the breezes!, just so never can shapes and tastes, and sounds, and smells, and touch—the whole of them</p>
+<p>‘ Things wished for, things unwished —make tremble such a one. Firm is his mind, set free. He sees into the end thereof.’</p>
+<p>28. And the Blessed One addressed the Bhikkhus, and said: ‘Thus, brethren, do young men of worth make their insight known. The truth is spoken, and the self is not obtruded. But herein some foolish ones, methinks, make known their insight to be a thing ridiculous, and they, thereafter, fall into defeat!’</p>
+<p>29. Then the Blessed One said to the venerable Sona, ‘You, Soma, have been delicately nurtured. I enjoin upon you, Soma, the use of shoes with one lining *.’</p>
+<p>‘I have gone out from the world, Lord, into the houseless state, abandoning eighty cart-loads of gold*, and a retinue of seven elephants‘, It will be said against me for this matter: “Sowa Ko/ivisa went out from the world into the houseless state, abandoning eighty cart-loads of gold, and a retinue of seven elephants; but the very same man now accustoms himself to the use of shoes with a lining<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">17</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">18</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">19</a></sup> to them.” [30.] If the Blessed One will enjoin their use upon the Order of Bhikkhus, I will also use them. If the Blessed One will not enjoin their use upon the Order of Bhikkhus, neither will I use them.’</p>
+<p>Then the Blessed One, on that occasion, having delivered a religious discourse, thus addressed the Bhikkhus:</p>
+<p>‘I enjoin upon you, O Bhikkhus, the use of shoes with one lining to them. Doubly lined shoes, Bhikkhus, are not to be worn, nor trebly lined ones, nor shoes with many linings’. Whosoever shall wear such, is guilty of a dukka/a offence,’</p>
+<p>1. Now at that time the XAabbaggiya Bhikkhus were in the habit of wearing slippers all of a blue, yellow, red, brown, black, orange, or yellowish colour*, People were annoyed, murmured, and became angry, saying, ‘(Thesé act) like those who still enjoy the pleasures of the world’,’ The brethren told this thing to the Blessed One. ‘Do not wear, O Bhikkhus,-shoes that are all of<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">20</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">21</a></sup><sup id="fnref:p27-3"><a class="footnote-ref" href="#fn:p27-3">22</a></sup> a blue, yellow, red, brown, black, orange, or yellowish colour. Whosoever does so, is guilty of a dukka/a offence.’</p>
+<p>2. Nowat that time the K/abbaggiya Bhikkhus were in the habit of wearing shoes with edges of a blue, yellow, red, brown, black, orange, or yellowish colour.</p>
+<p>People were annoyed, murmured, and became angry, saying, ‘ These act like those who still enjoy the pleasures of the world.’ The brethren told this thing to the Blessed One. ‘Do not wear, O Bhikkhus, shoes that have edges of a blue, yellow, red, brown, black, orange, or yellowish colour. Whosoever does so, is guilty of a dukka/éa offence.’</p>
+<p>3: Now at that time the K/abbaggiya Bhikkhus - were in the habit of wearing shoes with heel-coverings (?*); mocassins*; laced boots *; boots lined with cotton‘; boots of various hues, like the wings of partridges*; boots pointed with rams’ horns, and with goats’ horns*; ornamented with scorpions’<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">23</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">24</a></sup><sup id="fnref:p28-3"><a class="footnote-ref" href="#fn:p28-3">25</a></sup><sup id="fnref:p28-4"><a class="footnote-ref" href="#fn:p28-4">26</a></sup><sup id="fnref:p28-5"><a class="footnote-ref" href="#fn:p28-5">27</a></sup><sup id="fnref:p28-6"><a class="footnote-ref" href="#fn:p28-6">28</a></sup> tails’; sewn round with peacocks’ feathers*; or shoes of all kinds of colours *.</p>
+<p>People were annoyed (&amp;c., as in § 2, down to :) told this thing to the Blessed One.</p>
+<p>‘Do not wear, O Bhikkhus, shoes with heel-coverings (&amp;c., as in § 3, down to :) shoes of all kinds of colours. Whosoever does so, is guilty of a dukka/a offence.’ ‘</p>
+<p>4. Now at that time the X/abbaggiya Bhikkhus were in the habit of wearing shoes adorned with lion-skins ‘, tiger-skins, panther-skins, antelope-skins, otter-skins °, cat-skins, squirrel-skins, and owl-skins °.</p>
+<p>People were annoyed (&amp;c., as in § 3, down to the end, substituting ‘ shoes adorned with lion-skins, &amp;c.,’ for ‘shoes with heel-coverings, &amp;c.’)</p>
+<p>1. Now the Blessed One, having dressed early in the morning, went into Ragagaha, duly bowled and robed, for alms, with a certain Bhikkhu as his companion. And that Bhikkhu followed limping step by step behind the Blessed One.<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">29</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">30</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">31</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">32</a></sup><sup id="fnref:p29-5"><a class="footnote-ref" href="#fn:p29-5">33</a></sup><sup id="fnref:p29-6"><a class="footnote-ref" href="#fn:p29-6">34</a></sup><sup id="fnref:p29-7"><a class="footnote-ref" href="#fn:p29-7">35</a></sup></p>
+<p>Now a certain lay-disciple who had put on a pair of shoes with many linings, saw the Blessed One approaching from afar. And when he saw him, he took off that pair of shoes and went up to the Blessed One, and saluted him; and went on to that Bhikkhu, and saluted him, and said:</p>
+<p>‘Why does your reverence limp?’</p>
+<p>‘ My feet, friend, are blistered.’</p>
+<p>‘ But here, Sir, are shoes.’</p>
+<p>‘Enough, good friend! shoes with linings have been forbidden by the Blessed One.’</p>
+<p>‘ Take the shoes, O Bhikkhu'!!’</p>
+<p>Then the Blessed One, on that occasion, having delivered a religious discourse, addressed the Bhikkhus, and said</p>
+<p>‘I allow you, O Bhikkhus, the use of shoes with linings, when they have been cast off by others ?*. But new shoes with linings are not to be worn. Whosnever does so, is guilty of a dukkaZa offence.’</p>
+<p>1. Now at that time the Blessed One walked up and down in the open air* unshod. Noticing that, ‘The Master walks unshod,’ the Elders (the Thera Bhikkhus) also went unshod when they were walking up ‘and down®. But though the Master and the Thera Bhikkhus went unshod, the A/abbaggiya Bhikkhus walked up and down with coverings on their feet.<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">36</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">37</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">38</a></sup></p>
+<p>The temperate Bhikkhus were annoyed, murmured, and became angry, saying, ‘How can these Khabbaggiya Bhikkhus walk shod, when the Master and the Thera Bhikkhus walk unshod ?’</p>
+<p>2. Then those Bhikkhus told this thing to the Blessed One.</p>
+<p>‘Is it true, what they say, O Bhikkhus, that the Khabbaggiya Bhikkhus walk shod, though the Master and the Elders walk unshod ?’</p>
+<p>‘It is true, Lord.’</p>
+<p>The Blessed Buddha rebuked them, saying,</p>
+<p>‘How, O Bhikkhus, can these foolish persons walk shod, though (&amp;c., as in §§ 1, 2). For even the laymen, O Bhikkhus, who are clad in white, for the sake of some handicraft that may procure them a living, will be respectful, affectionate, hospitable to their teachers. [3.] Do you, therefore,O Bhikkhus,. so let (your light) shine forth, that you having left the world (to enter into) so well taught a doctrine and discipline may be respectful, affectionate, hospitable to your teachers (4éariyas), or those who rank as teachers, and to your superiors (upagg/4yas), or those who rank as superiors *. This will not conduce, O Bhikkhus, to the conversion of the unconverted, and to the augmentation of the number of the conlies<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">39</a></sup> verted: but it will result, O Bhikkhus, in the unconverted being repulsed (from the faith), and in many of the converted becoming estranged.’ Having thus rebuked them, and having delivered a religaous discourse, he thus addressed the Bhikkhus:</p>
+<p>‘None of you, O Bhikkhus, is to walk shod, when your teachers or those who rank as teachers, or your superiors, or those who rank as superiors, are walking unshod. Whosoever does s0, is guilty of a dukka/a offence,</p>
+<p>‘And no one of you, O Bhikkhus, is to wear shoes in the open Arama. Whosoever does s0, is guilty of a dukka/a offence.’</p>
+<p>1. Now at that time a certain Bhikkhu had an ~ eruption! on his feet. They used to carry that Bhikkhu out when he wanted to ease himself. The Blessed One as he was passing through the sleeping places (of the Bhikkhus) saw them (doing so), and going up to them, he said: 2. ‘What is the disease, O Bhikkhus, from which this Bhikkhu suffers ?’ ‘This venerable brother has an eruption on his feet, Lord, and we are carrying him out to ease himself.’ Then, on that occasion, the Blessed One, having delivered a religious discourse, addressed the Bhikkhus, and said ‘I enjoin, O Bhikkhus, the use of foot coverings<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">40</a></sup> by one whose feet hurt him, or are blistered, or who has an eruption on his feet.’</p>
+<p>1. Now at that time the Bhikkhus used to get up on to couches or chairs with unwashen feet; and the robes and seats became soiled.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I enjoin, O Bhikkhus, the use of foot coverings when one of you wishes to get up on to couches or chairs,’</p>
+<p>2. Now at that time when the Bhikkhus were going to the Uposatha Hall or to the assembly in the dark, they trod upon stakes or thorns, and their feet were hurt.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I enjoin, O Bhikkhus, the use of foot coverings in the open Arama, and of a torch, or lamp, and a ‘walking stick ',’</p>
+<p>3. Now at that time the KA/abbaggiya Bhikkhus used to rise up in the night towards dawn; and, putting on wooden shoes, walked up and down in the open air talking, in tones high, loud, and harsh, of all kinds of worldly things—such as tales of kings, of robbers, of ministers of state; tales of armies, . of terror, of war; conversation respecting meats, drinks, clothes, couches, garlands, perfumes, relationships, equipages, villages, towns, cities, provinces, women, warriors, and streets; tales about buried treasures, ghost stories; various tales; discussions &gt; 4 Kattara-danda. Compare Xullavagga VIII, 6, 3, and Childers under Kattara-ya//si, Our word occurs at Gataka I, 9. on the world; disasters by sea; things which are, and things which are not?. And so doing they both trod upon and slew all kinds of insects, and disturbed the Bhikkhus in their meditations.</p>
+<p>4. The moderate Bhikkhus were annoyed, murmured, and became angry, saying, ‘How can the Khabbaggiya Bhikkhus [do so]?’:</p>
+<p>And those Bhikkhus told this thing to the Blessed One.</p>
+<p>‘Is it true’ (&amp;c., comp. chap. 4. 2)?</p>
+<p>‘It is true, Lord.’</p>
+<p>He rebuked them, and having delivered a religious discourse, he addressed the Bhikkhus, and said: ‘Wooden shoes, O Bhikkhus, are not to be worn, Whosoever wears them, is guilty of a dukkaéa offence.’</p>
+<p>1. Now when the Blessed One had remained at Ragagaha as long as he thought fit, he set out on his journey towards Benares. And wandering from place to place, he came to Benares, and there at Benares the Blessed One stayed in the deer-patk Isipatana.</p>
+<p>Now at that time the KAabbaggiya Bhikkhus, since the Blessed One had forbidden wooden shoes, used to break off young palmyra palms, and wear shoes made of the talipat leaves, The young palmyra plants withered. People were annoyed, murmured, and became angry, saying, ‘How can<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">41</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">42</a></sup> the Sakyaputtiya Samazas break off young palmyra palms, and wear shoes made of the talipat leaves? The young palmyra plants wither. (By so doing), the Sakyaputtiya Samamas destroy vegetable life,’ 2. The Bhikkhus heard those people murmuring in annoyance and indignation; and they told this matter to the Blessed One. ‘Is it true’ (&amp;c., as in chap. 4. 2)? ‘It is true, Lord.’ The Blessed Buddha rebuked them, saying, ‘ How can those foolish persons, O Bhikkhus, [act thus]? For people believe, O Bhikkhus, that life dwells in a tree. Such conduct will not conduce (&amp;c., as in chap. 4. 2, down to :) becoming estranged ‘Foot coverings made of talipat leaves, O Bhikkhus, are not to be worn, Whosoever wears them, is guilty of a dukka/a offence.’ 3. Now at that time the A/abbaggiya Bhikkhus, since the Blessed One had forbidden talipat shoes, used to break off young bambus, and wear shoes made of the bambu leaves (&amp;c., as in last section down to the end, substituting bambu for palmyra).</p>
+<p>1. Now when the Blessed One had remained at Bénares as long as he thought fit, he set out on his journey towards Bhaddiya. And wandering from place to place he came to Bhaddiya: and there, at Bhaddiya, he stayed in the Gatiya Grove. Now at that time the Bhikkhus at Bhaddiya were ‘accustomed to the use of various kinds of foot ‘coverings for the sake of ornament. They made, or had made for themselves foot coverings of tivagrass, of mufiga-grass, of babbaga-grass, of the leaves of the date-palm', of kamala-grass *, and of wool’. And they neglected‘ instruction, enquiry, morality, self-concentration, and wisdom °,</p>
+<p>2. The moderate Bhikkhus were annoyed, murmured, and became angry, thinking, ‘ How can they [do so]?’ And those Bhikkhus told this thing to the Blessed One.</p>
+<p>‘Is it true’ (&amp;c., as in chap, 4. 2)?</p>
+<p>‘It is true, Lord.’</p>
+<p>The Blessed Buddha rebuked them, saying, ‘ How can they [do so]?’ This will not conduce (&amp;c., as in chap. 4. 2, down to :) becoming estranged. 3. Having thus rebuked them, and having delivered a religious discourse, he thus addressed the Bhikkhus: ‘Shoes, O Bhikkhus, made of ti#a-grass are not to be worn, or made of mufga-grass, or of babbaga-grass, or of leaves of the date-palm, or of kamala-grass, or of wool, nor [ornamented with] gold, or silver, or pearls, or beryls, or crystal, or copper, or glass, or tin, or lead, or bronze. Whosoever does so, is guilty of a dukka/a offence.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">43</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">44</a></sup><sup id="fnref:p36-3"><a class="footnote-ref" href="#fn:p36-3">45</a></sup><sup id="fnref:p36-4"><a class="footnote-ref" href="#fn:p36-4">46</a></sup><sup id="fnref:p36-5"><a class="footnote-ref" href="#fn:p36-5">47</a></sup></p>
+<p>‘And clogs; O Bhikkhus, that are taken away’, are not to be worn. Whosoever does. so, is guilty of a dukka/‘/a offence.</p>
+<p>‘I allow you, O Bhikkhus, the use of three kinds of clogs, that are fixed to the ground, and are not taken away’, privy-clogs, urinal-clogs, and rinsingclogs.*’</p>
+<p>1. Now when the Blessed One had remained at Bhaddiya as long as he thought fit, he set out on a journey towards SAvatthi. And walking from place to place he arrived at Savatthi. There the Blessed One dwelt at SAvatthi at the Getavana, Anatha-pizdika’s Grove.</p>
+<p>2. Nowatthattimethe X/abbaggiya Bhikkhus used to catch hold of the heifers crossing on the A4iravat! ‘River by their horns, or ears, or dewlaps, or tails‘, or spring up upon their backs, or touch with lustful<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">48</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">49</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">50</a></sup><sup id="fnref:p37-4"><a class="footnote-ref" href="#fn:p37-4">51</a></sup> thoughts their privy parts: and they used to duck the young calves and so kill them. People were annoyed, murmured, and became angry, saying, ‘How can the Sakyaputtiya Samavas [act thus]? it is like men still enjoying the pleasures of the world,’</p>
+<p>And Bhikkhus heard them murmuring in annoyance and indignation: and those Bhikkhus told this thing to the Blessed One.</p>
+<p>‘Is it true’ (&amp;c., see chap. 4. 2)?</p>
+<p>‘It is true, Lord,’</p>
+<p>He rebuked them, and having delivered a religious discourse, he addressed the Bhikkhus, and said:</p>
+<p>‘Heifers are not to be caught hold of, O Bhikkhus, by their horns, or their ears, or their dewlaps, or their tails. You are not to get up on their backs. Whosoever gets up on their backs, is guilty of a dukka/a offence. And their privy parts,O Bhikkhus, are not to be touched with lustful thoughts, Whosoever does so, is guilty of a thullaééaya offence. And calves ought not to be killed. Whosoever kills them, let him be dealt with according to law’ 3. Now at that time the A#abbaggiya Bhikkhus used to have themselves carried in vehicles to which cows were yoked with a bull between them, or bulls were yoked with a cow between them*. People were annoyed, murmured, and became angry, saying,‘ That<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">52</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">53</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">54</a></sup></p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘Do not have yourselves carried in vehicles, O Bhikkhus. Whosoever does so, is guilty of a dukkaZa offence.’</p>
+<p>1. Now at that time a certain Bhikkhu, as he was passing through the Kosala country to Savatthi, to visit the Blessed One, was taken ill on the way. And that Bhikkhu went aside out of the road, and sat down at the foot of a certain tree.</p>
+<p>When people saw him sitting there, they said: ‘Whither is your reverence going ?’</p>
+<p>‘I am going, friends, to Savatthi to visit the Blessed One.’</p>
+<p>2. ‘Come along, Sir; let us go together.’</p>
+<p>‘T cannot, friends. I am sick.’</p>
+<p>‘Well then, Sir, get up into the cart.’</p>
+<p>‘Enough, friends! The Blessed One has forbidden the use of vehicles.’ And fearing to offend, he refused to get up into the cart.</p>
+<p>And when that Bhikkhu had come to SAvatthi, he told this thing to the Bhikkhus, and they told it to the Blessed One.</p>
+<p>‘T allow you, O Bhikkhus, if you are sick, to use a cart.’</p>
+<p>Now the Bhikkhus thought: ‘Should the carts be yoked with cows or bulls ?’ well-known affluent of the Ganges, which is one of the Mahf&amp;- nadis. Compare Xullavagga IX, 1, 3, Spence Hardy's ‘ Manual,’ p. 17, and the Dhaniya Sutta in the Sutta Nip4ta.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">55</a></sup></p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘T allow you, O Bhikkhus, to use a cart drawn by bullocks, or by hand?,’</p>
+<p>Now at that time a certain Bhikkhu was exceedingly distressed by the jolting of a cart. ‘I allow you, O Bhikkhus, the use of a litter or a sedan-chair,’</p>
+<p>3. Now at that time the XAabbaggiya Bhikkhus were in the habit of using lofty and large things to recline upon, that is to say: large cushions *; divans; coverlets with long fleece; counterpanes of many colours, woollen coverlets*, white or marked with thick flowers; mattresses; cotton coverlets, dyed with figures of animals ; rugs with long hair on one or both sides ; carpets inwrought with gold, or with silk; large woollen carpets such as the nautch girls dance upon‘; rich elephant housings, horse-rugs, or carriage rugs; panther or antelope skins; couches covered with canopies, or with crimson cushions at both ends °,<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">56</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">57</a></sup><sup id="fnref:p40-3"><a class="footnote-ref" href="#fn:p40-3">58</a></sup><sup id="fnref:p40-4"><a class="footnote-ref" href="#fn:p40-4">59</a></sup></p>
+<p>When people, who went to visit the Vihdras, saw these things, they were annoyed, murmured, and became angry, thinking, ‘This is as if they were still enjoying the pleasures of the world,’</p>
+<p>They told this thing to the Blessed One.</p>
+<p>4. ‘Lofty and large things to recline upon, such as large cushions (&amp;c., as in § 3, down to:) cushions crimson at both ends, are not, O Bhikkhus, to be used, Whosoever uses them, is guilty of a dukkaZa offence.’</p>
+<p>5. Now at that time the X/abbaggiya Bhikkhus, since the use of lofty and large things to recline upon had been forbidden by the Blessed One, used to use fine skins, such as lion, tiger, and panther skins. These skins were cut to fit the couches, and to fit the chairs; and were spread inside or outside the couches. or the chairs. When people, who went to visit the Viharas, saw these things, they were annoyed, murmured, and became angry, thinking, ‘ This is as if they were still enjoying the pleasures of the world.’ They told this thing to the Blessed One. 6. ‘ Fine skins, such as lion, tiger, and panther skins, are not, O Bhikkhus, to be used. Whosoever does so, is guilty of a dukka/a offence.’</p>
+<p>7. Now at that time the XAabbaggiya-Bhikkhus, since fine skins had been forbidden by the Blessed Akhadena upari-bandhena ratta-vitanena saddhin ti attho, Setavitinam pi he/thi akappiya-pa4éattharawe sati na vad/ati, asati pana vaéfati. Ubhatolohitakipadhanam sisipadh4nai 4a padipadhinat ka magikassa ubhatolohitakGpadhinam evam (read eva?) na kappati. Yam pana ekam eva upadhdnam ubhosu passesu rattam v4 hoti. paduma-vannam va Aitram va sate pamina-yuttam va//ati, maha- - upadhanam pana pa/ikkhittam, One, began to use the skins of oxen. These skins were cut to fit the couches, or the chairs; and were spread inside or outside the couches, or the chairs,</p>
+<p>Now a certain Bhikkhu of bad character was a friend of the family of a certain lay-disciple of a bad character. And that bad Bhikkhu, early one morning, dressed himself, and with his robe on and his bowl in his hand, went to the dwelling-place of that bad disciple, and sat down on a seat made ready for him. And the bad disciple went up to the place where the bad Bhikkhu was, and saluted him, and took his seat beside him. 8. Now at that time that bad disciple had a young bull beautiful to behold, quiet, and varied in colour like a panther’s cub. And the bad Bhikkhu gazed with longing at the bull. And that bad disciple said to that bad Bhikkhu: ‘Why does your reverence gaze so with longing at that bull ?’ ‘My friend,’ said he, ‘I want that bull’s skin.’ Then that bad disciple slew that bull, and skinned it, and gave it to that bad Bhikkhu. And that bad Bhikkhu, hiding that skin under his robe, went away. 9. Now the cow, greedy for her calf, followed that. bad Bhikkhu, keeping behind him. The Bhikkhus said ‘How is it, friend, that this cow keeps following so behind you ?’ ‘I don't know, friends, why it should keep following me,’ But that bad Bhikkhu’s robe was soiled with blood; and the Bhikkhus asked him, ‘How has this robe of yours got marked with blood ?’ Then he told them the whole matter.</p>
+<p>‘How is that, Sir? You have been causing another to deprive a living thing of life!’</p>
+<p>‘ That is so, friends.’</p>
+<p>The modest among the Bhikkhus were annoyed, murmured, and became angry, saying, ‘How can this Bhikkhu induce a man to deprive a living thing of life? Has not the taking of life been censured, and the abstinence therefrom been praised in many a discourse by the Blessed One?’ And the Bhikkhus told this thing to the Blessed One. Then the Blessed One held because of this, and on that occasion, an assembly of the community of Bhikkhus, and asked that wicked Bhikkhu, ‘Is it true, as they say, that you, O Bhikkhu, have been inducing another to deprive a living thing of life ?’ ‘It is true, Lord.’ ‘But how can you be so foolish as to do so? Have I not censured in many a discourse the taking of life, O foolish one, and praised the abstinence therefrom ? Such conduct, thou foolish one, will not conduce to the conversion of the unconverted |’ And having thus rebuked him, and delivered a religious discourse, he addressed the Bhikkhus, and said: ‘Bhikkhus! No one shall cause a living thing to be deprived of life. Whosoever does so shall be dealt with according to the Laws’, Ox-skins are not to be worn, O Bhikkhus. Whosoever does so, is guilty of a dukka/a offence. And neither, O Bhikkhus, is any skin to be made use of at all. Whosoever does so, is guilty of a dukka#a offence.’<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">60</a></sup></p>
+<p>Now at that time men had couches and chairs covered or bound with skins. The Bhikkhus, fearing to offend, would not sit down upon them.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to sit down on seats arranged by laymen, but not to lie down upon-them.’</p>
+<p>Now at that time the Viharas were bound together by thongs made of skin. The Bhikkhus fearing to offend, would not sit down upon them.</p>
+<p>They told this thing to the Blessed One.</p>
+<p>‘I allow you, O Bhikkhus, to sit down upon (skins when they are) only used for binding things together.’</p>
+<p>Now at that time the AAabbaggiya Bhikkhus used to go into the villages with their shoes on, The people were annoyed, murmured, and became angry, saying, ‘That is how those behave who are still enjoying the pleasures of the world!’ They told this thing to the Blessed One. ‘You are not to go into the villages, O Bhikkhus, with your shoes on. Whosoever does so, is guilty of a dukka/a offence.’ Now at that time a certain Bhikkhu was sick, and unable to go into the village without shoes on. They told this thing to the Blessed One. ‘I allow a sick Bhikkhu, O Bhikkhus, to go into<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">61</a></sup></p>
+<p>133.</p>
+<p>1. Now at that time the venerable Maha Kaé- Aayana was staying in Avanti on the hill called the Precipice, near Kuraraghara*. And at that time the lay-disciple named Sona Kuftikanna*® was the personal attendant upon the venerable Maha Kaé- Aayana.</p>
+<p>And the disciple Sona Kutikanua went to the place where the venerable Maha Kaééayana was, and saluted him, and took his seat beside him, And when he was thus seated, he said to the venerable Maha Kaf#ayana:</p>
+<p>‘As I understand the doctrine laid down by the venerable Maha Kaééayana, it is difficult for the man who dwells at home to live the higher life in all its fulness, in all its purity, in all its bright perfection. I wish therefore to cut off my hair and beard, to clothe myself in the orange-coloured robes, and to go forth from the household life into the houseless state‘. May the venerable Maha Kaé- Aayana receive me into the Order of those who have renounced the world!’ 2. ‘Hard is it, Soma, your life long to live the<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">62</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">63</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">64</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">65</a></sup><sup id="fnref:p45-5"><a class="footnote-ref" href="#fn:p45-5">66</a></sup> higher life using only one bed, and with: but one meal a day. Do you, therefore, Sova, remain in the state of a householder, and practise only for a time the higher life, the precepts of the Buddhas, using only one bed, and with but one meal a day.’</p>
+<p>Then the desire for renunciation! which had arisen in the disciple Sona Kutikanwa abated in him.</p>
+<p>A second time the disciple Sova Ku¢ikanna [made the same request, and received the same reply with the same result].</p>
+<p>And a third time Sova Kutikanza made the same request. Then the venerable Mahé Kaééayana conferred the pabbagg4 (ordination) on the disciple Sona Kutikanna.</p>
+<p>Now at that time in the Southern country and in Avanti there were but few Bhikkhus. And it was only after the lapse of three years that the venerable Maha Kaéédyana was able, with difficulty, and with trouble, to get together a meeting of the Order in which ten Bhikkhus were present*. And then he admitted the venerable Sona into the higher rank of the Order.</p>
+<p>3. Now when the venerable Sova had passed the rainy season there sprang up in his mind, when he was meditating alone, this thought:</p>
+<p>‘I have heard indeed that the Blessed One is such and such a one. But I have not as yet seen him face to face. I should like to go and visit the Blessed One, the Arahat Buddha, if my superior would allow me.’ And in the evening the venerable Sona, leaving his solitude, went to the place where the venerable<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">67</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">68</a></sup> Maha Kaé#é&amp;yana was, and saluted him, and took his seat beside him. And when he was thus seated, he said to the venerable Maha Kaé#é£ayana</p>
+<p>4. ‘When I was meditating alone, venerable Sir, the following thought occurred to my mind, “I have heard (&amp;c,, as above).” Now I would go and visit the Blessed One, the Arahat Buddha, if you, as my superior, allow it.’</p>
+<p>‘That is good, that is good, Sona! Go then, Sona, to visit the Blessed One, the Arahat Buddha. ‘{5.] You shall see, Sova, how the Blessed One arouses faith, is worthy of faith, calm in his senses, calm in his mind, gifted with the highest self-control and quietude, an elephant among men, subdued, guarded, with his senses in subjection to himself. Do you therefore, Sova, bow down in my name at the feet of the Blessed One, and say, “ Lord! my superior, the venerable Maha Kaééayana, bows down in salutation at the feet of the Blessed One!” and add, “In the Southern country and in Avanti there are, Lord, but few Bhikkhus. And it was only after the lapse of three years that with difficulty and with trouble an assembly of the Order was got together, in which ‘ten members were present, and I could be received into the higher rank of the Order. May the Blessed One be pleased, therefore, to allow the higher ordination in the Southern country and in Avanti before a meeting of a lesser number. [6.] In the Southern country and in Avanti, Lord, the soil is black on the surface ', rough, and trampled by the feet of cattle *. _ * Kanhuttara ‘ti kasha-mattik-uttara upari-vaddhité kanha-mattika (B.). Alwis translates, ‘overrun with thorns.’<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">69</a></sup> May the Blessed One be pleased, therefore, to allow the use, in the Southern country and in Avanti, of shoes with thick linings. In the Southern country and in Avanti, Lord, men attach great importance to bathing, and are pure by use of water. May the Blessed One be pleased to allow, in the Southern country and in Avanti. the constant use of the bath’. In the Southern country and in Avanti, Lord, skins, such as sheep-skins, goat-skins, and deer-skins, are used as coverlets. Just as in the Middle country? the eragu. moragu, maggdru, and gantu grasses? are used for coverlets, so are sheep-skins, goat-skins, and deer-skins in the Southern country and in Avanti. May the Blessed One be pleased to allow the use of such coverlets there [7.] At present, Lord, people are in the habit of giving a set of robes to Bhikkhus, who have left the district, saying, ‘We give this set of robes to (a Bhikkhu) of such and such a name.’ When they return, the Bhikkhus tell them, ‘A set of robes has been given to you by a person or such and such a name.’ But they, fearing to offend, do not accept it, saying, ‘Let us not be guilty of a Nissaggiya.’ May the Blessed One be pleased to make a detailed statement in the matter of robes.”<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">70</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">71</a></sup> ‘Even so, Lord,’ said the venerable Sona in assent to the venerable Maha Kaéé#ayana, and, rising from his seat, he departed thence, keeping his right side towards him. And taking up his bed, he went on with his robe on, and his bowl in his hand to SAvatthi.; 8. And wandering from place to place he arrived at the place where the Blessed One was, at Savatthi in the Getavana, Anatha-piadika’s park. And when he had come there he saluted the Blessed One, and took his seat beside him. Then the Blessed One said to the venerable Ananda: ‘ Make ready a sleeping-place, Ananda,. for this Bhikkhu who has just arrived.’ And the venerable Ananda thought ‘Inasmuch as the Blessed One commands me to make ready a sleeping-place for the Bhikkhu who has just arrived, the Blessed One evidently desires to dwell in the same Vihdra with that Bhikkhu, he desires to dwell in the same Vih4ra with the venerable Sona.’ And he made ready a sleeping-place for the venerable Sona at the place where the Blessed One was staying. 9. Then the Blessed One, after spending the greater part of the night in the open air, entered the Vihaéra. And also the venerable Sona, having spent the greater part of the night in the open air, entered the Vih4éra. And the Blessed One rose up, early in the morning, towards dawn, and requested the venerable Soma, saying,</p>
+<p>‘May the Dhamma so become clear to you that you may speak '.”<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">72</a></sup></p>
+<p>‘Even so, Lord!’ said the venerable Soma in assent to the Blessed One; and he intoned all the verses in the Book of the Eights (Ad‘Aaka-vaggikani").</p>
+<p>And the Blessed One, at the conclusion of the venerable Sona’s recitation, expressed his pleasure, saying, ‘Excellent, most.excellent,O Bhikkhu ! Well have the Eights been grasped by thee, well thought over, well learnt by heart: and with a fine voice art thou gifted, distinct, pleasant *, able to make things understood. How many years is it since thou hast been ordained ?</p>
+<p>‘One year, my Lord!’</p>
+<p>10. ‘But why have you postponed it so long?’</p>
+<p>‘’Tis long, Lord, since I saw into the danger of the passions, but life in a household is crowded with business and with cares,’ And the Blessed One, when he heard that matter, gave utterance at that time to the expression of emotion ‘When he has seen the danger of the world, when he has understood the Truth, when he has become free from Upadhi®,<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">73</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">74</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">75</a></sup></p>
+<p>‘The pilgrim finds in sin no pleasure, his delight is in the word, the pure.’</p>
+<p>11, Then thought the venerable Sova: ‘The Blessed One is pleased with me. This then is the time which my superior spoke of.’ And rising from his seat, and arranging his robe on one shoulder, he bowed down with his head at the feet of the Blessed One, and said: ‘Lord! my superior Maha Kaéédyana bows down in salutation at the feet of the Blessed One, In the Southern country and in Avanti there are (&amp;c., as in §§ 4-7, down to the end of the message),’ Then the Blessed One on that occasion and in that connection, having delivered a religious discourse, addressed the Bhikkhus and said: ‘The Southern country and Avanti has but few Bhikkhus. I allow the upasampada (ordination) in border countries to be held in a meeting of only four Bhikkhus, beside the chairman, who must be a Vinaya-dhara.’ 12. ‘In this passage the following are the border countries referred to". To the East is the town Kagangala, and beyond it Mahas4la, Beyond that is border country; this side of it is the Middle country. To the South-east is the river Salalavatt. Beyond that is border country; this side of it is the Middle country. To the South is the town Setakamaika. Beyond that is border country; this side of it is the Middle country. To the West is the Brahman district of Thina. Beyond that is<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">76</a></sup> border country ; this side of it is the Middle country. To the North is the mountain range called Ustradhaga. Beyond that is border country; this side of it is the Middle country. In such border countries, I allow, O Bhikkhus, the upasampada (ordination) to be held in a meeting of only four Bhikkhus, beside the chairman, who must be a Vinaya-dhara..</p>
+<p>13. ‘In the Southern country and in Avanti, O Bhikkhus, the soil is black on the surface and rough, and trampled by the feet of cattle. I allow the use, in all the border countries, O Bhikkhus, of shoes with thick linings.</p>
+<p>‘In the Southern country and in Avanti, O Bhikkhus, men attach great importance to bathing, and are pure by use of water. I allow the constant use of the bath, O Bhikkhus, in all the border countries.</p>
+<p>In the Southern country and in Avanti, O Bhikkhus, skins, such as sheep-skins, goat-skins, and deer-skins, are used as coverlets. Just as in the Middle country, Bhikkhus, the eragu, moragu, maggharu, and gantu grasses are used for coverlets, so in the Southern country and in Avanti are used skins, such as sheep-skins, goat-skins, and deer-skins, I allow, O Bhikkhus, the use of skins, such as sheep-skins, goat-skins, and deer-skins, as coverlets, in all the border countries. ‘ There also, O Bhikkhus, people are in the habit of giving a set of robes to Bhikkhus who have left the district, saying, ‘We give this set of robes to (a Bhikkhu) with such and such a name.” I allow you, O Bhikkhus, to accept such robes. The set of robes does not become subject to the ten-days’- rule, before it reaches the hand (of the person for whom it was intended)},’ ? On this last clause compare the first Nissaggiya, and our note there. The clause here means that the ten days of the rule in the<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">77</a></sup></p>
+<p><em>Scan pages 14–53 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vinaya_Texts:_The_Mahâvagga,_V-X._The_Kullavagg.../nid=2565552">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>? Gama, which should be understood in the sense of parishes, not of villages.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>This Sona is the reputed author of one of the TheragAth4s. It is interesting to notice that Xampé, the capital of Anga, is here included under Magadha. Compare Anga-magadhesu in Mah&amp;- vagga I, 19, and the beginning sentences of the Sonadanda Sutta (Digha Nikaya), in which it is said that the revenues of the town of Kamp had been bestowed by king Bimbiséra on the Brahmana Sonadanda.</p>
+<p>(17] Lb&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Pafikaya nimuggitva 'ti sopanassa heihd addhatandapisinena nimuggitva (Comm.).&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Vihirapadéhdyayan ti vibarapattante &amp;Adydyam.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>Samann@harantiti pasidavasena punappunam manasikaronti (Buddhaghosa). doctrine of the Buddhas; (that is to say), Suffering, its Origin, its Cessation, and the Path. the world, and go forth into the houseless state.’&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Saikhalikhita, See Boehtlingk-Roth s, v. Likhita.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>That is to say, the state of a layman (Hin&amp;y’ &amp;vattitva).&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Kankama, for which there is no real equivalent in English. In speaking of later periods the word ‘cloister’ is sometimes a correct rendering, for the places in which the recluses walked up and down, thinking, were then in some cases paved and even roofed. The Chinese pilgrim I-tsing has a description of such a stone kahkama, which he saw at the great monastery at Nalanda (Indian Antiquary, X, 192). In this passage it only means a narrow, open, space of ground, levelled and cleared for the purpose.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>And just so, Sona, does too eager a determination conduce to self-righteousness, and too weak a deter-&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>Vind. On the construction of the ancient Indian lute, see Milinda Paftha (p. 53, ed. Trenckner), where all the various parts are mentioned. Compare also the Guttila Gataka (No. 243, ed. Fausbill),&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>There is a-misprint here in the text, savaratf for saravati.&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Buddhaghosa says: Tattha 4a nimittam ganhahiti: tasmim samathe sati yena 4dése mukhabimben’ eva nimittena uppaggitabbam, tam samatha-nimittam vipassan4-nimittam magga-nimittam phala-nimittafi 4a gashfhi nipattetiti (? nipphdehiti, nibbattehiti) attho,&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Adhimutto hotiti: pafivigghitva pattakkham katva /hito hoti(B.).&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Kevalam saddhfmattakan ti: pasivedha-rahitam kevalam pasivedha-pafifidya asammissam saddhimattakam (B.). On the lower position here assigned to faith, compare Mah4-parinibbana Sutta Vi; 9:&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Kakkhussa Apatham fgatshanti; that is, should ‘come within reach of his vision.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Vayaft 4’ assAnupassatiti: tassa Aittassa uppddam pi vayam pi passati (B.). ? This half sloka recurs in Dhammapada, verse 8r.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Ekapalasikan ti eka-pas/alam (B.).&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>Asfti-sakafa-vahe hirafiflam (so correct the misprint in the text). Buddhaghosa says: ettha dve saka/abhira eko vaho ‘ti veditabbo; but compare Rh. D., ‘Ancient Coins and Measures,’ &amp;c., p. 18, [Skt.] 32, and p. 14, [Skt.] 23. V4ha occurs also in the Mahivamsa, p. 22.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>Sattahatthikai 4a anikan ti: ettha 44a hatthiniyo eko fa hatthiti, idam ekam antkam, idisani satta anikAni sattahatthikam nama (B.)..&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Dvi-gun ‘ti dvi-pasalé. Ti-guma ‘ti ti-pa/ala. Ganamgan(- pahand ’ti fatu-pa/alato pasfhaya vuksati (B.),&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>Nilik&amp; umméra-puppha-vanna hoti; pitika kanikdra-pupphavanina ; lohitika gayasumana-puppha-vannd’ ; mafige/fhik&amp;’ mafigethi-vanna eva; kanh&amp; afiristhaka-vanni; mahdrangaratta satapada-pi//hi-vanna (Mah 4@ragana is saffron ; the colour of the back of a centipede is brownish yellow), mahanamaratt&amp; sambhinna-varna hoti panxdu-palisa-vanni, Kurundiyam pana padumapuppha-vannd 'ti vuttam (B.).&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-3">
+<p>Read gihikamabhogino (as corrected at vol. ii. p. 363).&#160;<a class="footnote-backref" href="#fnref:p27-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>All the names of boots or shoes are of doubtful meaning; and as the use of every sort of foot-covering has long been given up among those Buddhists who have preserved the use of the Pali language, Buddhaghosa’s explanations are not very reliable. He says here: Khallaka-baddhé ’ti pawhi-pidhanattham tale khallakam bandhitva kata.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Pu/abaddha "ti Yonaka-upfhan4 vudéati, yava ganghato sabbapidam paskkhadeti.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-3">
+<p>Piliguashima ‘ti paligunshitva kat&amp; upari-pada-mattam eva pafikskhadeti na gangham.&#160;<a class="footnote-backref" href="#fnref:p28-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-4">
+<p>Tilapusnika ’ti thlapunné pfretva katé.&#160;<a class="footnote-backref" href="#fnref:p28-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-5">
+<p>Tittirapattika ‘ti tittira-patta-sadisa-vititra-baddha.&#160;<a class="footnote-backref" href="#fnref:p28-5" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-6">
+<p>Menda-visina-bagdbika ‘ti kannika-Whine mendaka-singasanthane vaddhe yogetva kati. Aya-visana-vaddhikadisu pi es’ eva nayo.&#160;<a class="footnote-backref" href="#fnref:p28-6" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Vikkhikélika 'ti tatth’ eva vitkhika-nahgué//ha-sanéhine vaddhe yogetva kata,&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Morapifithaparisibbita (sic) 'ti talesu va baddhesu va moravifikhehi (sic) suttakasadisehi parisibbita.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>Kitra 'ti vititra.&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>Siha-Aamma-parikkhaté nama pariyantesu, Aivaresu anuvisam viya sthatammam yogetva kata.&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-5">
+<p>eee oe&#160;<a class="footnote-backref" href="#fnref:p29-5" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-6">
+<p>Udda, an animal, feeding on fish; but Childers thinks it is not an amphibious creature, and therefore not ‘otter.’&#160;<a class="footnote-backref" href="#fnref:p29-6" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-7">
+<p>Loka-4amma-parikkhata (sic) ’ti_ pakkha-bi/ila-4amma-parikkhat@. The latter is the flying fox, a large kind of bat.&#160;<a class="footnote-backref" href="#fnref:p29-7" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>This must be understood as spoken by the Buddha.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Omukkan ti pafimufititva apanitam (B.).&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>This walking up and down thinking is represented as a constant habit of the early Biddhist Samaas.</p>
+<p>(t7] Cc&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>1 Avassikassa Ahabbasso aéariyamatto. So hi Aatuvassakfle .tam nissaya vakkhati (Mah4vagga I, 35). Evam ekavassassa sattavasso, duvassassa a//havasso, tivassassa dasavasso (B.). ? Upagghiyassa samdi//ha-sambhatti pana sah4ya bhikkhi, ye va pana keAi dasahi vassehi mahantatara, te sabbe pi upagg/aya- ° miatta nama, This confirms the view expressed in a note to the’ first Book (chap. 32. 1), that the Upagg Aya is a more important person than the Adariya. The former must have ten years, the ‘latter need only have six years, seniority.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Padakhilébadho nama padato khila-sadisam mamsam nikkhantam hoti (B.).</p>
+<p>Cc 2&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>This list recurs in the Magghima Sila, [Skt.] 7 (Rh. D.’s ‘Buddhist Suttas from the Pili,’ pr 194)..&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>These are the leaves on which the [Skt.] are written,&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Hintala-paduké ’ti khaggfra- (MS. khaggari) pattehi kata-paduk&amp;: hint&amp;la-pattehi pi na va/ati yeva (B.).&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Kamala-péduké 'ti kamala-tinam n&amp;ma atthi, tena kata-paduk. Ussira-paduké ’ti pi vadanti. Childers only gives lotus as the meaning of kamala, At Gataka I, 119, 149,178; IV, 42, it must be kamala, and not kambala as printed by Fausbdll, that is meant.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-3">
+<p>Kambala-piduké ‘ti unmfhi kata-paduka.&#160;<a class="footnote-backref" href="#fnref:p36-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-4">
+<p>On riftdanti (Sanskrit rié, rimakti), compare the verses in Milinda Pastha, p. 419 (ed. Trenckner).&#160;<a class="footnote-backref" href="#fnref:p36-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-5">
+<p>The adhisiladi-sikkh&amp;-ttayam mentioned at Dhp. p. 358 is explained in the Samgiti Sutta as training in adhisita, adhiAitta, and adhipafifia.. On the first, compare the note on Mahfvagga I, 36, 8.&#160;<a class="footnote-backref" href="#fnref:p36-5" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>See next clause.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Asamkamaniyayo ’ti bhfimiyam supati/A4 nitkala asamhariyé (sic), (B. here). Compare Patimokkha, pp. 106, 113 (ed. Minayeff), and Childerg’s interpretation of those passages under samkamati.&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>On vakka-padukA, see XullavaggaV, 35, 2, at the end; and .VIII, 10, 3, at the beginning. On the other two, Xullavagga V, 353 1, 4, and VIII, 10,9; and see also VIII, 9. The use of them was part of the sanitary arraygements enjoined upon the Order. A very ancient pair of stone vatka-paduk4, forming part of a slab of stone, was discovered at Anurdédhapura by Rhys Davids, and is now in the Colombo Museum. As they were dug up in one of the palaces there, they were probably for the uge of the king, or some high official. These ruins are among the most ancient in Ceylon, and are certainly pre-Christian in date.&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-4">
+<p>On skeppa, compare Sutta-vibhahga I, 6; and Bdhtlingk- Roth under sepa and paruddéhepa. isas is done at the Feast of the Ganga and the [Skt.]&#160;<a class="footnote-backref" href="#fnref:p37-4" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>See the 6rst P&amp;tittiya Rule.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>Buddhaghosa explains this passage in a different way: Itthiyuttena’ti dhenu-yuttena. Purisantaren4 'ti purisa-s4rathin4. Purisa-yuttena ti goa-yuttena. Itthantaren4 ’ti itthi-s4rathing.&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>Gang&amp;a-mahiy&amp;y&amp; 'ti Gahga-mahi-kiikaya (B.). It is possible that Mahi may here mean the Earth; but it is probably the&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Kullavagga X, 21 gives the rules for sisters of the Order, corresponding to the first two sections of this chapter.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>On hatthava//akam here Buddhaghosa merely says,‘ itthiyo va va/fantu purisa va vaéfantu (MS. va/fati) yeva.’ The word recurs in Kullavagga X, 21.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>That Asandi is a cushion, and not a chair as Childers gives, is clear from Gataka I, 108. \: * Pasika ’ti unmimayo setattharako (Sum. Vil. on Brahmagéla utta g).&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-3">
+<p>Kuttakan ti so/asannam nf/akitthinam shatvd natkana-yoggam unnamayattharanam (Sum. Vil. on Brahmagéla Sutta 9).&#160;<a class="footnote-backref" href="#fnref:p40-3" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-4">
+<p>This list recurs in the Maggdima Sila, [Skt.] 5 (Rh. D., ‘Buddhist Suttas from the Pali,’ p. 193). Childers has given the commentary on most of these terms from the Sumangala Vildsin’. Several of the items are also mentioned among the possessions of the Great King of Glory (Rh. D., loc. cit., p. 274, &amp;c.). In several cases the exact meaning is at present quite uncertain, The comment on the last two words runs as follows: Sauttaraééhadan ti saha uttara-&#160;<a class="footnote-backref" href="#fnref:p40-4" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>The Laws (Dhammas) referred to are the first P&amp;ragika, the 11th Patittiya, and the 61st and 62nd P&amp;éittiyas. the village with his shoes on.’&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Ogumphiyanttti bhitti-dandakadisu veshetva bandhanti (B.).&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Sections 1-6 of this chapter were published and translated by Alwis in his ‘Kas#éyana’s Pali Grammar,’ pp. 92 and following.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Buddhaghosa spells this name Kuduraghara, and says it was there that Ka#éayana had been accustomed to go for alms, and that he dwelt on the precipice itself.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>Buddhaghosa has a curious explanation of this name, Kofagghanakam pana kanna-pilandhanakam dhfreti, tasm&amp; Kuskanno ti vudeati. This is evidently merely drawn from the word itself, which may just as well have meant ‘ with pointed ears.’&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>This is 2 common phrase. Compare Tevigga Sutta (Rh. D.,&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-5">
+<p>Buddhist Suttas from the Pili,’ pp. 187, 188).&#160;<a class="footnote-backref" href="#fnref:p45-5" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Compare gamikabhisamkh&amp;ra, Mahivagga VI, 31, 2.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>On the necessity of this, see Mahavagga IX, 4, 1.</p>
+<p>(t7] D&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Gokanfaka-hat4 'ti gunnam khurehi akkanta-bhumito samusfhehi go-kanfakehi upahat&amp;. Te kira gokan/ake ekapasalikA up@han&amp; ee ee ee ae ee ee ee rakkhitum na sakkonti, evam khara honti(B.). Alwis takes gokanfaka as a plant (Ruellia Lonyifolia)&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Compare the g7th P&amp;éittiya. ? See below. [Skt.] and compare Rh. D.,‘ Buddhist Birth Stories,’ p- 6x.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>Ima Aatasso pi tina-gatiyo, Etehi kata-sisake 4a taffikayo fa karonti. Ettha eragi ’ti ekaraka-tinam, tam olarikam. Moragutinam tamba-sisam sukhumam mudukam sukha-samphassam; tena kat ta/Ak4 nipaggitvé vu//hitamatte pana uddhumata hutva ti/hati. Maggaruné (sic, and so Alwis) kata-sa/ake pi karonti. Gantussa mani-sadiso vanno hoti. Taffké is a mat; see G&amp;taka I, 141. Compare Sanskrit Eraka, and Mayfiraka.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Pafibh&amp;tu tam bhikkhu dhammo bhdsitum. Compare Buddhaghosa’s commentary on the similar idiom used in the Mahaparinibbana Sutta II, 31 as given by Rh. D. (‘ Buddhist Suttas from the PAli,’ p. 36).&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Aithaka-vagga is the name of the fourth book in the Sutta Nipata. See Professor Fausbdll’s translation, p. viii. It may also be the name of divisions of other books, but probably that portion of the Sutta Nip&amp;ta is here referred to,&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>On Ane/agaléya compare ne/&amp; vaha in [Skt.] 6 of the Kiila-sila.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>Ariyo is the man who has entered the Path, Sufi is locative. Nirfipadhi, he in whom there remains no longer the cause of the renewal of existence as a separate individual (the cause referred to being thirst or excitement and craving, Tasha, Up4dana).&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Compare Cunningham, ‘ Ancient Geography of India,’ I, 440; Childers, Khuddaka Pasha, p. 20; Alwis, ‘Introduction to Pali Grammar,’ XXIX; Lassen, Indische Alterthumskunde, I, trg {and ed.): Rhys Davids, * Buddhist Birth Stories,’ p. 61.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>P&amp;timokkha are not to begin to run, under the circumstances specified, till the set of robes has actually reached the hand of the Bhikkhu for whom they were intended. Buddhaghosa says here: Yava fharitva vi na dinnam tumhakam bhante 4ivaram uppannan ti pahinitva va nfroditam, tiva gananam na upeti, anadhi//hitam na vas//ali. Yad&amp; pana &amp;netva va dinnam hoti, uppannan ti va sutam, tato pa//hiya dasiham eva pariharam Jabhati.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="sixth-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. SIXTH KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. SIXTH KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

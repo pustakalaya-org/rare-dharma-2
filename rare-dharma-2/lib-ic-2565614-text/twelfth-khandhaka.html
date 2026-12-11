@@ -1,0 +1,840 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565614-text/twelfth-khandhaka.html">
+<link rel="prev" href="eleventh-khandhaka.html">
+<link rel="next" href="note-on-the-bhanavaras.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. TWELFTH KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-twelfth-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-the-new-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THE NEW EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kullavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KULLAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kullavagga-vi-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KULLAVAGGA. VI, 1
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="twelfth-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-twelfth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 TWELFTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-bhanavaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE BHANAVARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-pali-words-explained-or-referred-to-in-the-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-twelfth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 TWELFTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-twelfth-khandhaka">Chapter 9: TWELFTH KHANDHAKA<a class="headerlink" href="#chapter-9-twelfth-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="91-twelfth-khandhaka">9.1 TWELFTH KHANDHAKA<a class="headerlink" href="#91-twelfth-khandhaka" title="Permanent link">&para;</a></h2>
+<p>On tre Counc or VesAtt. 1. Now at that time, a century? after the death of the Blessed One, the Bhikkhus of Vesali, Vaggians, promulgated at Vesali the ten theses :—(1) that storing salt in a horn vessel was permissible ;- (2) that the midday meal might be eaten when the sun’s shadow showed two finger breadths after noon; (3) that he who intends to go into the village could begin to eat again after he had once left off; (4) that a number of Bhikkhus residing within the same boundary might hold Uposatha separately; (5) that a Samgha not at unity within itself might carry out an official act, undertaking to inform Bhikkhus of it; (6) that it was permissible for a Bhikkhu to do ‘ anything adopted as a practice by his Upagghaya; (7) that curds might be eaten by one who had already finished his midday meal; (8) that it was permissible to drink unfermented toddy; (9) that a rug or mat need not be of the limited size prescribed if it had no fringe; (10) that it was permissible to<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">1</a></sup><sup id="fnref:p399-2"><a class="footnote-ref" href="#fn:p399-2">2</a></sup><sup id="fnref:p399-3"><a class="footnote-ref" href="#fn:p399-3">3</a></sup></p>
+<p>Now at that time the venerable Yasa, the son of Kakazdaka, who was wandering through ‘the Vaggian country, arrived at Vesdlt; and there the venerable Yasa stayed at the Mahdvana, in the Kadag4ra Hall.</p>
+<p>Now at that time the Vaggian Bhikkhus of Vesallt, on Uposatha day, filled a copper pot with water and placed it in the midst of the Bhikkhu-samgha, and said to such of their Ves@lian lay disciples as came there; ‘ Give, Sirs, to the Samgha a kahApama}, or half a one, or a pdda, or a mAsaka. It will be wanted for the Samgha, for the provision of various utensils,’</p>
+<p>When they had thus spoken, the venerable Yasa, the son of Kakandaka, said to the lay disciples ‘Do, Sirs, nothing of the kind. The use of gold and silver is not allowed to the Sakyaputtiya Samamas. The Sakyaputtiya Samamas neither allow it to be given to them, nor take charge of it. The Sakyaputtiya Samawas are men whose gems and jewelry have been laid aside, and who are without silver and without gold.’ Though the lay disciples from Vesalt had been thus addressed by the venerable Yasa, the son of Kakawdaka, they gave money to the Samgha. And the Vaggian Bhikkhus of Vesali, at the close of the night, reserving one portion’, divided that money according to the number of the Bhikkhus. And they said to the venerable Yasa, the son of Kakandaka<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">4</a></sup><sup id="fnref:p400-2"><a class="footnote-ref" href="#fn:p400-2">5</a></sup><sup id="fnref:p400-3"><a class="footnote-ref" href="#fn:p400-3">6</a></sup> ‘T have no due portion in that money. I do not allow any money to be given to me.’ 2. Then the Vaggian Bhikkhus of Vesali said one to another: ‘ This brother, Yasa, the son of Kakandaka, upbraids and reviles, and renders dissatisfied believing and faithful followers. Come, let us carry out against him the Act of Reconciliation '’ And they did so. Then the venerable Yasa, the son of KAkazdaka, said to them: ‘It has been laid down, Sirs, by the Blessed One, that a companion shall be appointed to go as messenger with a Bhikkhu against whom _ the Act of Reconciliation has been carried out*. Appoint, Sirs, a Bhikkhu, as companion messenger to me.’ And the Vaggian Bhikkhus of Vesalt deputed a Bhikkhu to that work, and gave him as a companion messenger to the venerable Yasa.</p>
+<p>And the venerable Yasa, taking the companion Bhikkhu with him, entered into Vesali, and said to the believing laymen there:</p>
+<p>‘I am said, Sirs, to be upbraiding and reviling, and rendering dissatisfied believing and faithful followers, thereby that I have said what is against the Dhamma to be against the Dhamma, and what is Dhamma to be Dhamma, and what is against the Vinaya to be against the Vinaya, and what is Vinaya to be Vinaya. ‘</p>
+<p>3. ‘ Now the Blessed One was once, Sirs, staying at SAvatthi in the Getavana, Anatha Pisdika’s pleasure-ground. And there, Sirs, the Blessed One exhorted the Bhikkhus, and said:<sup id="fnref:p401-1"><a class="footnote-ref" href="#fn:p401-1">7</a></sup><sup id="fnref:p401-2"><a class="footnote-ref" href="#fn:p401-2">8</a></sup> ‘“ There are, O Bhikkhus, four obstructions of the sun and moon, by which when the sun and moon are affected, they give no heat and they give no light, and they are no longer glorious. And what - are the four? They are clouds and fog and dusty smoke and Rahu', by which when the sun and the moon are affected they give neither heat nor light nor sheen. Just so, O Bhikkhus, there are four stains by which when Samazas and Brahmans are affected they give neither heat nor light nor sheen. And what,are the four? There are some Samavas and Brahmans who drink strong drink, and things intoxicating, abstaining not therefrom*. This is the first of such stains. And further, O Bhikkhus, there are some Samawas and Brahmans who practise sexual intercourse, and abstain not therefrom. This is the second of such stains. And further, O Bhikkhus, there are some Samavas and Brahmans who accept silver and gold, abstaining not from the use thereof. This is the third of such stains. And lastly, O Bhikkhus, there are some Samamas and Brahmans who gain their livelihood by low arts’, abstaining not from such means of life. This is the fourth of such stains.”</p>
+<p>‘Thus spoke, Sirs, the Blessed One: and when the Happy One had thus spoken, the Master further said; ‘Stained by lust and malice, some Samawas and</p>
+<p>Brahmans,;<sup id="fnref:p402-1"><a class="footnote-ref" href="#fn:p402-1">9</a></sup><sup id="fnref:p402-2"><a class="footnote-ref" href="#fn:p402-2">10</a></sup><sup id="fnref:p402-3"><a class="footnote-ref" href="#fn:p402-3">11</a></sup><sup id="fnref:p402-4"><a class="footnote-ref" href="#fn:p402-4">12</a></sup></p>
+<p>Men blinded by ignorance, praise things that seem to have delight.</p>
+<p>Strong drink they drink and fierce, indulge in sensual acts,</p>
+<p>Devoid of wisdom, silver and gold they take.</p>
+<p>And by low arts some Samawas and Brahmans live.</p>
+<p>Stains are such actions called by the Buddha of the Solar race,</p>
+<p>Stains—by which defiled some Samamas and</p>
+<p>Brahmans,</p>
+<p>Impure brutes and unclean, give neither. heat nor light.</p>
+<p>Covered rather by darkness, purblind, enslaved by craving lusts,</p>
+<p>They enlarge the realm of death*, and dread rebirth they gain.” ‘It is for upholding this opinion that I, Sirs, have been said to be upbraiding and reviling and rendering dissatisfied believing and faithful followers, in that I have said what is against the Dhamma to-be against the Dhamma, and what is Dhamma to be Dhamma ; what is against the Vinaya to be against the Vinaya, and what is Vinaya to be Vinaya. 4. ‘And once the Blessed One was staying, Sirs, at *Ravagaha, in the Veduvana, at the Kalandaka Nivapa. Now at that time among the royal attendants sitting together in the women’s apartment in the palace, the following saying was heard: “Silver and gold is allowed to the Sakyaputtiya Samamas.<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">13</a></sup> The Sakyaputtiya Samawas accept it, and take it in charge.” Now at that time Mami#d/aka, a village headman, was present. And he said to the people there: “Say not so, Sirs. Neither is silver and gold allowed to the Sakyaputtiya Samawas, nor do they accept it, nor take it in charge. The Sakyaputtiya Samavas are men who have laid aside gems and jewelry, and are without silver, and without gold.” And the headman, Maniéi/aka, succeeded in satisfying them. ‘Then the headman, Mawiéi/aka, went to the place where the Blessed One was and saluted him, and took his seat on one side. And he told the Blessed One the whole matter’, and said</p>
+<p>‘«* Now am JI, Lord, in maintaining as I did, one who speaks according to the word of the Blessed One, one who does not falsely represent the Blessed One, one who does not put forth minor matters in the place of the true Dhamma? And is there anything that leads to blame in such discussion, this way and that, as touching the observance of the rules of the order*?”</p>
+<p>‘“Most certainly, Manifti/aka, in maintaining thus you speak in accordance with my word, and do not represent me falsely, nor pvt forth minor matters as the true Dhamma. Nor is there anything leading to blame in such discussions. For gold and silver is not allowed, Maniéd/aka, to the Sakyaputtiya Samamas, nor ought they to accept it, nor take it in charge. Men who have latt aside gems and jewelry are the Sakyaputtiya Samazas,<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">14</a></sup><sup id="fnref:p404-2"><a class="footnote-ref" href="#fn:p404-2">15</a></sup> men without silver and without gold. For to whomsoever, Mamiéi/aka, gold and silver are allowed, to him also the five kinds of sensual pleasure? are allowed. And to whomsoever these five kinds of pleasure are allowed, him you may know of a certainty to be following neither the rule of the Samawas, nor the rule of the sons of Sakya. Although, Mamiét/aka, I have said that he who is in need of grass may seek for grass, and he who is in need of wood may seek for wood, and he who is in need of a conveyance may seek for a conveyance, and he who is in need of a servant may seek for a servant; yet have I never said in any way whatever that gold or silver may be sought after or accepted,”</p>
+<p>‘It is for maintaining this opinion that I, Sirs, have been said to be upbraicing and reviling and rendering dissatisfied believing and faithful followers, in that I have said what is against the Dhamma to be against the Dhamma, and what is. Dhamma to be Dhamma ; that what is against the Vinaya is against the Vinaya, and what is Vinaya is Vinaya.’</p>
+<p>5. ‘And once, Sirs, the Blessed One at the same place, at Ragagaha, on the occasion of the matter of Upananda, the Sakyan; distinctly laid down a pre-cept by which gold and silver were forbidden *.</p>
+<p>‘It is for mainraining this opinion that I, Sirs, have been said to be upbraiding and reviling and rendering dissatisfied believing and faithful followers, in that I have said what is against the<sup id="fnref:p405-1"><a class="footnote-ref" href="#fn:p405-1">16</a></sup><sup id="fnref:p405-2"><a class="footnote-ref" href="#fn:p405-2">17</a></sup> Dhamma to be against the Dhamma, and what is Dhamma to be Dhamma; that what is against the Vinaya is against the Vinaya, and what is Vinaya is Vinaya. 6. When he had thus spoken, the lay brethren said to Yasa, the son of Kakandaka: ‘ There is but one, Sirs', who is a Sakyaputtiya Samaza, our master, Yasa, the son of Kakandaka. All the rest are no Samazas, neither Sakyaputtiyas. Let the venerable Yasa, the son of Kikandaka, dwell among us. We will exert ourselves to provide him with robes, and food, and medicine, and the necessaries for the sick.’</p>
+<p>Then the venerable Yasa, the son of KAkandaka, having gained over the lay brethren, returned with the companion Bhikkhu to the Ardma.</p>
+<p>7. And the Vaggian Bhikkhus of Vesali asked the compaaion Bhikkhu: ‘Did Yasa, the son of Kakandaka, obtain, Sir, the forgiveness of the lay brethren ?’</p>
+<p>‘Evil, Sirs, bath been wrought against us. Yasa, the son of Kakandaka, and he alone has been decided to be a Sakyaputtiya Samama, and all of us neither Samaas nor Sakyaputtiyas.’</p>
+<p>Then the Vaggian Bhikkhus of Vesalt said: ‘The venerable Yasa, the son of KAakandaka, without being deputed by us, has proclaimed to laymen (a false doctrine)*. Come, let us carry out the Act of Suspension® against him.’ And<sup id="fnref:p406-1"><a class="footnote-ref" href="#fn:p406-1">18</a></sup><sup id="fnref:p406-2"><a class="footnote-ref" href="#fn:p406-2">19</a></sup> they assembled together with the intention of doing so.</p>
+<p>But the venerable Yasa, the son of K&amp;kandaka, rose up into the sky and descended at Kosambt. And he sent messengers to the Bhikkhus of the Western country, and of Avanti, and of the Southern country}, saying, ‘Let your réverences come! We must take in charge this legal question before what is not Dhamma is spread abroad, and what is Dhamma is put aside; before what is not Vinaya is spread abroad, and what is Vinaya is put aside; before those who argue against the Dhamma become powerful, and those who argue in favour of the Dhamma become weak; before those who argue against the Vinaya become powerful, and those who argue in favour of the Vinaya become weak.’</p>
+<p>8. Now at that time the venerable Sambhita Sanavasi? was dwelling on the Ahoganga Hill*, And thither the venerable Yasa, the son of Kakandaka, - went; and on his arrival he saluted the venerable Sambhitta SAmavast, and took his seat on one side and being so seated he said to him:</p>
+<p>‘Lord, these Vaggian. Bhikkhus of Vesal! have<sup id="fnref:p407-1"><a class="footnote-ref" href="#fn:p407-1">20</a></sup><sup id="fnref:p407-2"><a class="footnote-ref" href="#fn:p407-2">21</a></sup><sup id="fnref:p407-3"><a class="footnote-ref" href="#fn:p407-3">22</a></sup> put forward ten theses. And he told him what they were’, and added: ‘Come now, Lord, let us take in charge this last question before what is not Dhamma is spread abroad, and what is Dhamma is put aside; before what is not Vinaya is spread abroad, and what is Vinaya is put aside; before those who argue against the Dhamma become powerful, and those who argue in favour of the Dhamma become weak; before those who argue against the Vinaya become powerful, and those who argue in favour of the Vinaya become weak.’</p>
+<p>‘Even so, Lord,’ said the venerable Sambhita SAnavast, in assent to the venerable Yasa Kakandaka-putta.</p>
+<p>Then about sixty Bhikkhus from the Western country, all of whom were hermits, all of whom lived only on alms, all of whom dressed only in cast-off clothes, and kept only three robes, and all of whom were Arahats, assembled together ‘at the Ahogaiga Hill. And about eighty-eight from Avanti and the Southern country, some of whom were hermits, and some of whom lived only on alms, and some of whom dressed only in cast-off clothes, and some of whom kept only three robes, but all of whom were Arahats, met together with them on the Ahoganga Hill.</p>
+<p>9. And the Thera Bhikkhus, consulting together, came to this conclusion: ‘ This legal question, now, is hard and subtle. How can we obtain such sup- - port that we may have the greater power at the<sup id="fnref:p408-1"><a class="footnote-ref" href="#fn:p408-1">23</a></sup><sup id="fnref:p408-2"><a class="footnote-ref" href="#fn:p408-2">24</a></sup></p>
+<p>Now at that time the venerable Revata was dwelling at Soreyya, and he was wise in the traditions, one who had learned the Agamas (the four Nikdyas), and knew by heart the Dhamma, the Viraya, and the Matikds ; intelligent, discreet, and wise, modest, conscientious, devoted to the precepts’. And the Thera Bhikkhus thought that if they could gain him over to their side, they would attain their end.</p>
+<p>And the venerable Revata, by the divine ear, clear and surpassing that of men, heard the Thera Bhikkhus as they were thus consulting together; and he thought: ‘ This legal question is both hard and subtle, it would not become me to hold back therefrom. But even now those Bhikkhus (the Vaggians) will be coming. It would: be unpleasant travelling for me were I to fall in with them. Let me go on before them.’</p>
+<p>So the venerable Revata went from Soreyya to Samkassa. And when the Thera Bhikkhus went to Soreyya, and asked: ‘Where is the venerable Revata?’ they said: ‘He is gone to Samkassa.’</p>
+<p>Now the venerable’ Revata had gone on from Samkassa to Kannakugga. And when the Thera Bhikkhus came to Samkassa, and asked’: ‘Where is the venerable Revata?’ they said: ‘He is gone on to Kannakugga.’ And in the same way they followed him thither, and to Udumbara, and to Aggalapura, and to Sahagati, and there they met with the venerable Revata.</p>
+<p>10. And the venerable Sambhiita Sdésavast said to the venerable Yasa, the son of Kakandaka<sup id="fnref:p409-1"><a class="footnote-ref" href="#fn:p409-1">25</a></sup> ‘Friend, the brother Revata is wise in the traditions, has learnt the Agamas, knows by heart the Dhamma, the Vinaya, and the Matikas, he is intelligent, discreet, and wise, modest, conscientious, and devoted to the precepts. If we ask the venerable Revata a puzzling question, he is capable of spending the whole night on that one question. And even now the venerable Revata will call upon a Bhikkhu who is an intoner?, and a pupil of his. Do you, therefore, when the Bhikkhu has concluded, go to the venerable Revata and ask him concerning these ten theses (points).’</p>
+<p>‘Even so, Sir,’ said the venerable Yasa, the son of KAkandaka, in assent to the venerable Sambhata Sanavasi,</p>
+<p>And the venerable Revata called upon the Bhikkhu, the pupil of his, the intoner. And when the Bhikkhu had concluded, the venerable Yasa, the son of Kakaadaka, went to the venerable Revata, and saluted him, and took his seat beside him. And, so seated, he said to the venerable Revata?:</p>
+<p>‘Is the horn-salt-license, Lord, allowable ?’</p>
+<p>‘What, Sir, is this horn-salt-license ?’</p>
+<p>‘Is it allowable, Lord, to carry about salt in a horn with the intention of putting it into food which has not been salted ?’</p>
+<p>‘No, Sir, it is not allowable.’</p>
+<p>‘Is the two-inch-license, Lord, allowable?’</p>
+<p>‘What, Sir, is this two-inch-license?’</p>
+<p>‘Is it allowable, Lord, to eat the midday meal<sup id="fnref:p410-1"><a class="footnote-ref" href="#fn:p410-1">26</a></sup><sup id="fnref:p410-2"><a class="footnote-ref" href="#fn:p410-2">27</a></sup> beyond the right time, provided only that the shadow has not yet turned two inches ?’</p>
+<p>‘No, Sir, it is not allowable.’</p>
+<p>‘Is the village-trip-license, Lord, allowable?’</p>
+<p>‘ What, Sir, is this village-trip-license ?’</p>
+<p>‘Is it allowable, Lord, for one who has once finished his meal, and refused any more; to eat food which has not been left over, on the ground that he is about to proceed into the village ?’</p>
+<p>‘No, Sir, it is not allowable.’</p>
+<p>‘Is the circuit-license, Lord; allowable ?’</p>
+<p>‘ What, Sir, is this circuit-license ?’</p>
+<p>‘Is it allowable, Lord, for a number of Bhikkhus who dwell within the same circuit, within the same boundary, to hold separate Uposathas ?’<sup id="fnref:p411-1"><a class="footnote-ref" href="#fn:p411-1">28</a></sup><sup id="fnref:p411-2"><a class="footnote-ref" href="#fn:p411-2">29</a></sup><sup id="fnref:p411-3"><a class="footnote-ref" href="#fn:p411-3">30</a></sup><sup id="fnref:p411-4"><a class="footnote-ref" href="#fn:p411-4">31</a></sup> ‘Is the churn-license, Lord, allowable ?’ ‘ What, Sir, is this churn-license ?’ ‘Is it allowable, Lord, for one who has once finished his meal, and has refused any more, to drink milk not left over from the meal, on the ground that it has left the condition of milk, and has not yet reached the condition of curds? ?’ ‘No, Sir, it is not allowable.’</p>
+<p>‘Is it allowable, Lord, to drink toddy ?’</p>
+<p>‘What, Sir, is this toddy ?’</p>
+<p>‘Is it allowable, Lord, to drink spirits which have left the condition of not being spirits, and yet have not acquired intoxicating properties? ?’</p>
+<p>‘No, Sir, it is not allowable?’</p>
+<p>‘Isa rug or mat (when it is beyond the prescribed size) lawful, Lord, because it is unfringed ??</p>
+<p>‘No, Sir, it is not allowable.</p>
+<p>‘Is gold and silver, Lord, allowable ??</p>
+<p>‘No, Sir, it is not allowable.’</p>
+<p>‘These are the ten theses, Lord, which these Vaggian Bhikkhus of Vesali have put forth, Come, Lord, let us take this legal question in hand before that which is not Dhamma is spread abroad, and that which is Dhamma is put aside; before that which is not Vinaya is spread abroad, and that which is Vinaya is put aside; before those who argue against the Dhamma become powerful, and those<sup id="fnref:p412-1"><a class="footnote-ref" href="#fn:p412-1">32</a></sup><sup id="fnref:p412-2"><a class="footnote-ref" href="#fn:p412-2">33</a></sup> who argue in favour of the Dhamma become weak; before those who argue against the Vinaya become powerful, and those who argue in favour of the Vinaya become weak.’</p>
+<p>‘Even so, Sir, said the venerable Revata, in assent to the venerable Yasa, the son of Kakazdaka.</p>
+<p>Here ends the First Portion for Recitation.</p>
+<p>1, Now the Vaggian Bhikkhus of Vesalt heard the rumour: ‘Yasa, they say, the son of Kakandaka, wishing to take this legal question in hand, is seeking about for support, and support they say he is succeeding in getting.’ And they thought: ‘ This legal question, now, is hard and subtle. How can we obtain such support that we may have the greater power at the decision thereof‘ ?’</p>
+<p>And they thought: ‘The venerable Yasa, who dwells at Soreyya, is wise in the traditions, and is one who has learnt the Agamas, who knows by heart the Dhamma, the Vinaya, the Matikas, is intelligent, discreet, and wise, modest, conscientious, and devoted to the precepts. If we could gain him over to our side, we should attain our end.’</p>
+<p>Then the Vaggian Bhikkhus of Vesali got together much property, requisites, a number of things of the Samamas’ life—to wit, bowls and robes, and ,. rugs, and needlecases, and girdles, and filters, and regulation-pots*. And, taking this property with<sup id="fnref:p413-1"><a class="footnote-ref" href="#fn:p413-1">34</a></sup><sup id="fnref:p413-2"><a class="footnote-ref" href="#fn:p413-2">35</a></sup> them, they went up stream by boat to Sahagati, and there disembarked, and took their meal at the foot of a certain tree. 2. Now to the venerable SA/Aa, who retired apart and was plunged in meditation, there occurred this doubtful problem; ‘Are the Bhikkhus of the East, or the Bhikkhus of the West, the more in accordance with the Dhamma in the opinion that they hold?’ And having gone over the Dhamma and the Vinaya in his mind, he came to the conclusion, ‘The Bhikkhus of the East are not, and the Bhikkhus of the West are, in accordance with the Dhamma in the opinion that they hold.’</p>
+<p>Anda certain one of the deities in the Pure Abode perceived how this doubtful problem had arisen in the venerable SA/Aa’s mind, and as quickly as a strong man could stretch forth his bent arm, or draw it in again when it was outstretched, so quickly did that deity vanish from the Pure Abode, and appeared before the venerable Sa/ha; saying to him ‘Thou art quite right, Sa/a; it is the Eastern Bhikkhus whose opinions are against the Dhamma, and the Western Bhikkhus whose opinions accord therewith. Do thou, therefore, O Sa/ha, even as the Dhamma is, so take thy stand !’</p>
+<p>‘ Both formerly, O deity, and now, also, do I take my stand even as the Dhamma is. Notwithstanding, I shall not make manifest my opinion until (the Samgha) shall have appointed me (judge) over this question *.’</p>
+<p>3. Now the Vaggian Bhikkhus of Vesalt, taking with them the aforesaid property, went to the place</p>
+<p>1 The Heaven, so called. * Compare below, § 6.</p>
+<p>{20} pd where the venerable Revata was, and said to him: ‘ Let the venerable Thera receive at our hands these requisites of a Samaza’s life.’</p>
+<p>But he refused to receive it, saying, ‘ Not so, my friends. I have all the things* I want.’</p>
+<p>Now at that time a Bhikkhu named Uttara, who had been twenty years admitted into the Order *, was the attendant upon the venerable Revata. And the Vaggian Bhikkhus of Ves4lt went to him, and said: ‘Let your reverence receive at our hands these requisites of a Samama’s life.</p>
+<p>But he made the same reply.</p>
+<p>Then they said: ‘People used to offer such requisites to the Blessed One. If he received them, they were happy. If he did not receive them, they used to offer them to the venerable Ananda, saying, “Let the venerable Thera receive these requisites of aSamama’s life: that will be just as if the Blessed One had received them.” Let the venerable Uttara receive these things: that will be as if the Thera had received them.’</p>
+<p>Then the venerable Uttara, being thus importuned by the Vaggian Bhikkhus of Vesalt, accepted one robe, saying, ‘You may tell me, friends, what you want.’ ‘Let the venerable Uttara say thus much for us to the Thera: “ Let the venerable Thera say thus much in the meeting of the Samgha—‘It is in the regions of the East that the Buddhas, the Blessed Ones, are born. [t is the Bhikkhus of the East who hold opinions in accord with the Dhamma, whereas the Bhikkhus of the West do not.’”’<sup id="fnref:p415-1"><a class="footnote-ref" href="#fn:p415-1">36</a></sup><sup id="fnref:p415-2"><a class="footnote-ref" href="#fn:p415-2">37</a></sup></p>
+<p>‘Even so, Sirs,’ said the venerable Uttara, in assent to the Vaggian Bhikkhus of Vesalt. And he went to Revata, and told him what they had said.</p>
+<p>‘Thou urgest me,-O Bhikkhu, to that which is against the Dhamma,’ said the Thera, and sent away the venerable Uttara.</p>
+<p>And the Vaggian Bhikkhus of Vesdlt said to the venerable Uttara: ‘What, friend Uttara, did the Thera say ?’</p>
+<p>‘It is an evil you have wrought me, Sirs. The Thera has sent me away, saying, “Thou urgest me, O Bhikkhu, to what is against the Dhamma.”’</p>
+<p>‘Are you not, Sir, of full age, of twenty years (since your upasampadé) ?’</p>
+<p>‘Yes, Sirs, I am.’</p>
+<p>‘Then do we take the nissaya under you as’ your pupils 4’ 4. Now the Samgha met together with the intention of deciding the legal question. And the venerable Révata laid a resolution before the Samgha, saying, ‘Let the venerable Samgha hear me. If we were to settle this question, it might be that those Bhikkhus who had at first taken the matter in hand might ‘raise it again*, If it seem meet to the Samgha, let the Samgha settle it at that place<sup id="fnref:p416-1"><a class="footnote-ref" href="#fn:p416-1">38</a></sup><sup id="fnref:p416-2"><a class="footnote-ref" href="#fn:p416-2">39</a></sup><sup id="fnref:p416-3"><a class="footnote-ref" href="#fn:p416-3">40</a></sup> Then the Thera Bhikkhus went to Vesal!, with the intention of settling the matter there. Now at that time the eldest Thera in the world, Sabbak4m! by name, one who was of a hundred and twenty years’ standing from the date of his upasampada, and who had been a pupil? of the venerable Ananda, was living at Vesali. And the venerable Revata said to the venerable Sambhata Samavast</p>
+<p>‘I shall go to that Vih4ra in which the Thera Sabbakam! dwells. Do you go betimes to the venerable SabbakAmt!,.and question him as touching these ten points.’</p>
+<p>‘Even so, Lord,’ said the venerable Sambhita SAmavast, in assent to the venerable Revata.</p>
+<p>And the venerable Revata came to that Vihara in which the venerable Sabbakdmt lived; and a sleeping-place was made ready for the former in the inner chamber, and for the latter in front thereof. And the venerable Revata, thinking, ‘This Thera, though so old, does not care to sleep,’ did not go to rest. And the venerable SabbakAmt, thinking, ‘This Bhikkhu, though a traveller and tired, does not care to sleep,’ did not go to rest.</p>
+<p>5. Then when the night was far spent, the venerable SabbakAmi said to the venerable Revata</p>
+<p>‘ By what manner of life, beloved one, nave you lived now these so many years ?’</p>
+<p>‘By continuing in the sense of love, honoured friend, have I continued thus so many years.’</p>
+<p>‘They say that you have continued thus, beloved<sup id="fnref:p417-1"><a class="footnote-ref" href="#fn:p417-1">41</a></sup></p>
+<p>‘Even long ago, Sir, when I was a layman, was much love laid up in my heart, therefore is it that now also I live much in the sense of love, and indeed since long I have attained to Arahatship. And by what manner of life have you lived now these many years ?’</p>
+<p>‘By continuing in the sense of the emptiness (of worldly things) have I, beloved one, lived these many years.’</p>
+<p>‘They say that you, honoured friend, have continued thus by the sense of being a man born to greatness'; and that indeed, honoured friend, is the same feeling, (I mean) the sense of the emptiness of things.’</p>
+<p>‘Even long ago, beloved one, when I was a layman, had I a strong sense of the emptiness of things, therefore is it that now also I live much in that feeling, and indeed since long I have attained to Arahatship.’ 6. Now* this conversation between the Thera Bhikkhus was still unfinished when the venerable Sambhita Samavast arrived there. And he went up to the venerable Sabbak4ml, and saluted him, and took his seat beside him. And, so seated, he said to the venerable Sabbakam! ‘These Vaggian Bhikkhus of Vesali have put forth in Vesalt these ten points ;’ and he told them all*. ‘Now you, O Thera, have mastered much Dhamma and Vinaya at the feet of your preceptor.<sup id="fnref:p418-1"><a class="footnote-ref" href="#fn:p418-1">42</a></sup><sup id="fnref:p418-2"><a class="footnote-ref" href="#fn:p418-2">43</a></sup><sup id="fnref:p418-3"><a class="footnote-ref" href="#fn:p418-3">44</a></sup> What, then, is the conclusion to which you, O Thera, come as you lay over in your mind the Dhamma and the Vinaya ;—whose opinion is in accordance with the Dhamma, that of the Bhikkhus of the East, or that ofthe Bhikkhus of the West?’ ‘You also, Sir, have mastered much Dhamma and Vinaya at the feet of your preceptor. What, then, is the conclusion to which you, Sir, come as you lay over in your mind the Dhamma and the Vinaya :— whose opinion is in accordance with the Dhamma, that of the Bhikkhus of the East, or that of the Bhikkhus of the West?’</p>
+<p>‘ The conclusion to which I come, Lord, as I so lay over in my mind the Dhamma and the Vinaya, is this—that the Bhikkhus of the East hold an opinion that is not in accord with the Dhamma, while the Bhikkhus of the West are in accord with the Dhamma. Notwithstanding, I do not intend to make manifest my opinion until (the Samgha) shall have appointed me (referee) over this question +.’</p>
+<p>‘The conclusion to which I also have come, Sir, as I lay over in my: mind the Dhamma and the Vinaya, is this—that the Bhikkhus of the East hold an opinion that is not in accordance with the Dhamma, while the Bhikkhus of the West are in accord with the Dhamma. Notwithstanding, I do not intend to make manifest my opinion until (the Samgha) shall have appointed me (referee) over this question.’</p>
+<p>7. Then the Samgha met together with the intention of enquiring into this legal question. But while they were enquiring into it, both was much pointless speaking brought forth and also the sense<sup id="fnref:p419-1"><a class="footnote-ref" href="#fn:p419-1">45</a></sup> in no single speech was clear'. Then the venerable Revata laid a resolution before the Samgha</p>
+<p>‘Let the venerable Samgha hear me. Whilst we are discussing this legal question, there is both much pointless speaking, and no sense is clear in any single speech. If it seem meet to the Samgha, let the Samgha settle this legal question by referring it (to a jury)*’</p>
+<p>And he chose four Bhikkhus of the East and four Bhikkhus of the West—from the Bhikkhus of the East the venerable SabbakAmt, and the venerable Si/ha, and the venerable Khugga-sobhita, and the venerable Vasabha-gamika—and from the Bhikkhus of the West, the venerable Revata, and the venerable Sambhita SdzavAsl, and the venerable Yasa, the son of Kakazdaka, and the venerable Sumana. Then the venerable Revata laid a resolution before the Samgha:</p>
+<p>‘Let the venerable Samgha hear me. During the enquiry into this matter there has been much pointless talk among us, and in no single utterance is the sense clear. If it seem meet to the Samgha, let the Samgha delegate four Bhikkhus of the East and four Bhikkhus .of the West to settle this question by reference. This is the resolution. ‘Let the venerable Samgha hear me. During the enquiry into this matter there has been much pointless talk amortg us, and the sense in any single utterance is not clear. The Samgha delegates four Bhikkhus of the East and four Bhikkhus of the West to settle this question by reference. Whoso-<sup id="fnref:p420-1"><a class="footnote-ref" href="#fn:p420-1">46</a></sup><sup id="fnref:p420-2"><a class="footnote-ref" href="#fn:p420-2">47</a></sup> ever of the venerable ones approves thereof, let him keep silence. Whosoever approves not thereof, let him speak, The delegation is made accordingly. The Samgha approves thereof. Therefore is it silent. Thus do I understand.’</p>
+<p>Now at that time a Bhikkhu named Agita, of ten years’ standing, was the reciter of the Patimokkha to the Samgha. Him did the Samgha appoint as seat regulator? to the Thera Bhikkhus.</p>
+<p>Then the Thera Bhikkhus thought, ‘At what place, now, ought we to settle this legal question ?’ And it occurred to them: ‘ This V4lika Arama is a pleasant place, quiet and undisturbed. Let us settle the matter there.’ And thither the Thera Bhikkhus proceeded to enquire into the question.</p>
+<p>8. Then the venerable Revata laid a resolution before the Samgha*: ‘Let the venerable Samgha hear me. If it seem meet to the Samgha, I will question the venerable Sabbakam! as touching the Vinaya.’ And the venerable SabbakAmt laid a resolution before the Samgha : ‘If it seem meet to the Samgha, I, when asked by Revata touching the Vinaya, will give reply.’</p>
+<p>And the venerable Revata said to the venerable SabbakAmt: ‘Is the horn-salt-license, Lord, allowable ?’<sup id="fnref:p421-1"><a class="footnote-ref" href="#fn:p421-1">48</a></sup><sup id="fnref:p421-2"><a class="footnote-ref" href="#fn:p421-2">49</a></sup> ‘What, Sir, is this horn-salt-license 2’ ‘Is it allowable, Lord, to carry about salt in a horn with the intention of putting it into food which has not been salted ?’ ‘No, Sir, ic is not allowable.’ ‘Where was such a claim rejected ?’ ‘ At SAvatthi, in the Sutta Vibhanga.’ ‘Of what offence is the person, who does s0, guilty ?’ ‘Of PAgittiya, in eating food which has been put by’.’ ‘Let the venerable Samgha hear me. This first point, having been examined into by the Samgha, has been found to be false Dhamma and false Vinaya, and not contained in the teaching of the Master. Thus do I cast the first vote.’</p>
+<p>‘Is the two-inch-license, Lord, allowable ?’</p>
+<p>‘ What, Sir, is this two-inch-license ??</p>
+<p>‘Is it allowable, Lord; to eat the midday meal beyond the right time, provided only that the shadow of the sun has not yet turned two inches ?’</p>
+<p>‘No, Sir, it is not allowable.’</p>
+<p>‘Where has such a claim been rejected ?’</p>
+<p>‘At Ragagaha, in the Sutta Vibhanga.’</p>
+<p>‘ Of what offence is he, who does so, guilty ?”</p>
+<p>‘Of PAkittiya, in eating at the wrong time “J</p>
+<p>‘Let the venerable Samgha hear me. This second point, having been examined into by the Samgha, has been found to be false Dhamma and false Vinaya, and not containéd in the teaching of the Master. Thus do I cast the second vote.’</p>
+<p>‘Is the village-trip-li e ense, Lord, allowable ?’</p>
+<p>1 pagittiya xoxvint. —* Patittiya XXXVI</p>
+<p>‘What, Sir, is this village-trip-license ?’</p>
+<p>‘Is it allowable for one who has once finished his meal, and has refused any more, to eat food which has not been left over, on the ground that he is about to proceed into the village ?’</p>
+<p>‘No, Sir, it is not allowable.’</p>
+<p>* Where was such a claim rejected ?’</p>
+<p>‘ At Savatthi, in the Sutta Vibhanga.’</p>
+<p>‘ Of what offence is he; who does so, guilty ?’</p>
+<p>‘Of Paittiya, in eating food which has not been left over?</p>
+<p>‘Let the venerable Samgha hear me. This third point, having been examined into by the Samgha, has been found to be false Dhamma and false Vinaya, and not contained in the teaching of the Master. Thus do I cast the third vote.’</p>
+<p>‘Is the circuit-license, Lord, allowable ?’</p>
+<p>‘What, Sir, is this circuit-license ?’</p>
+<p>‘Is it allowable, Lord, for a number of Bhikkhus who dwell within the same circuit, within the same boundary, to hold separate Uposathas ?’</p>
+<p>‘No, Sir, it is not allowable.’</p>
+<p>“Where was such a claim rejected ?’</p>
+<p>‘At Ragagaha, in the Uposatha Samyutta *’</p>
+<p>‘ Of what offence is he, who does so, guilty ?’</p>
+<p>‘Of Dukka/a, in neglecting the Vinaya.</p>
+<p>‘Let the venerable Samgha hear me. This fourth point, having been examined into by the Samgha, has been found to be false Dhamma and false Vinaya, and not contained in the teaching of the Master. Thus do I cast the fourth vote.’<sup id="fnref:p423-1"><a class="footnote-ref" href="#fn:p423-1">50</a></sup><sup id="fnref:p423-2"><a class="footnote-ref" href="#fn:p423-2">51</a></sup> ‘ What, Sir, is this indemnity-license ?’ ‘Is it allowable, Lord, for a Samgha which is not legally constituted to perform an official act, on the ground that they will afterwards obtain the sanction of such Bhikkhus as subsequently arrive ?’ ‘No, Sir, it is not allowable.’</p>
+<p>‘ Where was such a claim rejected ?’</p>
+<p>‘In the Kampeyyaka section, in the body of the Vinaya*’</p>
+<p>‘ Of what offence is he, who does so, guilty ?’</p>
+<p>‘ Of Dukka/a, in neglecting the Vinaya.’</p>
+<p>‘Let the venerable Samgha hear me. This fifth point, having been examined into by the Samgha, has been found to be false Dhamma and false Vinaya, and not contained in the teaching of the Master. Thus do I cast this fifth vote.’</p>
+<p>‘Is the precedent-license, Lord, allowable ?’</p>
+<p>‘ What, Sir, is this precedent-license ?’</p>
+<p>‘Is it allowable, Lord, to doa thing on the ground that “My preceptor (upagg#4ya) has practised this,” or “ My teacher (#ariya) has practised that ?”’</p>
+<p>‘In some cases, Sir, it is allowable, and in some not,’</p>
+<p>‘Let the venerable Samgha hear me. This sixth point, having been examined into by .the Samgha, has been found to be false Dhamma and false Vinaya, and not contained in the teaching of the Master. Thus do I cast this sixth vote.’</p>
+<p>‘Is the churn-license, Lord, allowable?’<sup id="fnref:p424-1"><a class="footnote-ref" href="#fn:p424-1">52</a></sup><sup id="fnref:p424-2"><a class="footnote-ref" href="#fn:p424-2">53</a></sup></p>
+<p>‘Is it allowable, Lord, for one who has once finished his meal, and has refused any more, to drink milk not left over from the meal, on the ground that it has left the condition of milk and has Not yet reached the condition of curds ?’</p>
+<p>‘No, Sir, it is not allowable.</p>
+<p>‘Where was such a claim rejected ?’</p>
+<p>‘ At Savatthi, in the Sutta Vibhanga.’</p>
+<p>‘ Of what offence is he, who does so, guilty ?’</p>
+<p>‘Of Paéittiya, in eating food which has not been left over +):</p>
+<p>‘Let the venerable Samgha hear me. This seventh point, having been examined into by the Samgha, has been found to be false Dhamma and. false Vinaya, and not contained in the teaching of the Master. Thus do I cast this seventh vote.’</p>
+<p>‘Is it allowable, Lord, to drink toddy?’</p>
+<p>‘ What, Sir, is this toddy?’</p>
+<p>‘Is it allowable, Lord, to drink spirits which have not yet become spirits and have not yet acquired intoxicating properties ?’</p>
+<p>‘No, Sir, it is not allowable.’</p>
+<p>‘ Where was it rejected ?’</p>
+<p>‘At Kosambf, in the Sutta Vibhanga. ‘Of what offence is he, who does so, guilty?’ ‘ Of P&amp;éittiya, in the drinking of fermented liquors and strong drink +,’ ‘Let the venerable Samgha hear me. The eighth point, having been examined into by the Samgha, has bees “found to be false Dhamma and false Vinaya, and not contained in the teaching of the Master. Thus do I cast this eighth vote.’</p>
+<p>1 PAtittiya KXXV, * PAtittiya LI. ‘Is the unfringed-seat, Lord, allowable?’ ‘No, Sir, it is not allowable,’ ‘Where has it been rejected ?’ ‘ At Savatthi, in the Sutta Vibhanga.’ ‘Of what offence is he, who uses such a seat, guilty?’ ‘Of PAdittiya, in using a thing which ought to be cut down (to the proper size)*.’ ‘Let the venerable Samgha hear me. This ninth point, having been examined into by the Samgha, has been found to be false Dhamma and false Vinaya, and not contained in the teaching of the ae Master. Thus do I cast this ninth vote.’ ‘Is gold and silver, Lord, allowable ?’ ‘No, Sir, it is not allowable,’</p>
+<p>‘Where was it forbidden ?’ ‘ At RAgagaha, in the Sutta Vibhanga.’ ‘ Of what offence is he, who takes it, guilty ?’ ‘ Of Pagittiya, in accepting gold and silver *,’ ‘Let the venerable Samgha hear me. This tenth point, having been examined into by the Samgha, has been found to be false Dhamma and false Vinaya, and not contained in the teaching of the Master. Thus do I cast this tenth vote.’</p>
+<p>‘Let the venerable Samgha hear me. These ten points, having been examined into by the Samgha. a eget slen, have been found to be false Dhamma and false Vinaya, and not contained in the teaching of the Master,’<sup id="fnref:p426-1"><a class="footnote-ref" href="#fn:p426-1">54</a></sup><sup id="fnref:p426-2"><a class="footnote-ref" href="#fn:p426-2">55</a></sup><sup id="fnref:p426-3"><a class="footnote-ref" href="#fn:p426-3">56</a></sup> ‘1 This legal question, Sir, has been concluded; and being settled, it is settled once for all. Nevertheless, Sir, do you question me on these ten points in the midst also of the Samgha*, in order to persuade those Bhikkhus *.’ So the venerable Revata questioned the venerable SabbakAmt on the ten points also in the midst of the Samgha, and as he was questioned on one after the other, the venerable Sabbak4mt gave reply. 9. Now whereas at this rehearsal of the Vinaye seven hundred Bhikkhus, without one more, without one being wanting, took part, therefore is that rehearsal of the Vinaya called ‘That of the seven hundred ¢.</p>
+<p>Here ends the Twelfth Khandhaka, on the</p>
+<p>Rehearsal by the Seven Hundred.<sup id="fnref:p427-1"><a class="footnote-ref" href="#fn:p427-1">57</a></sup><sup id="fnref:p427-2"><a class="footnote-ref" href="#fn:p427-2">58</a></sup><sup id="fnref:p427-3"><a class="footnote-ref" href="#fn:p427-3">59</a></sup><sup id="fnref:p427-4"><a class="footnote-ref" href="#fn:p427-4">60</a></sup></p>
+<p><em>Scan pages 399–427 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East_Vol._XX:_Vinaya_Te.../nid=2565614">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p399-1">
+<p>receive gold and silver *.&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-2">
+<p>As pointed out at p. xxii of our Introduction, we believe this number ought not to be taken too literally, but to be considered a round numiber.&#160;<a class="footnote-backref" href="#fnref:p399-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-3">
+<p>The above terms are explained below, [Skt.] 1, ro, and a, 8.&#160;<a class="footnote-backref" href="#fnref:p399-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>This, friend Yasa, is thy due portion of the money.’&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-2">
+<p>About a penny; on this and the following terms, see Rh. D.’s ‘Ancient Coins and Measures, &amp;c.,’ p. 6.&#160;<a class="footnote-backref" href="#fnref:p400-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-3">
+<p>Pafiviso. See Mahavagga VIII, 27, 4.</p>
+<p>cCc2&#160;<a class="footnote-backref" href="#fnref:p400-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-1">
+<p>Pafisfraniya-kamma. See Xullavagga I, 18.&#160;<a class="footnote-backref" href="#fnref:p401-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-2">
+<p>On Anudaita, see Xullavagga I, 20-22.&#160;<a class="footnote-backref" href="#fnref:p401-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-1">
+<p>That is, eclipse.&#160;<a class="footnote-backref" href="#fnref:p402-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-2">
+<p>It is curious that this matter’is not, like all the following, referred to in the Silas, See Rh. D.’s ‘Buddhist Suttas,’ p. 190.&#160;<a class="footnote-backref" href="#fnref:p402-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-3">
+<p>Those, namely, which are set out in the Maha Sila (Rh. D's”&#160;<a class="footnote-backref" href="#fnref:p402-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-4">
+<p>Buddhist Suttas,’ pp. 196-203).&#160;<a class="footnote-backref" href="#fnref:p402-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-1">
+<p>That is, by being repeatedly reborn they continually die. Vaddhenti ka/asin ti punappunam kalevara-nikkhipamfnabhiimim vaddhenti, says Buddhaghosa. The word occurs at Gitaka I, 146.&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>The whole is repeated in the text..&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-2">
+<p>The whole of this speech recurs, nearly word for word, in the Mabfvagga VI, 31, 4-.&#160;<a class="footnote-backref" href="#fnref:p404-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-1">
+<p>Compare Xullavagga VII, 1, 2.&#160;<a class="footnote-backref" href="#fnref:p405-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-2">
+<p>This is set out in full in the Sutta Vibhanga in the Introduction to the 18th Nissaggiya Péfittiya. They are speaking to Yasa and the anudata.&#160;<a class="footnote-backref" href="#fnref:p405-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-1">
+<p>This cannot refer to the gth P&amp;éittiya, which only speaks of making known grievous offences. A/guttara Il, 5, 2 refers to laymen as well as to simameras.&#160;<a class="footnote-backref" href="#fnref:p406-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-2">
+<p>Ukkhepaniya-kamma. See Xullavagga I, 25.&#160;<a class="footnote-backref" href="#fnref:p406-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p407-1">
+<p>On these terms, compare note on Mahivagga VII, r, t.&#160;<a class="footnote-backref" href="#fnref:p407-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p407-2">
+<p>SAmavst is, literally, he who wears a hempen dress. In the traditions of the Sanskrit Buddhist literature we find mentioned a SAnavisika, said to be a predecessor, in the teacher and pupil line, of Upagupta (Wassilief, p. 44). The Nepalese call him Sonavast (Rajendralal Mitra, ‘ Sanskrit Buddhist Literature of Nepil,’ p. 10). He is the hero of the Samavasi Avaddna part of the Bodhisatva Avadana Kalpalata (Mitra, p. 67, Bendall ‘ Catalogue of Cambridge MSS.,’ p. 42), where the name is explained: ‘I wished for an ochre-coloured robe (soma); hence I was called Sanavasi.’&#160;<a class="footnote-backref" href="#fnref:p407-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p407-3">
+<p>See, for the position of this mountain, our note last quoted. decision thereof *?’&#160;<a class="footnote-backref" href="#fnref:p407-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-1">
+<p>In the text the full words of I, x are here repeated.&#160;<a class="footnote-backref" href="#fnref:p408-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-2">
+<p>Compare below, XII, 2, r.&#160;<a class="footnote-backref" href="#fnref:p408-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-1">
+<p>These adjectives have occurred above at Mah&amp;vagga X, 1, 2, and Xullavagga I, rz, 1.&#160;<a class="footnote-backref" href="#fnref:p409-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-1">
+<p>Sarabhinakam, See our note above at Kullavagga V, 3, 2-&#160;<a class="footnote-backref" href="#fnref:p410-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-2">
+<p>The whole of the following questions and answers recur below at XII, 2, 8, where the reasons of the answers also appear.&#160;<a class="footnote-backref" href="#fnref:p410-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-1">
+<p>No, Sir, it is not allowable.’</p>
+<p>‘Is the indemnity-license, Lord, allowable ?’&#160;<a class="footnote-backref" href="#fnref:p411-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-2">
+<p>What, Sir, is this indemnity-license ?’</p>
+<p>‘Is it allowable, Lord, for a Samgha, which is not legally constituted’, to perform an official act on the ground that they will afterwards obtain the sanction of such Bhikkhus who may subsequently arrive ?’</p>
+<p>‘No, Sir, it is not allowable’</p>
+<p>‘Is the precedent-license, Lord, allowable?’&#160;<a class="footnote-backref" href="#fnref:p411-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-3">
+<p>What, Sir, is this precedent-license ?’</p>
+<p>‘Is it allowable, Lord, to do a thing on the ground that, “ My preceptor (upagg/#4ya) has practised this; or my teacher (44ariya) has practised that?”’</p>
+<p>‘In some cases, Sir, this is allowable, and in some not [Skt.] *Vaggena. See our note on the ast PAfittiya, and Xullavagga V, 2, 1.&#160;<a class="footnote-backref" href="#fnref:p411-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-4">
+<p>That is, of course, according as the thing enjoined is, or is not, lawful. Ekaéso kappatt ti idam dhammikam ftinnam sandhiya vuttam, says Buddhaghosa._.&#160;<a class="footnote-backref" href="#fnref:p411-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p412-1">
+<p>That is, which is neither liquid nor solid: something apparently like buttermilk.&#160;<a class="footnote-backref" href="#fnref:p412-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p412-2">
+<p>It is a question constantly arising under the excise laws in India and Ceylon, whether the liquor in the case has become arrack, or is only arrack in the making, and unfermented. This last is called unfermented toddy.&#160;<a class="footnote-backref" href="#fnref:p412-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p413-1">
+<p>Conipare above, XII, 1, 9.&#160;<a class="footnote-backref" href="#fnref:p413-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p413-2">
+<p>On Dhamma-karaka, see our note at Xullavagga V, 13, 1.&#160;<a class="footnote-backref" href="#fnref:p413-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p415-1">
+<p>&gt; Literally, ‘I have the three robes,’&#160;<a class="footnote-backref" href="#fnref:p415-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p415-2">
+<p>Visativasso; that is, since his upasampada. where it arose.’&#160;<a class="footnote-backref" href="#fnref:p415-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p416-1">
+<p>Pandmesi. That is, permanently from attendance upon him. Compare Mahavagga I, 27, 2, where the word is used of the formal dismissal or turning away of a pupil.&#160;<a class="footnote-backref" href="#fnref:p416-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p416-2">
+<p>Garu-nissayam ganh&ima; on which Buddhaghosa has nothing, though the phrase does not occur elsewhere in the Khandhakas,&#160;<a class="footnote-backref" href="#fnref:p416-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p416-3">
+<p>Compare the 63rd Patittiya.</p>
+<p>pd2 one, by easiness of life : and that indeed, beloved one, is an easy life, (I mean) the continuing in love.’&#160;<a class="footnote-backref" href="#fnref:p416-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p417-1">
+<p>Literally; ‘had dwelt in the same Vibara with.’&#160;<a class="footnote-backref" href="#fnref:p417-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p418-1">
+<p>Mah&amp;purisa, On the subsequent history of which word, see Senart’s ‘Légende du Buddha,’ pp. 54, 107.&#160;<a class="footnote-backref" href="#fnref:p418-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p418-2">
+<p>Karahi, Compare ‘Book of the Great Decease,’ III, 533 Childers, p. 32.&#160;<a class="footnote-backref" href="#fnref:p418-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p418-3">
+<p>The text repeats XII, 1, 1.&#160;<a class="footnote-backref" href="#fnref:p418-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p419-1">
+<p>Compare above, [Skt.] 2.&#160;<a class="footnote-backref" href="#fnref:p419-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p420-1">
+<p>So above in Xullavagga IV, 14, 19, where the proceeding adopted in the subsequent sentences is laid down for use on such an occasion.&#160;<a class="footnote-backref" href="#fnref:p420-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p420-2">
+<p>Ubbahik&amp;ya, See the passage quoted in the last note.&#160;<a class="footnote-backref" href="#fnref:p420-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-1">
+<p>Asana-pafififpakavm, This office is not mentioned in the other Khandhakas. We should expect to find it at Xullavagga VI, 21,2. The reason of this is that it is no office of authority. The different referees would take their seats in the order of their seniority, and all that the &amp;sana-pafifi€paka would have to do would be to see that they were provided with everything they required (it was not much, chiefly mats or rugs to sit upon) in the hall or grove where they met&#160;<a class="footnote-backref" href="#fnref:p421-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-2">
+<p>Here, of course, consisting of the eight referees.&#160;<a class="footnote-backref" href="#fnref:p421-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-1">
+<p>PAhittiya XXXV.&#160;<a class="footnote-backref" href="#fnref:p423-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-2">
+<p>Samyutta must here be used for Khandhaka. The passage referred to is Mabivagga II (the Uposatha Khandhaka), 8, 3. ‘What, Sir, is this churn-license?’&#160;<a class="footnote-backref" href="#fnref:p423-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-1">
+<p>Vinaya-vatthu, Here used as a title, apparently of the Khandhakas, The passage referred to is in the Kampeyyaka Khandhaka (Mahfvagga IX, 3, 5)-&#160;<a class="footnote-backref" href="#fnref:p424-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-2">
+<p>See the note above on XII, 1, ro.&#160;<a class="footnote-backref" href="#fnref:p424-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p426-1">
+<p>That is, does the fact of its being unfringed make legal a mat or rug otherwise illegal by reason of its size? See above, XII, 1, ro.&#160;<a class="footnote-backref" href="#fnref:p426-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p426-2">
+<p>P&amp;kittiya [Skt.]&#160;<a class="footnote-backref" href="#fnref:p426-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p426-3">
+<p>The 18th Nissaggiya Pasittiya, «.&#160;<a class="footnote-backref" href="#fnref:p426-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p427-1">
+<p>It is clear from the word tvam &amp;vuso, that Sabbakmi is here addressing Revata.&#160;<a class="footnote-backref" href="#fnref:p427-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p427-2">
+<p>That is not only of the referees, but of all the Bhikkhus there at Vesilt.&#160;<a class="footnote-backref" href="#fnref:p427-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p427-3">
+<p>Bhikkhfinam safifiattiy&amp; See the use of this phrase at Koallavagga IV, 14, 26, and VII, 4,1, and our note on the latter of those two passages.&#160;<a class="footnote-backref" href="#fnref:p427-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p427-4">
+<p>Compare XI, 1, 15.&#160;<a class="footnote-backref" href="#fnref:p427-4" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="eleventh-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. ELEVENTH KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</div>
+</div>
+</a>
+<a href="note-on-the-bhanavaras.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTE ON THE BHANAVARAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTE ON THE BHANAVARAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

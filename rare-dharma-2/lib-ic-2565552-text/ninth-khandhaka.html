@@ -1,0 +1,718 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-ic-2565552-text/ninth-khandhaka.html">
+<link rel="prev" href="eighth-khandhaka.html">
+<link rel="next" href="tenth-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. NINTH KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-ninth-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. NINTH KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vinaya Texts (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-the-new-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THE NEW EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publisher-s-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER'S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahavagga.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MAHAVAGGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. NINTH KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ninth-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. NINTH KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-ninth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 NINTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kullavagga-first-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KULLAVAGGA. FIRST KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECOND KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-abhihatthum.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON ABHIHATTHUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-ninth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 NINTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-ninth-khandhaka">Chapter 5: NINTH KHANDHAKA<a class="headerlink" href="#chapter-5-ninth-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="51-ninth-khandhaka">5.1 NINTH KHANDHAKA<a class="headerlink" href="#51-ninth-khandhaka" title="Permanent link">&para;</a></h2>
+<p>(VALIDITY AND INVALIDITY OF FORMAL ACTS</p>
+<p>OF THE SAMGHA.)</p>
+<p>1. At that time the blessed Buddha dwelt at KampA, on the brink of the lotus-pond Gaggara. At that time there was in the country of Kasi (a village) called V4sabha-gama, There a Bhikkhu called Kassapa-gotta had his residence, who was bound (to that place) by the string (of the religious duties which he had to perform there*), and who exerted himself to the end that clever Bhikkhus from a distance might come to that place, and the clever Bhikkhus therein might live at ease, and that {religious life at) that residence might progress, advance, and reach a high state.</p>
+<p>Now at that time a number of Bhikkhus, making their pilgrimage in the country of K4si, came to Vasabha-gama. And the Bhikkhu Kassapa-gotta saw those Bhikkhus coming from afar; when he saw them, he prepared seats for them, brought water for the washing of their feet, a foot-stool, and a towel *. Then he-went forth to meet them, took their bowls and their robes, offered them (water) to drink, and provided a bath for them, and provided also rice-milk and food hard and soft.<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">1</a></sup><sup id="fnref:p269-2"><a class="footnote-ref" href="#fn:p269-2">2</a></sup></p>
+<p>Now those stranger Bhikkhus thought: ‘The resident Bhikkhu here, O friends, is indeed goodnatured; he provides a bath for us and provides also rice-milk, and food, hard and soft. What if we were to stay here, friends, at Vasabha-gama.’ Thus those stranger Bhikkhus stayed there at VAsabha-gama.</p>
+<p>2. Now the Bhikkhu Kassapa-gotta thought: ‘These stranger Bhikkhus are rested now from their travel-weariness ; they did not know their way here before, but now they know their way. It is troublesome indeed to be busy all one’s life for people uuc related to one’s self, and being asked! is disagreeable to men. What if I were to provide no longer rice-milk, and food, hard and soft (for those Bhikkhus).’ Thus he did not provide any more (for them) rice-milk, and food, hard and soft.</p>
+<p>Then those stranger Bhikkhus thought: ‘Formerly, friends, this resident Bhikkhu used to provide baths for us, and to provide also rice-milk, and food, hard and soft. But now he does not provide any more rice-milk, and food, hard and soft. This resident Bhikkhu, friends, is in anger with us now. Well, friends, let us pronounce expulsion against this resident Bhikkhu,’</p>
+<p>3. Then those stranger Bhikkhus assembled and said to the Bhikkhu Kassapa-gotta: ‘Formerly, friend, you used to provide baths for us and to provide also rice-milk, and food, hard and soft. But now you do not provide any more rice-milk, and food, hard and soft. You havé committed an<sup id="fnref:p270-1"><a class="footnote-ref" href="#fn:p270-1">3</a></sup> ‘ There is no offence, friends, for me to see.’ Then those stranger Bhikkhus pronounced expulsion against the Bhikkhu Kassapa-gotta for his refusal to see that (pretended) offence. Then the Bhikkhu Kassapa-gotta thought: ‘I do not know indeed whether this is an offence or not, and whether I have made myself guilty of an offence or not, and whether I have been expelled or not, and whether that sentence is lawful or unlawful, objectionable or unobjectionable, valid or invalid. What if I were to go to Kamp4 and to ask the Blessed Cne about this matter ?’ 4. And the Bhikkhu Kassapa-gotta put his resting-place in order, took up his alms-bowl and his robe, and went forth to Kamp4; and in due course he came to Kampa and to the place where the Blessed One was. Having approached him and respectfully saluted the Blessed One, he sat down near him. Now it is the custom of the blessed Buddhas to exchange greeting with incoming Bhikkhus. And the Blessed One said to the Bhikkhu Kassapa-gotta: ‘Is it all well with you, O Bhikkhu? Do you find your living? Have you made your journey without too much fatigue? And from what place do you come, O Bhikkhu?’ “It is all well, Lord; I find my living, Lord; I have made the journey, Lord, without too much fatigue.</p>
+<p>5 ‘There is in the country of K4si, Lord, (a village) called Vd4sabha-gama. There I had my residence, Lord, (&amp;c.1, down to:) Then those<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">4</a></sup> stranger Bhikkhus, Lord, pronounced against me expulsion for my refusal to see that offence. Then I thought, Lord: “I do not know indeed whether this is an offence or not, and whether I have made myself guilty of an offence or not, and whether I have been expelled or not, and whether that sentence is lawful or unlawful, objectionable or unobjectionable, valid or invalid. What if I were to go to Kampa and to ask the Blessed One about this matter.” Thus I have come here, Lord.’</p>
+<p>6. (Buddha replied) : ‘ This is no offence, O Bhikkhu; it is not an offence. You are innocent; you are not guilty of an offence. You are not expelled, and have not been expelled; the sentence by which you have been expelled is unlawful, objectionable, and invalid: Go, O Bhikkhu, and settle yourself again at Vasabha-g4ma,’</p>
+<p>The Bhikkhu Kassapa-gotta expressed his assent to the Blessed One (by saying), ‘Yes, Lord,’ rose from his seat, and having respectfully saluted the Blessed One and walked round him with his right side towards him, he went on his way to VAsabha-gama.</p>
+<p>7. Now those stranger Bhikkhus (at VAsabha-gama) were overcome by scruples and remorse: ‘It is all loss to us indeed, it is no gain to us; we will fare ill indeed, we will not fare well, in this that we have expelled that pure, guiltless Bhikkhu without any cause and reason. Well, friends, let us go to Kamp and let us confess there in the Blessed One’s presence our sin in its</p>
+<p>And those stranger Bhikkhus put their resting-places in order, took up their alms-bowls and their robes, and went forth to Kampa, and in due course they came to Kamp and to the place where the Blessed One was. Having approached him and respectfully saluted the Blessed One, they sat down near him. Now it is the custom of the blessed Buddhas (&amp;c.4, down to:) ‘It is all well, Lord; we find our living, Lord; we have made the journey, Lord, without too much fatigue. There is in the country of Kasi, Lord, (a village) called Vasabha-gama; from that place we come, Lord,’</p>
+<p>8. ‘So are you, O Bhikkhus, those who have expelled the resident Bhikkhu there?’</p>
+<p>‘We are, Lord.’</p>
+<p>‘For what cause, O Bhikkhus, and for what reason ?’</p>
+<p>‘ Without any cause and reason, Lord.’</p>
+<p>Then the Blessed One rebuked those Bhikkhus: ‘That is improper,O Bhikkhus, it is unbecoming, indecent, unworthy of Samazas, unallowable, and to be avoided. How can you, O fools, expel a pure and guiltless Bhikkhu, without any cause and reason? This will not do, O Bhikkhus, for converting the unconverted.’ Having thus rebuked them and delivered a religious discourse, he thus addressed the Bhikkhus: ‘Let no one, O Bhikkhus, expel a pure and. guiltless Bhikkhu without cause and reason. He who does, commits a dukka/a offence.’ g. Then those Bhikkhus rose from their seats, adjusted their upper robes so as to cover one<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">5</a></sup> shoulder, prostrated themselves, inclining their heads to the feet of the Blessed One, and said to the Blessed One: ‘ Transgression, O Lord, has overcome us like the foolish, like the erring, like the unhappy, in this that we have expelled a pure, guiltless Bhikkhu without any cause and reason. May, O Lord, the Blessed One accept (the confession of) our sin in its sinfulness, and we will refrain from it in future.’</p>
+<p>‘Truly, O Bhikkhus, transgression has overcome you like the foolish, like the erring, like the unhappy, in that you have expelled a pure, guiltless Bhikkhu without any cause and reason, But as you see, O Bhikkhus, your sin in its sinfulness, and duly make amends for it, we accept it from you. For this, O Bhikkhus, is called progress in the discipline of the noble one, if one sees his sin in its sinfulness, and duly makes amends for it, and refrains from it in future.’</p>
+<p>1. At that time the Bhikkhus of Xampa performed official acts in the following ways: they performed unlawful acts before an incomplete congregation; ' they performed unlawful acts before a complete congregation; they performed lawful acts before an incomplete congregation; they performed seemingly lawful acts before an incomplete congregation; they performed seemingly lawful acts before a complete congregation; a single Bhikkhu pronounced expulsion against a single one; a single Bhikkhu pronounced expulsion against two; a single Bhikkhu pronounced expulsion against a number of Bhikkhus; a single Bhikkhu pronounced expulsion against a Samgha; two Bhikkhus pronounced expulsion against a single one... . against two.... against a number of Bhikkhus.... against a Samgha; a number of Bhikkhus pronounced expulsion against a single one... . against two... . against another number... against a Samgha ; a Samyha pronounced expulsion against another Samgha’,</p>
+<p>2. Those Bhikkhus who were moderate, were annoyed, murmured, and became angry: ‘ How can the Bhikkhus of Xampé perform official acts in the following ways: perform unlawful acts before an incomplete congregation (&amp;c., down to:) how can a Samgha pronounce expulsion against another Samgha ?’ These Bhikkhus told this thing to the Blessed One. ‘Is it true, as they say, O Bhikkhus, that the Bhikkhus of Kampa4 perform official acts in the following ways, &amp;c. ?’ ‘It is true, Lord,’; Then the blessed Buddha rebuked those Bhikkhus: ‘It is improper, O Bhikkhus, what these foolish persons are doing ; it is unbecoming, indecent, unworthy of Samaaas, unallowable, and to be avoided. How can these foolish persons, O Bhikkhus, perform official acts in the following ways, &amp;c. This will not do, O Bhikkhus, for converting the unconverted.’ Having thus rebuked them and delivered a religious discourse, he thus addressed the Bhikkhus: 3. ‘If an official act, O Bhikkhus, is performed<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">6</a></sup> unlawfully by an incomplete congregation, it is no real act? and ought not to be performed. An official act performed unlawfully by a complete congregation is no real act and ought not to be performed (&amp;c., as in § 1, down to:). A seemingly lawful acc performed before a complete congregation is no real act and ought not to be performed. In ¢ase a single Bhikkhu pronounces expulsion against a single one,— this is no :eal act and ought not to be performed (&amp;c., down to:). In case a Samgha pronounces expulsion against another Samgha,—this is no real act and ought not to be performed.</p>
+<p>4. ‘There are, O Bhikkhus, four kinds of official acts (which a Samgha can'perform); an unlawful act performed by an incomplete congregation, an unlawful act performed by a complete congregation, a lawful act performed by an incomplete congregation, and a lawful act performed by a complete congregation.</p>
+<p>‘If, O Bhikkhus, an act is unlawful and performed by an incomplete congregation—such an act, O Bhikkhus, is objectionable and invalid on account of its unlawfulness and of the incompleteness (of the congregation). Such an act, O Bhikkhus, ought not to be performed, nor is such an act allowed by me.</p>
+<p>‘If, O Bhikkhus, an act is unlawful and performed by a complete congregation—such an act, O Bhikkhus, is objectionable and invalid on account of its unlawfulness. Such an act, &amp;c.</p>
+<p>‘If, O Bhikkhus, an act is lawful and performed by an incomplete congregation—such an act, O Bhikkhus, is objectionable and invalid on account of<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">7</a></sup> the incompleteness (of the Pongrereres) Such an act, &amp;c, ‘If, O Bhikkhus, an act is lawful and performed by a complete congregation—such an act, O Bhikkhus, is unobjectionable and valid on account of its lawfulness and of the completeness (of the congregation). Such an act, O Bhikkhus, ought to be performed, and such an act is allowed by me.</p>
+<p>‘ Therefore, O Bhikkhus, you ought to train yourselves thus: “ Lawful acts which are performed by complete congregations—such acts will we perform*.”</p>
+<p>1. At that time the A4#abbaggiya Bhikkhus performed official acts in the following ways: they petformed unlawful acts before an incomplete congregatior. (&amp;c., as in chap. 2, § 1, down to:) they performed seemingly lawful acts before a complete congregation; they performed acts without a #atti* and with the proclamation (of the kammavaéa*); they performed acts without a proclamation (of the kammavaéa) and with the #atti; they performed acts without a f#atti and without a proclamation (of the kammav4éa); they performed acts contrary to the Dhamma; they performed acts contrary to the Vinaya; they performed acts contrary to the doctrine of the Teacher; and they performed acts against which (the Bhikkhus present) protested, which were unlawful, objectionable, and invalid.</p>
+<p>Those Bhikkhus who were moderate, were annoyed,<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">8</a></sup><sup id="fnref:p277-2"><a class="footnote-ref" href="#fn:p277-2">9</a></sup> &amp;c. These Bhikkhus told this thing to the Blessed One.</p>
+<p>‘Is it true, as they say, QO Bhikkhus, that the Khabbaggiya Bhikkhus, &amp;c. ?’</p>
+<p>‘It is true, Lord, &amp;c.’</p>
+<p>Having thus rebuked them and delivered a religious discourse, he thus addressed the Bhikkhus:</p>
+<p>2. ‘If an official act, O Bhikkhus, is performed unlawfully by an incomplete congregation, it is no real act and ought not to be performed (&amp;c.', down to:). If an official act, O Bhikkhus, is performed against which (the Bhikkhus present) protest, which is unlawful, objectionable, and invalid, this is no real act sg ought not to be performed.</p>
+<p>‘There are, O Bhikkhus, six kinds of official a (which a Samgha can perform): an unlawful act, an act performed by an incomplete congregation, an act performed by a complete congregation, a seemingly lawful act performed by an incomplete congregation, a seemingly lawful act performed by a complete congregation, a lawful act performed by a complete congregation. ‘And which, O Bhikkhus, is an unlawful act? If one performs, O Bhikkhus, a #attidutiya act? with one “atti, and does not proclaim a kammav4Aa, such an act is unlawful. If one performs, O Bhikkhus, a #attidutiya act with two #attis and does not proclaim a kammav4#4.... with one kammavA&amp;A and does not propose a #atti:... with two<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">10</a></sup><sup id="fnref:p278-2"><a class="footnote-ref" href="#fn:p278-2">11</a></sup> kammavaAas and does not propose a “atti, such an act is unlawful.</p>
+<p>4. ‘Ifone performs, O Bhikkhus, a aattizatuttha act with one #atti and does not proclaim a kammava, such an act is unlawful. If one performs, O Bhikkhus, a #atti#atuttha act with two(.... three,.... four) #attis and does not proclaim a kammav44a, such an act is unlawful. If one performs, O Bhikkhus, a #attiéatuttha act with one kammavaéa (.... with two,.... three,.... four kammavadis) and does not propose a #atti, such an act is unlawful. Such acts, O Bhikkhus, are called unlawful acts.</p>
+<p>5. ‘And which, O Bhikkhus, is an act of an incomplete congregation ?</p>
+<p>‘If, O Bhikkhus, at a #attidutiya act not all Bhikkhus, as many as are entitled to vote, are present, if the £4anda! of those who have to declare their £4anda has not been conveyed (to the assembly), and if the Bhikkhus present protest, such an act is.performed by an incomplete congregation.</p>
+<p>‘If, O Bhikkhus, at a #attidutiya act as many Bhikkhus as are entitled to vote, are present, but if the £A4anda of those who have to declare their 44anda _ has not been conveyed (to the assembly), and if the Bhikkhus present protest, such an act is performed by an incomplete congregation,</p>
+<p>‘If, O Bhikkhus, at a #attidutiya act as many Bhikkhus as are entitled to vote, are present, if the khanda of those who have to declare their 4#anda has been conveyed, but if the Bhikkhus present protest, such an act is performed by an incomplete congregation.</p>
+<p>1 See II, 23.</p>
+<p>‘If, O Bhikkhus, at a #attiéatuttha act, &amp;c.?</p>
+<p>‘Such acts, O Bhikkhus, are called acts performed by incomplete congregations.</p>
+<p>6. ‘And which, O Bhikkhus, is an act of a complete congregation ?</p>
+<p>‘If, O Bhikkhus, at a #attidutiya act as many Bhikkhus as are entitled to vote, are present, if the &amp;handa of those who have to declare their £/anda has been conveyed (to the assembly), and if the Bhikkhus present do not protest, such an act is performed by a complete congregation.</p>
+<p>‘If, O Bhikkhus, at a #attizatuttha act (&amp;c., as in last section).</p>
+<p>‘Such acts, O Bhikkhus, are called acts performed by complete congregations.</p>
+<p>7. ‘And which, O Bhikkhus, is a seemingly lawful act performed by an incomplete congregation ? ‘If, O Bhikkhus, at a #attidutiya act the kammav4A44 is proclaimed first and the #atti is proposed afterwards, if not all Bhikkhus, as many as are entitled to vote, are present, &amp;c.* 8. ‘And which, O Bhikkhus, is a seemingly lawful act performed by a complete congregation ? ‘If, O Bhikkhus, at a #attidutiya act the kammava4Aa is proclaimed first and the #atti is proposed afterwards, ifas many Bhikkhus as are entitled<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">12</a></sup><sup id="fnref:p280-2"><a class="footnote-ref" href="#fn:p280-2">13</a></sup><sup id="fnref:p280-3"><a class="footnote-ref" href="#fn:p280-3">14</a></sup><sup id="fnref:p280-4"><a class="footnote-ref" href="#fn:p280-4">15</a></sup></p>
+<p>9. ‘And which, O Bhikkhus, is a lawful act performed by a complete congregation ?</p>
+<p>‘If, O Bhikkhus, at a #attidutiya act the #atti is proposed first and afterwards the act is performed with one kammavé4é&amp;a, if as many Bhikkhus as are entitled to vote, are present, if the £Aanda of those who have to declare their 44anda has been conveyed (to the assembly), and if the Bhikkhus present do not protest, such an act is lawful and performed by a complete congregation.</p>
+<p>‘If, O Bhikkhus, at a #atti#atuttha act the watti is proposed first and afterwards the act is performed with three kammavaéas, if as many Bhikkhus as are entitled to vote, &amp;c., such an act is lawful and performed by a complete congregation.’</p>
+<p>1. ‘There are five kinds of Samghas: the Bhikkhu Samgha consisting of four persons, the Bhikkhu Samgha consisting of five persons. . . . of ten persons, . . . of twenty persons... . of more than’twenty persons,</p>
+<p>‘In case, O Bhikkhus, the Bhikkhu Samgha consist of four persons, and acts lawfully, and is complete, it is entitled to perform all official acts except three acts, that is, the upasampada ordination, pavaraza, and abbhana*.</p>
+<p>‘In case, O Bhikkhus, the Bhikkhu Samgha consist of five persons, and acts lawfully, and is com-<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">16</a></sup> two acts, that is, the upasampada ordination in the central countries? and abbhana.</p>
+<p>‘In case, O Bhikkhus, the Bhikkhu Samgha consist of ten persons, and acts lawfully, and is complete, it is entitled to perform all official acts except one, namely, abbhana.</p>
+<p>‘In case, O Bhikkhus, the Bhikkhu Samgha consist of twenty persons, and acts lawfully, and is complete, it is entitled to perform all official acts.</p>
+<p>‘In case, O Bhikkhus, the Bhikkhu Samgha consist of more than twenty persons, and acts lawfully, and is complete, it is entitled to perform all official acts,</p>
+<p>2. ‘An official act, O Bhikkhus, which requires the presence of four persons, if performed by a congregation in which a Bhikkhunt is the fourth, is no real act, and ought not to be performed. An official act, O Bhikkhus, which requires the presence of four persons, if performed by a congregation in which a sikkham4néa is the fourth,. . . . in which asAmamera, &amp;c.*, is the fourth, .... in which a person belonging to another communion is the fourth, .... in which a person staying within a different boundary®* is the fourth, ... .in which a person poised in the air by supernatural power is<sup id="fnref:p282-1"><a class="footnote-ref" href="#fn:p282-1">17</a></sup><sup id="fnref:p282-2"><a class="footnote-ref" href="#fn:p282-2">18</a></sup><sup id="fnref:p282-3"><a class="footnote-ref" href="#fn:p282-3">19</a></sup> the fourth, . . . . in which a person against whom the Samgha institutes a proceeding is the fourth-is no real act and ought not to be performed,’</p>
+<p>End of the regulations about acts performed by four persons.</p>
+<p>3-5. ‘An official act, O Bhikkhus, which requires the presence of five (.... ten,.... twenty) persons, if performed by a congregation in which a Bhikkhunf, &amp;c.}, is the fifth (.... tenth, .... twentieth), is no real act and ought not to be performed,’</p>
+<p>End of the regulations about acts performed by five, (ten, twenty) persons.</p>
+<p>6. ‘If, O Bhikkhus, a congregation in which a person sentenced to the parivdsa discipline? is the fourth, institutes the proceedings of parivdsa, of milaya patikassan4, and of manatta, or ifacongregation in which such a person is the twentieth, confers abbh4na, this is no real act and ought not to be performed.</p>
+<p>‘If, O Bhikkhus, a congregation in which a person that ought to be sentenced to milaya pa/ikassana... . that ought to be sentenced to manatta .... that is subject to the manatta discipline....<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">20</a></sup><sup id="fnref:p283-2"><a class="footnote-ref" href="#fn:p283-2">21</a></sup> on whom the abbh4na sentence ought to be conferred’, institutes the proceedings of parivdAsa, of milaya pa¢ikassan4, and of m4natta, or if a congregation in which such a person is the twentieth, confers abbhAna, this is no real act and ought not to be performed.</p>
+<p>7. ‘Of some persons, O Bhikkhus, the protest? raised in the assembly is effectual, of some persons it is ineffectual. ‘And which are the persons, O Bhikkhus, whose protest raised in the assembly is ineffectual ?</p>
+<p>‘The protest, O Bhikkhus, raised in the assembly by a Bhikkhunt is ineffectual. The protest, O Bhikkhus, raised in the assembly by a sikkhamana (&amp;c.*, down to:) by a person against whomr the Samgha institutes a proceeding, is ineffectual. These are the persons, O Bhikkhus, whose protest raised in the assembly is ineffectual.</p>
+<p>8. ‘And which are the persons, O Bhikkhus, whose protest raised in the assembly is effectual ?</p>
+<p>‘The protest, O Bhikkhus, of a Bhikkhu who is healthy (in mind), who belongs to the same communion ‘, who stays within the same boundary *, even<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">22</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">23</a></sup><sup id="fnref:p284-3"><a class="footnote-ref" href="#fn:p284-3">24</a></sup><sup id="fnref:p284-4"><a class="footnote-ref" href="#fn:p284-4">25</a></sup><sup id="fnref:p284-5"><a class="footnote-ref" href="#fn:p284-5">26</a></sup> if he have committed a sin which brings about immediate punishment in hell,—if he give notice of his protest at the meeting,—is effectual. This is the person, O Bhikkhus, whose protest raised in the assembly is effectual.</p>
+<p>9. ‘There are, O Bhikkhus, two cases of expulsion? (pronounced against a person). If expulsion, O Bhikkhus, had not been pronounced (before) against a person, and the Samgha pronounces expulsion against him, there are some against whom such expulsion has been pronounced duly, and others against whom it has been pronounced unduly.</p>
+<p>‘And which is a person, O Bhikkhus, against whom, if expulsion had not been pronounced before, and the Samgha pronounces expulsion against him, expulsion has been pronounced unduly? In case, O Bhikkhus, there be a pure, guiltless Bhikkhu,— if the Samgha pronounces expulsion against him, expulsion has been pronounced unduly. This, O Bhikkhus, is called a person against whom, if expulsion had not been pronounced before, and the Samgha pronounces expulsion against him, expulsion has been pronounced unduly,</p>
+<p>‘And which is a person, O Bhikkhus, against whom, &amp;c., expulsion has been pronounced duly ? In case, O Bhikkhus, there be an ignorant, unlearned<sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">27</a></sup><sup id="fnref:p285-2"><a class="footnote-ref" href="#fn:p285-2">28</a></sup> associating himself with lay people,—if the Sasgha pronounces expulsion against him, expulsion has been pronounced duly. This, O Bhikkhus, is called a person, &amp;c.</p>
+<p>10. ‘‘rhere are, O Bhikkhus, two cases of restoration (of an expelled Bhikkhu). If restoration, U Bhikkhus, had not been granted before to a person, and the Samgha grants restoration to him, there are some to whom such restoration will have been granted duly, and others to whom it will have been unduly granted.</p>
+<p>‘And which is a person, O Bhikkhus, to whom, &amp;c., restoration has been granted unduly ? A eunuch, O Bhikkhus, to whom restoration had not been granted before, and whom the Samgha restores, has been restored unduly. A person who has furtively attached himself (to the Samgha), &amp;c.1, to whom restoration had not been granted before, and whom the Samgha restores, has been restored unduly. ‘This, O Bhikkhus, is called a person to whom, &amp;c., restoration has been granted unduly. These, O Bhikkhus, are called persons to whom, &amp;c., restoration has been granted duly.</p>
+<p>11. ‘And which is a person, O Bhikkhus, to whom, &amp;c., restoration has been granted duly?’ &amp;c.* End of the first Bhazavara, called the VAsabha-gama Bhasavara..<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">29</a></sup><sup id="fnref:p286-2"><a class="footnote-ref" href="#fn:p286-2">30</a></sup></p>
+<p>1. ‘In. case, O Bhikkhus, there be no offence which a Bhikkhu should see (or, acknowledge as committed by himself), and if the Samgha, or a number of Bhikkhus, or a single person reprove him (and say): “You have committed an offence, friend; do you see that offence ?”—and he replies: “There is no offence, friends, which I should see,” and the Samgha pronounces expulsion against him for his refusal to see that offence,—this is an ’unlawful act.</p>
+<p>‘In case, O Bhikkhus, there be no offence which a Bhikkhu should atone for, &amp;c.*</p>
+<p>‘In case, O Bhikkhus, there be no false doctrine which a Bhikkhu should renounce, &amp;c.*</p>
+<p>2. ‘In case, O Bhikkhus, there be no offence which a Bhikkhu should see, and there be no offence which he should atone for, and if the Samgha, or a number of Bhikkhus, or a single person reprove him (and say): “You have committed an offence, friend; do you see that offence? Atone for that offence,”—and he replies: “There is no offence, friends, which I should see; there is no offence,<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">31</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">32</a></sup> friends, which I should atone for,” and the Samgha pronounces expulsion against him for his refusal to see that offence, or for his refusal to atone for that offence,—this is an unlawful act.</p>
+<p>3-57.</p>
+<p>6—7. ‘In case, O Bhikkhus, there be an offence which a Bhikkhu should see, and if the Samgha, or a number of Bhikkhus, or a single person reprove him (and say): ‘You have committed an offence, friend; do you see that offence ?”—and he replies: “Yes, friends, I see it,’ and the Samgha pronounces expulsion against him for his (pretended) refusal to see that offence,—this is an unlawful act.</p>
+<p>‘In case, O Bhikkhus, there be an offence which a Bhikkhu should atone for, &amp;c.? 8-9. ‘In case, O Bhikkhus, there be an offence which a Bhikkhu should see, and if the Samgha, or a number of Bhikkhus, or a single person reprove him (and say): “You have committed an offence, friend; do you see that offence ?”—and he replies “ There is no offence, friends, which I should see,” and the Samgha pronounces expulsion against him<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">33</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">34</a></sup></p>
+<p>1, And the venerable Upali! went to the place where the Blessed One was. Having approached him and respectfully saluted the Blessed One, he sat down near him. Sitting near him the venerable Upali said to the Blessed One: ‘ Lord, if a complete congregation performs an act at which the presence (of the accused Bhikkhu) is required, in his absenceis this act. Lord, performed lawfully according to Dhamma and Vinaya ?’</p>
+<p>‘It is performed, Upéli, unlawfully against Dhamma and Vinaya.’</p>
+<p>2. ‘Lord, if a complete congregation performs an act at which (the accused Bhikkhu) ought to be called upon for an answer, without calling upon him for an answer—if it performs an act at which the confession (of the culprit) is required, without his confession—if it grants to a Bhikkhu to whom sativinaya? ought to be granted, an amf/Aavinaya*— if it proceeds against a Bhikkhu to whom amf/havinaya ought to be granted, with the tassapapiyyasikakamma‘*~if it proceeds against a Bhikkhu against whom the tassapdpiyyasikakamma ought<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">35</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">36</a></sup><sup id="fnref:p289-3"><a class="footnote-ref" href="#fn:p289-3">37</a></sup> to be instituted, with the tagganiyakamma1—if it proceeds against a Bhikkhu against whom the tagganiyakamma ought to be instituted, with the nissayakamma—if it proceeds against a Bhikkhu against whom the nissayakamma ought to be instituted, with the pabbaganiyakamma—if it proceeds against a Bhikkhu against whom the pabbaganiyakamma ought to be instituted, with the pa/is4raxiyakamma—if it proceeds against a Bhikkhu against whom the pa¢isAraxiyakamma ought to be instituted, with the ukkhepaniyakamma—if it sentences a Bhikkhu against whom the ukkhepaniyakamma ought to be instituted, to parivasa?— if it sentences a Bhikkhu who ought to be sentenced to parivdsa, to milaya pafikassand4—if it sentences a Bhikkhu who- ought to be sentenced to mfilaya pafikassana, to manatta—if it grants to a Bhikkhu who ought to be sentenced to manatta, the decree of abbhana—if it confers on a Bhikkhu to whom abbh4na ought to be granted, the upasampada ordination,—is this act, Lord, performed lawfully according to Dhamma and Vinaya ?’</p>
+<p>3. ‘It is performed, Upéali, unlawfully against Dhamma and Vinaya. Ifa complete congregation, Upali, performs an act at which the presence (of the accused Bhikkhu) is required, in his absence (&amp;c., down to:) confers on a Bhikkhu to whom abbhana ought to be granted, the upasampada ordination,—in such case, Upali, this act is performed unlawfully against Dhamma and Vinaya, and in<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">38</a></sup><sup id="fnref:p290-2"><a class="footnote-ref" href="#fn:p290-2">39</a></sup> 4. ‘Lord, if a complete congregation performs an act at which the presence (of the accused Bhikkhu) is required, in his presence (&amp;c., down to:) confers on a person, on whom the upasampada ordination ought to be conferred, the upasampada ordination,—is this act, Lord, performed lawfully according to Dhamma and Vinaya ?’</p>
+<p>‘It is performed, Upali, lawfully according to Dhamma and Vinaya. If a complete congreyation performs an act (&amp;c., down to:) the upasampada ordination,—in such case, U pili, this act is performed lawfully according to Dhamma and Vinaya, and in such case this Samgha does not trespass against the law.’</p>
+<p>5. ‘Lord, if a complete congregation grants to a Bhikkhu to whom sativinaya ought to be granted, an amfi/davinaya, and to a Bhikkhu to whom ami/Aavinaya ought to be granted, a sativinaya (&amp;c.', down to :) confers on a Bhikkhu to whom abbhana ought to be granted, the upasampada ordination, and grants to a person on whom the upasampada ordination ought to be conferred, the decree of abbhdna,—is this act, Lord, performed lawfully according to Dhamma and Vinaya?’</p>
+<p>6. ‘It is performed, Upéli, unlawfully against Dhamma and Vinaya. If a complete congregation grants to a Bhikkhu, &amp;c.,—in such case, U pili, this act is performed unlawfully against Dhamma and<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">40</a></sup> Vinaya, and in such case this Samgha trespasses against the law.’</p>
+<p>7. ‘Lord, if a complete congregation grants sativinaya to a Bhikkhu to whom sativinaya ought to be granted, and amii/Aavinaya to a Bhikkhu to whom ami/davinaya ought to be granted (&amp;c.?, down to:) grants abbhdna to a Bhikkhu to whom abbh4na ought to be granted, and confers the upasampada ordination on a person on whom the upasampada ordination ought to be conferred,—is this act, Lord, performed lawfully according to Dhamma and Vinaya ?’</p>
+<p>8. ‘It is performed, Upili, lawfully according to Dhamma and Vinaya (&amp;c., down to:) and in such case this Samgha does not trespass against the law.’</p>
+<p>9. And the Blessed One thus addressed the Bhikkhus: ‘If a complete congregation, O Bhikkhus, grants to a Bhikkhu to whom sativinaya ought to be granted, an amd/havinaya, in such case, O Bhikkhus, this act is performed unlawfully against Dhamma and Vinaya, and in such case this Samgha trespasses against the law. If a complete congregation, O Bhikkhus, institutes against a Bhikkhu to whom sativinaya ought to be granted, the tassapapiyyasikakamma (&amp;c.2, down to:) grants to a person on whom the<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">41</a></sup> upasampada ordination ought to be conferred, the decree of abbh4na,—in such case, O Bhikkhus, this act is performed unlawfully against Dhamma and Vinaya, and in such case this Samagha trespasses against the law.’</p>
+<p>End of the second Bhamavara, which contains the questions of Upiali.</p>
+<p>1. ‘In case, O Bhikkhus, a Bhikkhu be litigious, contentious, quarrelsome, disputatious, and constantly raise questions before the Samgha. And the other Bhikkhus say among each other: “ This Bhikkhu, friends, is indeed litigious, contentious, &amp;c.; well, let us proceed against him with the tagganiyakamma!,.” And they proceed against him with the tagganiyakamma unlawfully? with an incomplete congregation *, and he then goes from that district to another district. There the Bhikkhus say among each other: “Against this Bhikkhu, friends, the Samgha has proceeded with the tagganiyakamma unlawfully with an incomplete congregation; well, let us proceed against him with the tagganiyakamma,” And they proceed against him with the tagganiyakamma unlawfully with a complete congregation, and he then goes from that district again to another district. And there the Bhikkhus again say among each other (&amp;c.,<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">42</a></sup> down to:) and they proceed against him with the tagganiyakamma lawfully with an incomplete congregation .... seemingly lawfully* with an incomplete congregation... . seemingly lawfully with a complete congregation’,</p>
+<p>2-5. ‘In case, O Bhikkhus, a Bhikkhu be litigious, &amp;c.*</p>
+<p>6. ‘In case, O Bhikkhus, a Bhikkhu be ignorant, unlearned, a constant offender, unable to discern what is an offence‘, and lives in lay society, unduly associating himself with lay people. And the other Bhikkhus say among each other: “ This Bhikkhu, friends, is indeed ignorant, unlearned, &amp;c.; well, let us proceed against him with the nissayakamma‘,” and they proceed against him with the nissayakamma unlawfully with an incomplete congregation, &amp;c.°</p>
+<p>7. ‘In case, O Bhikkhus, a Bhikkhu leads a life hurtful/to the laity, and devoted to evil’. And the other Bhikkhus say among each other: “This<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">43</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">44</a></sup><sup id="fnref:p294-3"><a class="footnote-ref" href="#fn:p294-3">45</a></sup><sup id="fnref:p294-4"><a class="footnote-ref" href="#fn:p294-4">46</a></sup><sup id="fnref:p294-5"><a class="footnote-ref" href="#fn:p294-5">47</a></sup><sup id="fnref:p294-6"><a class="footnote-ref" href="#fn:p294-6">48</a></sup><sup id="fnref:p294-7"><a class="footnote-ref" href="#fn:p294-7">49</a></sup> Bhikkhu, friends, leads a life hurtful to the laity, and devoted to evil; well, let us proceed against him with the pabbaganiyakamma!,” &amp;c.*</p>
+<p>8. ‘In case, O Bhikkhus, a Bhikkhu abuses and reviles lay people. And the other Bhikkhus say among each other: “ This Bhikkhu, friends, abuses and reviles lay people; well, let us proceed against him with the pafisdraziyakamma,” &amp;c,?</p>
+<p>9-11. ‘In case, O Bhikkhus, a Bhikkhu, having committed an offence, refuses to see that offence (committed by himself)*, And the other Bhikkhus say among each other: “This Bhikkhu, friends, has committed an offence and -refuses to see that offence; well, let us pronounce expulsion against him for his refusal to see that offence®,” &amp;c,*</p>
+<p>12-13. ‘In case, O Bhikkhus, a Bhikkhu, against whom the Samgha has proceeded with the tagganiyakamma, behaves himself properly, lives modestly, aspires to get clear of his penance, and asks for the revocation of the tagganiyakamma sentence, And the other Bhikkhus say among each other; “This Bhikkhu, friends, against whom the Samgha has proceeded with the tagganiyakamma, in truth behaves himself properly; he lives modestly, &amp;c.; well, let us revoke the tagganiyakamma sentence pronounced against him.” And they revoke the tagganiyakamma sentence<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">50</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">51</a></sup><sup id="fnref:p295-3"><a class="footnote-ref" href="#fn:p295-3">52</a></sup> pronounced against him unlawfully with an incomplete congregation. And he then goes from that district to another district. There the Bhikkhus say among each other; “The tagganiyakamma sentence, friends, pronounced against this Bhikkhu has been revoked by the Samgha unlawfully with an incomplete congregation,” &amp;c.!</p>
+<p>14. ‘In case, O Bhikkhus, a Bhikkhu against whom the Samgha has proceeded with the nissayakamma.... with the pabbaganiyakamma</p>
+<p>. with the pafisdramiyakamma.... against whom the Samgha has pronounced expulsion for his refusal to see an offence .... for his refusal to atone for an offence .... for his refusal to renounce a false doctrine, behaves himself properly, &amp;c.*</p>
+<p>15. ‘In case, O Bhikkhus, a Bhikkhu be litigious, contentious, quarrelsome, disputatious, and constantly raise questions before the Samgha. And the other Bhikkhus say among each other: “This Bhikkhu, friends, is indeed litigious, contentious, &amp;c.; well, let us proceed against him with the tagganiyakamma.” And they proceed against him with the tagganiyakamma, unlawfully with an incomplete congregation. -Now among the Samgha residing in thet district a contention is raised whether this is an act performed unlawfully with an incomplete congregation, or an act performed unlawfully with a complete congregation, or an act performed lawfully with an incomplete<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">53</a></sup> congregation, or an act performed seemingly lawfully with an incomplete congregation, or an act performed seemingly lawfully with a complete congregation, or an act not performed, badly performed, to be performed again. In this case, O Bhikkhus, the Bhikkhus who say: “It is an act performed unlawfully with an incomplete congregation”—and the Bhikkhus who say: “ It is an act not performed, badly performed, to be performed again” — these Bhikkhus are right herein.</p>
+<p>16. ‘In case, O Bhikkhus, a Bhikkhu be litigious (&amp;c., as in § 15, down to;) and they proceed against him with the tagganiyakamma unlawfully with a complete congregation .. . . lawfully with an incomplete congregation... . seemingly lawfully with an incomplete congregation.... seemingly lawfully with a complete congregation. Now among the Samgha residing in that district (&amp;c., as in § 15).</p>
+<p>17-20. ‘In case, O Bhikkhus, a Bhikkhu be ignorant, unlearned,’ &amp;c.*</p>
+<p>End of the ninth Khandhaka, which treats of the events in Kampé.<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">54</a></sup></p>
+<p><em>Scan pages 269–297 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vinaya_Texts:_The_Mahâvagga,_V-X._The_Kullavagg.../nid=2565552">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p269-1">
+<p>Tanti-baddhia, Buddhaghosa says, Tanti-baddho ’ti tasmim fivise katabbatd-tanti-pafbaddho.&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-2">
+<p>See our note at I, 6, #1. offence, friend ; do you see that offence&#160;<a class="footnote-backref" href="#fnref:p269-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-1">
+<p>As he was obliged to ask the people of Vasabha-gama for what the stranger Bhikkhus wanted.</p>
+<p>[17] s&#160;<a class="footnote-backref" href="#fnref:p270-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>See [Skt.] 1-3. Instead of ‘the Bhikkhu Kassapa-gotta’ the sinfulness,’ pronoun of the first person is to be read; and the appellation ‘Lord,’ addressed to Buddha, is inserted several times.&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>See [Skt.] 4. The alterations to be made (‘those Bhikkhus’ instead of the Bhikkhu Kassapa-gotta,’ &amp;c.) are obvious.&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>? The cases of a Samgha’s expelling a single Bhikkhu, or two Bhikkhus, or a number of Bhikkhus, are omitted, because such proceedings are lawful.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>Le tis null and void.&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>A similar injunction is found at the close of chapter II, r4.&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-2">
+<p>See I, 28, &amp;.&#160;<a class="footnote-backref" href="#fnref:p277-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>Here the different categories of forbidden acts are enumerated one after the other, as in [Skt.] 1.&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-2">
+<p>About fiatti, kammavaA4, fattidutiya, and fiattizatuttha acts, see our note at I, 28,3. ‘Proposing a fiatti’ and ‘ proclaiming a kammav&amp;sa’ mean proposing a motion and putting a resolution to the assembled brethren.&#160;<a class="footnote-backref" href="#fnref:p278-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>to vote, are present, &amp;c.*&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-2">
+<p>The identical three cases given before with regard to the fattidutiya act are repeated here.&#160;<a class="footnote-backref" href="#fnref:p280-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-3">
+<p>The six cases given in this paragraph, of which three refer to fattidutiya acts and three to. fiattiéatuttha acts, differ from those specified in [Skt.] 5 only by the statement added in each of these cases regarding the inverted order of fiatti and kammav4éa.&#160;<a class="footnote-backref" href="#fnref:p280-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-4">
+<p>This paragraph stands precisely in the same relation to [Skt.] 6 in which the preceding one stands to [Skt.] 5. ‘plete, it is entitled to- perform all official acts except&#160;<a class="footnote-backref" href="#fnref:p280-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>See Hullavagga III, 2 seq.&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-1">
+<p>As regards the exceptional regulations referring to the upasampada ordination in the bordering countries, see above, V, 13, 12.&#160;<a class="footnote-backref" href="#fnref:p282-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-2">
+<p>Here follows the very frequent enumeration given, for instance, at II, 36, [Skt.] 1-4.&#160;<a class="footnote-backref" href="#fnref:p282-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-3">
+<p>Generally speaking, the two categories of ‘ persons belonging to another communion,’ and ‘persons staying within another boundary,’ can be -considered as coincident. In ‘certain cases, however, they could be distinguished ; see X, 1, [Skt.] 9, 10.&#160;<a class="footnote-backref" href="#fnref:p282-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>Here the enumeration of [Skt.] 2 is repeated.&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-2">
+<p>See about pariv4sa, and the other Samghakammas referred to in this paragraph, the details given in the second book of the Kullavagga..&#160;<a class="footnote-backref" href="#fnref:p283-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>But has not yet been conferred. An abbhita Bhikkhu is considered as fully rehabilitated.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>Against official acts which the Samgha is performing.&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-3">
+<p>This list of persons who cannot protest against official acts of the Samgha differs from that given in [Skt.] 2 or at II, 36, [Skt.] 1-4, only by three categories being here added after ‘a person guilty of an extreme offence’ (antimavatthum agghapannaka)., These categories are the following: ‘a madman,’ ‘a person whose mind is unhinged,’ ‘a person who suffers (bodily) pain.’ See II, 22, 3, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p284-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-4">
+<p>That is, the Samgha which is going to perform the act in question.&#160;<a class="footnote-backref" href="#fnref:p284-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-5">
+<p>See the note at [Skt.] 2. Bhikkhu, a constant offender, who is unable to discern what is an offence*, who lives in lay society, unduly&#160;<a class="footnote-backref" href="#fnref:p284-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>Compare the rules regarding the pabb4ganiyakamma, Xullavagga I, 13 seq., and our note at I, 79; 1.&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-2">
+<p>Anapadana. Buddhaghosa: ‘Anapad4no’t apafina- (read apadina-) virahito, apadinam vutéati paritéhedo. 4&amp;patti-parit- Aheda-virahito ‘ti attho.’ Probably the word must not be derived from the root d&amp;, ‘to give,’ but from da, ‘to cut.’&#160;<a class="footnote-backref" href="#fnref:p285-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>See the list of persons given at II, 36, 3.&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-2">
+<p>The formality and the repetitions are the same here as in [Skt.] ro, and need not be repeated. The list of persons whose restoration is stated to be valid is the same as at I, 71, 1.</p>
+<p>(17) It&#160;<a class="footnote-backref" href="#fnref:p286-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>The ukkhepaniyakamma 4pattiyd appa/inissagge (expulsion for a Bhikkhu’s refusal to atone for an offence) is spoken of here exactly in the same terms as those in which the ukkhepaniyakamma Apattiya adassane (expulsion for a Bhikkhu’s refusal to see an offence) is spoken of in the preceding clause. The brethren say to the pretended offender, ‘You have committed an offence, friend; atone for that offence’—which he refuses to do.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>As above; the Bhikkhus institute the ukkhepaniyakamma papikdya diAiy&amp; appasinissagge (expulsion for a Bhikkhu’s refusal to renounce a false doctrine), for his refusal to see that offence,—this is a lawful act&#36;,’ As in [Skt.] 2, the first and second of the three cases given in [Skt.] 1 are combined, so follow now combinations of the first and third, the second and third, and of the first, second, an‘ third cases respectively.&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>Here follow again the cases of the ukkhepaniyakamma 4pattiyA appafinissagge and p&amp;pikdya di//hiya appasinissagge, and the combinations of the three cases as above.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>Here follow the two other cases, together with the combinations of the three, exactly as above.&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>That the redactors of this Piaka have chosen Upéli here and at X, 6, Kullavagga IT. 2, 7, to question the Blessed One about the Vinaya regulations, stands evidently in connection with the tradition ascribing to Upali an especial authority regarding the rules of ne Order and styling him, as is said in the Dipavamsa (IV, 3, 5; V, 4,9) agganikkhittaka, ie. original depositary, of the Vinava tradition See our Introduction, p. xii seq.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>See Kullavagga IV, 4, ro. * See Xullavagga IV, 5.&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-3">
+<p>See Lullavagga IV, 11. such case this Samgha trespasses against the law.’&#160;<a class="footnote-backref" href="#fnref:p289-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>This Samghakamma and the following ones are explained in Kullavagga I, 1 seq.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-2">
+<p>For this term and the next ones, see Xullavagga III, 1-7.&#160;<a class="footnote-backref" href="#fnref:p290-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>The Samghakammas enumerated in [Skt.] 2, beginning with sativinaya, are arranged here in pairs, in direct and reverse order, in this way: sativinaya and am@/Aavinaya, am@/favinaya and sativinaya; then amf/havinaya and tassapfpiyyasikakamma, tassapipiyyasikakamma and am@/Aavinaya, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>The same dyads as in [Skt.] 5. ? In this paragraph all possible combinations of two different Samghakammas are formed in this way: first, sativinaya is combined with amf/Aavinaya and all the rest, down to upasampada; then am@/Aavinaya with all terms from tassapfpiyyasika down to sativinaya, and so on; the whole series ends thus with the combinations of upasampad‘raha with all terms from sativinaya down to abbhana.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>See Kullavagga I, 1-8. * See above, chap. 3, [Skt.] 3 seq. _ . * See above, chap. 3, [Skt.] 5.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>See above, chap. 3, [Skt.] 7.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>See above, chap. 3, [Skt.] 8.&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-3">
+<p>Asin [Skt.] but with a different arrangement of the five categories on which this exposition is based: unlawfully with an incomplete congregation, unlawfully with a complete congregation, lawfully with an incomplete congregation, seemingly lawfully with an incomplete congregation, seemirgly lawfully with a complete congregation, In [Skt.] 1x these categories are arranged in their natural order; in [Skt.] 2 the second is placed at the head, then follow the third, fourth, fifth, and finally the first; in [Skt.] 3 the exposition likewise begins with the third and ends with the second, &amp;c. This arrangement is called’‘a wheel’ (Aakka).&#160;<a class="footnote-backref" href="#fnref:p294-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-4">
+<p>See the note at chap. 4, [Skt.] 9.&#160;<a class="footnote-backref" href="#fnref:p294-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-5">
+<p>See Xullavagga I, 9-12.&#160;<a class="footnote-backref" href="#fnref:p294-5" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-6">
+<p>The same five cases and the same Aakka as in [Skt.] 1-5.&#160;<a class="footnote-backref" href="#fnref:p294-6" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-7">
+<p>See the 13th Samghfdisesa Rule.&#160;<a class="footnote-backref" href="#fnref:p294-7" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>See Kullavagga I, 13-17. [Skt.] As in [Skt.] 1-5 or in [Skt.] 6.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>RKullavagga I, 18-24. [Skt.] A Bhikkhu, having committed an offence, refuses to atone for that offence. [Skt.] 11: A Bhikkhu refuses to renounce a false doctrine.&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-3">
+<p>[Skt.] xo: For his refusal to atone for that offence. [Skt.] 11: For his refusal to renounce that false doctrine.&#160;<a class="footnote-backref" href="#fnref:p295-3" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>The analogous five cases with the 4akka development as in _ [Skt.] As in [Skt.] 12, 13.&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>The text treats here in [Skt.] 17,18 of the nissayakamma (see [Skt.] 6) and of the Samghakammas down to the expulsion for a Bhikkhu’s refusal to renounce a false doctrine (see [Skt.] 7-11) in the same manner as the tagganiyakamma is spoken of in [Skt.] 15,16. Then follows [Skt.] 19, 20) an exactly analogous exposition about the revocation of these Samghakammas, which stands in the same relation to [Skt.] 15-18 in which [Skt.] 12-14 stand to [Skt.] 1-11.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="eighth-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. EIGHTH KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. EIGHTH KHANDHAKA
+</div>
+</div>
+</a>
+<a href="tenth-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. TENTH KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. TENTH KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
