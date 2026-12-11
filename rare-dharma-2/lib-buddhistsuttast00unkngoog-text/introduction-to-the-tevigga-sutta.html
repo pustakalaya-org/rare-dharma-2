@@ -1,0 +1,547 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma-2/rare-dharma-2/lib-buddhistsuttast00unkngoog-text/introduction-to-the-tevigga-sutta.html">
+<link rel="prev" href="the-foundation-of-the-dhamma-kakka-ppavattana-sutta.html">
+<link rel="next" href="on-knowledge-of-the-vedas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f883967b79"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION TO THE TEVIGGA SUTTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#tevigga-suttanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhist Suttas (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction-to-the-buddhist-suttas.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION TO THE BUDDHIST SUTTAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-book-of-the-great-decease.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE BOOK OF THE GREAT DECEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-book-of-the-great-decease.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE BOOK OF THE GREAT DECEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-foundation-of-kingdom-of-righteousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE FOUNDATION OF KINGDOM OF RIGHTEOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foundation-of-the-dhamma-kakka-ppavattana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE FOUNDATION OF THE DHAMMA-KAKKA-PPAVATTANA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-to-the-tevigga-sutta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#tevigga-suttanta" class="md-nav__link">
+<span class="md-ellipsis">
+TEVIGGA-SUTTANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction-to-the-tevigga-sutta_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-knowledge-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ON KNOWLEDGE OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="akankheyya-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. AKANKHEYYA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-akankheyya-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE AKANKHEYYA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-barrenness-and-bondage.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE BARRENNESS AND BONDAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MAHA-SUDASSANA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE MAHA-SUDASSANA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-king-of-glory-maha-sudassana-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE GREAT KING OF GLORY MAHA-SUDASSANA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sabbasava-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SABBASAVA-SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-sabbasava-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE SABBASAVA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="all-the-asavas.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ALL THE ASAVAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-et-corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA ET CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#tevigga-suttanta" class="md-nav__link">
+<span class="md-ellipsis">
+TEVIGGA-SUTTANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction-to-the-tevigga-sutta_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE TEVIGGA SUTTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-to-the-tevigga-sutta">INTRODUCTION TO THE TEVIGGA SUTTA<a class="headerlink" href="#introduction-to-the-tevigga-sutta" title="Permanent link">&para;</a></h1>
+<h2 id="tevigga-suttanta">TEVIGGA-SUTTANTA<a class="headerlink" href="#tevigga-suttanta" title="Permanent link">&para;</a></h2>
+<p>THE TEVIGGA SUTTA. Tuis is the twelfth and last Sutta in the first division</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0210.jpg" alt="Page 210 of the scan: a picture, a plate or a page with little text." loading="lazy" width="601" height="939">
+<figcaption><strong>Scan page 210.</strong> Page 210 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0211.jpg" alt="Page 211 of the scan: a picture, a plate or a page with little text." loading="lazy" width="601" height="939">
+<figcaption><strong>Scan page 211.</strong> Page 211 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 210–211 of the <a href="https://archive.org/details/buddhistsuttast00unkngoog">original scan</a>.</em></p>
+<h2 id="introduction-to-the-tevigga-sutta_1">INTRODUCTION TO THE TEVIGGA SUTTA<a class="headerlink" href="#introduction-to-the-tevigga-sutta_1" title="Permanent link">&para;</a></h2>
+<p>of the Digha Nik4ya, which is called the Silakkhandha Vaggo, because the whole of its twelve Dialogues deal, from one point of view or another, with Sila, or Right Conduct. There is another Sutta sometimes called by the same name, No. 21 in the Middle Fifty of the Magghima Nik4ya but it has nothing, except the name, in common with the present. It is called Tevigga Sutta merely because Gotama is there described by the complimentary title of Tevigga, ‘Wise in the Vedas;’ and its full name is the Tevigga-vakkhagotta-sutta 1. I have made the present translation from a text constituted from three MSS..—my own MS. of the Digha Nik4ya, referred to as D; the Turnour MS. of the same in the Indian Office, referred to as T; both in Sinhalese characters: and the Phayre MS. in the same place, in Burmese characters, referred to as P. In this book we have Right Conduct used as a sort of argumentum ad hominem for the conversion of two earnest young Brahmans. They ask which is the true path to a state of union (in the next birth) with God. After arguing, in a kind of Socratic dialogue, that on their own showing, on the<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">1</a></sup> basis of facts they themselves admitted, the Brahmans could have no real knowledge of their God, Gotama maintains that union with a God whom they admitted to be pure and holy must be unattainable by men impure and sinful and self-righteous, however great their knowledge of the Vedas. And he then lays down, not without occasional beauty of language, that system of Right Conduct, which must be the only direct way to a real union with God. One would think perhaps that such a Sutta might be adapted, without very great difficulty, for use as a missionary tract, so closely does it remind us of the argument of many a sermon on the text, ‘Except your righteousness shall exceed the righteousness of the Scribes and Pharisees, ye shall in no wise enter the kingdom of heaven!’ And it is true that the Teviggd—the men of special knowledge in the three Vedas—correspond exactly in most essential particulars with the Scribes and Pharisees of the New - Testament. They were the official preservers by repeating, as the Scribes were by copying, the sacred books; and they were the recognised interpreters, and the sole custodians of the traditional interpretation—which too often explained away the real meaning—of those books. It follows that as the law in both cases was included in the sacred books, it was they who, in both cases, were the real lawgivers, and practically the only lawyers. And as almost all learning was confined to, or in close connection with the sacred books, the Tevigg4 were the chief Pandits, as the Scribes were the ‘Doctors of the Law.’ Like the Pharisees, too, the Brahmans laid claim to peculiar sanctity ; and many of them in the pride of their. education, their birth, and their wealth, looked down with self-righteous scorn on the masses of the people. And while, on the other hand, the Brahmans further resem- - bled the Scribes and Pharisees in that many of them were justly deserving of the respect in which they were held; it is only the undeserving who, in both cases, are intended to be condemned. But whatever interpretation of the ‘kingdom of heaven’ the reader may adopt, it must be very different from anything the Sutta can mean by ‘a state of union with Brahma.’ It is not easy to say what opinion is really imputed to the young Brahmans before their conversion. It is probably meant that they were seeking a way by which their Self should become identified, after death, with Brahman; a way by which they could escape from the immortality of transmigration, from existence altogether as separate individuals’. And in holding out a hope of union with Brahma as a result of the practice of universal love ?, the Buddha is most probably intended to mean ‘a union with Brahm4’ in the Buddhist sensethat is to say, a temporary companionship as a separate being with the Buddhist Brahm4, to be enjoyed by a new individual not consciously identical with its pre-decessor. It is just possible that the argumentum ad hominem should be extended to this part of the Sutta; and that the statement in III, 1 should be taken to mean, ‘This (universal love) is the only way to that kind of union with your own Brahma which you desire.’ But such a yielding to heretical opinion at the close of his own exposition of the truth would scarcely be imputed to a Buddha. Just as during the time of the early Christians, in the way which Archbishop Trench has so instructively pointed out, it was not men only who received a new birth and a new baptism, but old words and terms of common use were also infused with a new spirit; so the Indian reformer, while clothing his new system in the current phraseology, infused a different and in many cases a higher meaning into the old expressions, Thus, for instance, Tevigga (Sanskrit Traividya) meant either knowledge of the Three Vedas, or as an adjective, a Brahman possessed of that knowledge; and then, as a noun of multitude, such an assembly of those Brahmans<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">2</a></sup><sup id="fnref:p214-2"><a class="footnote-ref" href="#fn:p214-2">3</a></sup> as is described in the first sections of our Sutta. As there were many Brahmans who had not that knowledge, the word naturally came to imply a person worthy of the respect due to special learning, and was used as a complimentary title, not very different from our Doctor. It is preserved as an epithet of Arahats inthe Buddhist writings, but as meaning one possessed of the knowledge of a fundamental threefold doctrine of Buddhism, the doctrine of the impermanency, the inherent pain, and the absence of any abiding principle (any Self) in the confections or component things'. That is to say, the knowledge of the Vedas was replaced by a knowledge. of the real character of the deceptive and evanescent phenomena by which we are encircled, and of which we form a part. So also with regard to Brahma. The name was retained, but the idea was entirely changed. The course of religious belief had passed among the Indian section of the Aryan tribes through the usual stages of animism and polytheism to a kind of pantheism peculiar to India, in which Brahman was held to be a first cause, the highest self, emotionless, infinite, absolute. As the Buddhist system was constructed without any use of the previous idea of a separate soul, or self, or ghost, or spirit, supposed to exist inside the human body, this woven chain of previous speculation had as little importance for it as theological discussions have for positivism. But Buddhism fell into what to the positivist would be the unpardonable sinperhaps: inevitable at the time and place of its youth—of continuing to express a belief in the external spirits, big and little, of the then Hindu pantheon. They were preserved very much in the previous order of precedence, and were all—except Mara, the Evil One, and his personal following, and a few others—supposed to be passably good Buddhists. They were not feared any more; they were patronized as a kind of fairies, usually beneficent,<sup id="fnref:p215-1"><a class="footnote-ref" href="#fn:p215-1">4</a></sup> though always more or less foolish and ignorant. They were of course not worshipped any more, for they were much less worthy of reverence than any wise and good man. And they were not eternal,—all of them, even the very best or highest, being liable, like all things and all other creatures, to dissolution. If they had behaved well they were then reborn under happy outward conditions, and might even look forward to being some day born as men, so that they could attain to the supreme goal of the Buddhist faith, to that bliss which passeth not away,— the Nirvaaa of a perfect life in Arahatship. The duty of a Buddhist who had entered the Noble Path towards these light and airy shapes—for to such vain things had the great gods fallen—was the same as his duty towards every fellow creature; pity for his ignorance, sympathy with his weakness, equanimity (the absence of fear or malice, or the sense of any differing or opposing interest), and the constant feeling of a deep and lasting love, all pervading, grown great, and beyond measure. No exception was made in the case of Brahma. He, like every other creature that had life, was evanescent, was bound by the chain of existence, the result of ignorance, and could only find salvation by walking along the Noble Eightfold Path. It must be remembered that the Brahma of modern times, the God of the ardent theism of some of the best of the later Hindus, had not then come into existence: that conception was one effect of the influence of Mohammadan and Christian thought upon Hindu minds. And it would be useless to conjecture how the Buddhist theory might have been modified by contact with that ideal. While regarded however as essentially of the same class as all other external spirits, Brahma was still regarded as a superior spirit, as a very devout Buddhist, and as a kind of king among the angels. The Brahma of this world system, who was living in Gotama’s time, and who is living now, acquired his present exalted position from his virtue in a previous birth as a Bhikkhu named Sahaka in the time when Kassapa Buddha’s religion flourished upon earth’, According to the author of the Gataka commentary, he assisted at the future Buddha’s birth?; and twice afterwards he rendered service to the Bodisat just before the great conflict with Mara’. And when after the victory the Blessed One hesitated whether it would be of any use to tell to others the truth he had found, it was Brahma who appeared and besought him to proclaim the truth*. Brahma Sahampati was the first to give utterance to the universal sorrow which followed on the death of the Buddha®; and at a critical period in the later history of the Buddhist church he is represented to have descended from heaven, and to have appeared to the Thera Sa/ha, to confirm his wavering faith °% These instances will show the high character ascribed to the Brahma of the world system in which we live; and in each of the infinite world systems which are scattered through space there is supposed to be a like finite, temporary, virtuous Brahma sitting as king over the most exalted of the angel hosts. It must be evident that it follows, without the possibility of question, that the early Buddhists cannot with any accuracy be described as ‘ monotheists,’ and it is much to be regretted that even cultured and scholarly writers still speak of them as such, and can suggest that the independent monotheism of the later Jews can be paralleled by a supposed monotheism among the Buddhists’. And even if the idea of Brahm4 were at all the same as the idea of God, a union with this Brahm&amp; would mean a merely temporary life as an angel in the Brahma heaven —such a life as is represented below to have been the result of the noble life and noble thoughts of the Great King<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">5</a></sup><sup id="fnref:p217-2"><a class="footnote-ref" href="#fn:p217-2">6</a></sup><sup id="fnref:p217-3"><a class="footnote-ref" href="#fn:p217-3">7</a></sup><sup id="fnref:p217-4"><a class="footnote-ref" href="#fn:p217-4">8</a></sup><sup id="fnref:p217-5"><a class="footnote-ref" href="#fn:p217-5">9</a></sup><sup id="fnref:p217-6"><a class="footnote-ref" href="#fn:p217-6">10</a></sup> of Glory. But this was not the supreme goal of the Buddhist faith; and the angel, though the same person as the king, from the Buddhist point of view (as resulting from, and carrying on, the same Karma), would be a different person from the king, according to the Christian point of view; for there is no mention of the passage of a soul from the earth to heaven, no conscious identity, no continuing memory. We may draw, from the above, two conclusions, Firstly, that the use of a word in Sanskrit authors is but very little guide to the meaning of the corresponding word in the P4li Buddhist scriptures whenever the word has reference to an idea of a religious character. And, secondly, that very little reliance can be placed, without careful investigation, on a resemblance—however close at first sight— between a passage in the P4li Pisakas and a passage in the New Testament. It is true that many passages in these two literatures can be easily shown to have a similar tendency. But when some writers on the basis of such similarities proceed to argue that there must have been some historical connection between the two, and that the New Testament, as the later, must be the borrower, I venture to think that they are wrong. There does not seem to me to be the slightest evidence of any historical connection between them; and whenever the resemblance is a real one—and it often turns out to be really least when it first seems to be greatest, and really greatest when it first seems least—it is due, not to any borrowing on the one side or on the other, but solely to the similarity of the conditions under which the two movements grew. This does not of course apply to the later literature of the two religions; and it ought not to detract from the very great value and interest of the parallels which may be adduced from the earlier books. If we wish to understand what it was that gave such life and force to the stupendous movement which is called Buddhism, we cannot refrain from comparing it—not only in the points in which it agrees with it, but also in the points in which it differs from it—with our own faith. I trust I have not been wrong in making use occasionally of this method, though the absence of any historical connection between the New Testament and the Pali Pisakas has always seemed to me so clear, that it would be unnecessary to mention it. But when a reviewer who has been kind enough to appreciate, I am afraid too highly, what he calls my ‘service in giving, for the first time, a thoroughly human, acceptable, and coherent’ account of the ‘life of Buddha,’ and of the ‘simple groundwork of his religion’ has gone on to conclude that the parallels I had thus adduced are ‘an unanswerable indication of the obligations of the New Testament to Buddhism,’ I must ask to be allowed to enter a protest against an inference which seems to me to be against the rules of sound historical criticism.</p>
+<p>VEDAS.</p>
+<p>TEVIGGA-SUTTA.</p>
+<p>Cuapter I, 1. This have I heard. At one time when the Blessed One was journeying through Kosala with a great company of the brethren, with about five</p>
+<p><em>Scan pages 212–219 of the <a href="https://archive.org/details/buddhistsuttast00unkngoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p212-1">
+<p>It may be noted, in passing, that the substance of it recurs as the Vakkhagotta Samyutta in the Samyutta Nikdya.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>Compare Professor Max Miiller’s Preface to the Sacred Books of the East, vol. i. p. xxx.&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-2">
+<p>See Chapter [Skt.] 1, 2.</p>
+<p>(rr M&#160;<a class="footnote-backref" href="#fnref:p214-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p215-1">
+<p>1 See Kulla Vagga VI, 6, 2, = G&amp;taka, vol. i. p. 217; Mahavamsa, p. 79; Dipavamsa XV, 80 (where the Arahats are women) ; and on ‘ confections’ below, in the Introduction to the ‘ Book of the Great King of Glory.’&#160;<a class="footnote-backref" href="#fnref:p215-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-1">
+<p>Teste a comment quoted by Childers, Dict. p. 227.&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-2">
+<p>«Buddhist Birth Stories,’ p. 66. 5 Ibid. pp. 92, 97.&#160;<a class="footnote-backref" href="#fnref:p217-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-3">
+<p>Ibid. p.111. Related already in the Mah4 Vagga I, 2; 6, 7.&#160;<a class="footnote-backref" href="#fnref:p217-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-4">
+<p>Book of the Great Decease, Chapter VI, [Skt.] 14.&#160;<a class="footnote-backref" href="#fnref:p217-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-5">
+<p>MabAvamsa, p. 17.&#160;<a class="footnote-backref" href="#fnref:p217-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-6">
+<p>«Their (the Jews’) monotheism was perhaps independently evolved ; but the Buddhists at least showed a contemporary monotheism.’ Mr. Huth, in ‘ Life &amp;c. of Buckle,’ p. 238.&#160;<a class="footnote-backref" href="#fnref:p217-6" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-foundation-of-the-dhamma-kakka-ppavattana-sutta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE FOUNDATION OF THE DHAMMA-KAKKA-PPAVATTANA-SUTTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE FOUNDATION OF THE DHAMMA-KAKKA-PPAVATTANA-SUTTA
+</div>
+</div>
+</a>
+<a href="on-knowledge-of-the-vedas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. ON KNOWLEDGE OF THE VEDAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. ON KNOWLEDGE OF THE VEDAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
